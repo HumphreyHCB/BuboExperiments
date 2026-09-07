@@ -40,7 +40,7 @@ plt.rcParams.update(
     }
 )
 
-PLOTS_DIR = Path("/home/hb478/repos/BuboExperiments/LoopProfiling/TestAsyncJFRRunToPlot/plots")
+PLOTS_DIR = Path("/home/hb478/repos/BuboExperiments/LoopProfiling/TestAsyncJFRRunToPlot/processed")
 
 OUT_CSV = PLOTS_DIR / "condensed_vtune_async_jfr_shareGT2.csv"
 OUT_ASYNC_PDF = PLOTS_DIR / "Async_Accuracy_Boxplot.pdf"

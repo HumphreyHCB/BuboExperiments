@@ -435,15 +435,17 @@ def plot_final_boxplot(out_path: Path, bench_to_points: Dict[str, List[float]]) 
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
 
-    fig, ax = plt.subplots(figsize=(6,4.5))
-    positions = [i * 0.4 for i in range(1, len(data) + 1)]
-    ax.set_ylim(positions[0] - 0.3, positions[-1] + 0.3)
+    # Wider figure, while keeping deliberate right-side padding
+    fig, ax = plt.subplots(figsize=(7.2, 4.0))
 
-    
+    # Slightly tighter vertical spacing between benchmarks
+    y_spacing = 0.32
+    positions = [i * y_spacing for i in range(1, len(data) + 1)]
+    ax.set_ylim(positions[0] - 0.22, positions[-1] + 0.22)
 
     bp = ax.boxplot(
         data,
-        widths=0.2,
+        widths=0.16,
         labels=benches,
         vert=False,
         positions=positions,
@@ -467,15 +469,51 @@ def plot_final_boxplot(out_path: Path, bench_to_points: Dict[str, List[float]]) 
     else:
         ax.set_xlabel("Weighted absolute percentage change (%)")
 
-    #ax.set_box_aspect(1)
-    #ax.set_anchor("C")
-    fig.subplots_adjust(left=0.28, right=0.82, top=0.92, bottom=0.18)
+    # More horizontal plotting space, but still keeps right-side padding
+    # so the visual centre of the whole saved figure stays balanced.
+    fig.subplots_adjust(
+        left=0.22,
+        right=0.84,
+        top=0.95,
+        bottom=0.17,
+    )
 
-
-    fig.savefig(out_path, pad_inches=0.25)
+    fig.savefig(out_path, pad_inches=0.12)
     plt.close(fig)
     return out_path
 
+
+def print_hash_method_share_per_benchmark(
+    aggregate_samples: Dict[str, Dict[str, Dict[str, List[int]]]],
+    aggregate_totals: Dict[str, Dict[str, List[int]]],
+) -> None:
+    print()
+    print(f"===== Share of total samples in {EXCLUDE_METHOD} =====")
+
+    for bench in sorted(aggregate_samples.keys()):
+        samples_by_mode = aggregate_samples[bench].get(EXCLUDE_METHOD, {})
+        totals_by_mode = aggregate_totals.get(bench, {})
+
+        for mode in ["BuboOff", "BuboOn"]:
+            hash_samples = samples_by_mode.get(mode, [])
+            total_samples = totals_by_mode.get(mode, [])
+
+            shares = []
+            for hash_count, total_count in zip(hash_samples, total_samples):
+                if total_count > 0:
+                    shares.append((hash_count / total_count) * 100.0)
+
+            if not shares:
+                print(f"{bench} {mode}: no {EXCLUDE_METHOD} samples found")
+                continue
+
+            median_share = statistics.median(shares)
+
+            print(
+                f"{bench} {mode}: "
+                f"median {median_share:.3f}% of total samples "
+                f"over {len(shares)} runs"
+            )
 
 def main() -> int:
     root = Path("/home/hb478/repos/BuboExperiments/ProgramObserverEffect").expanduser().resolve()
@@ -511,6 +549,11 @@ def main() -> int:
             else:
                 skipped += 1
 
+    print_hash_method_share_per_benchmark(
+        aggregate_samples=aggregate_samples,
+        aggregate_totals=aggregate_totals,
+    )
+        
     out_agg_dir = root / "async_aggregate"
     plots_dir = out_agg_dir / "plots"
 
