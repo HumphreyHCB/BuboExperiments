@@ -15,6 +15,7 @@ RESULTS_DIR="${RESULTS_DIR:-${GTS_ROOT}/Tests/TestResults}"
 BENCHMARK="${BENCHMARK:-LoopBenchmarks}"
 SUITE="${SUITE:-AWFY}"
 PROBE_MODE="${PROBE_MODE:-WithProbe}"
+ENABLE_BUBO="${ENABLE_BUBO:-true}"
 
 # Tag used by SlowdownTest when it writes results
 TAG="${TAG:-AUTO_PIPELINE}"
@@ -37,6 +38,7 @@ echo "       Tag: ${TAG}"
 echo "       SUITE: ${SUITE}"
 echo "       BENCHMARK: ${BENCHMARK}"
 echo "       PROBE_MODE: ${PROBE_MODE}"
+echo "       EnableBubo = ${ENABLE_BUBO}"
 echo "       Output: ${OUT_TXT}"
 
 # ---- Find the JSON jar anywhere in the repo ----
@@ -79,6 +81,7 @@ fi
 #   args[0] = path      (folder containing Final_<BENCHMARK>.json)
 #   args[1] = benchmark
 #   args[2] = iterations
+#   args[3] = EnableBubo
 #
 # We build the exact folder that contains the slowdown files:
 #   ${GTS_ROOT}/FinalBuboTests/${PROBE_MODE}/${SUITE}/${BENCHMARK}
@@ -90,7 +93,7 @@ echo "[STEP] Running ${MAIN_CLASS} ..."
 echo "       path       = ${SLOWDOWN_DIR}"
 echo "       benchmark  = ${BENCHMARK}"
 echo "       iterations = ${ITER}"
-java -cp "${BUILD_DIR}:${JSON_JAR}" "${MAIN_CLASS}" "${SLOWDOWN_DIR}" "${BENCHMARK}" "${ITER}"
+java -cp "${BUILD_DIR}:${JSON_JAR}" "${MAIN_CLASS}" "${SLOWDOWN_DIR}" "${BENCHMARK}" "${ITER}" "true"
 
 popd >/dev/null
 
