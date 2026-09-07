@@ -1,85 +1,80 @@
 benchmark,suite,mode,tag,profiler,method,comp_id,loop_id,samples,total_samples,runtime_share_pct,notes
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,Mandelbrot.innerBenchmarkLoop,121,2,16720280,17744507,94.227921,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,Mandelbrot.innerBenchmarkLoop,121,1,976384,17744507,5.502458,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,Mandelbrot.mandelbrot,,,19822,17744507,0.111708,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,Mandelbrot.innerBenchmarkLoop,120,2,15878,17744507,0.089481,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,Mandelbrot.innerBenchmarkLoop,121,0,4225,17744507,0.023810,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,Mandelbrot.innerBenchmarkLoop,120,1,997,17744507,0.005619,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,generic_exec_single_[k],121,2,812,17744507,0.004576,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,Run.measure,,,232,17744507,0.001307,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.AbstractStringBuilder* java.lang.AbstractStringBuilder::append,,,231,17744507,0.001302,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,Klass::next_sibling,,,209,17744507,0.001178,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,restore_fpregs_from_user_[k],121,2,202,17744507,0.001138,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,do_user_addr_fault_[k],,,196,17744507,0.001105,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.String* com.oracle.svm.core.util.Utf8::utf8ToString,,,188,17744507,0.001059,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,_raw_spin_unlock_irqrestore_[k],,,171,17744507,0.000964,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,__futex_abstimed_wait_common,,,168,17744507,0.000947,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,__do_softirq_[k],121,2,164,17744507,0.000924,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,readConfiguration0,,,152,17744507,0.000857,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,LibGraalClassLoader_30c8681::jdk.vm.ci.hotspot.HotSpotVMConfigStore::HotSpotVMConfigStore,,,132,17744507,0.000744,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,sun.nio.cs.UTF_8$Encoder.encodeArrayLoop,,,129,17744507,0.000727,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,jdk.internal.util.DecimalDigits.stringSize,,,124,17744507,0.000699,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,__x64_sys_rt_sigreturn_[k],121,2,123,17744507,0.000693,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,_invokeBasic,,,123,17744507,0.000693,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,ObjectSynchronizer::is_async_deflation_needed,,,121,17744507,0.000682,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,_raw_spin_unlock_irq_[k],121,2,105,17744507,0.000592,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,Mandelbrot.innerBenchmarkLoop,,,104,17744507,0.000586,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,__memcpy_avx_unaligned_erms,,,104,17744507,0.000586,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,Mandelbrot.verifyResult,,,101,17744507,0.000569,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.invoke.LambdaForm$MH.0x0000000009045400.linkToTargetMethod,,,99,17744507,0.000558,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.invoke.LambdaForm$MH.0x0000000009045000.invoke,,,93,17744507,0.000524,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,syscall_enter_from_user_mode_[k],121,2,93,17744507,0.000524,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,TypeArrayKlass::copy_array,,,91,17744507,0.000513,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,Mutex::set_owner_implementation,,,87,17744507,0.000490,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.StringCoding.implEncodeAsciiArray,,,87,17744507,0.000490,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,__audit_syscall_exit_[k],,,86,17744507,0.000485,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,void sun.security.provider.SHA2::implCompress0,,,82,17744507,0.000462,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,PlatformMonitor::wait,,,79,17744507,0.000445,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,TypeArrayKlass::allocate_common,,,79,17744507,0.000445,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,void com.oracle.svm.core.genscavenge.GreyToBlackObjRefVisitor::visitObjectReferences,,,73,17744507,0.000411,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,void com.oracle.svm.core.genscavenge.GreyToBlackObjectVisitor::visitObject,,,73,17744507,0.000411,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,update_sg_lb_stats_[k],121,2,71,17744507,0.000400,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,fpu__restore_sig_[k],121,2,69,17744507,0.000389,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.io.PrintStream.writeln,,,69,17744507,0.000389,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,jdk.internal.util.DecimalDigits.uncheckedGetCharsLatin1,,,68,17744507,0.000383,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.Object* java.util.concurrent.ConcurrentHashMap::computeIfAbsent,,,66,17744507,0.000372,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.StringLatin1.inflate,,,66,17744507,0.000372,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,__tls_get_addr,,,65,17744507,0.000366,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,jdk.internal.misc.Blocker.begin,,,65,17744507,0.000366,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,filldir64_[k],,,63,17744507,0.000355,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.String$$StringConcat.0x0000000009044000.concat,,,61,17744507,0.000344,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,copy_user_enhanced_fast_string_[k],121,2,60,17744507,0.000338,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,memchr_[k],,,59,17744507,0.000332,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,__fpu_restore_sig_[k],121,2,55,17744507,0.000310,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.StringConcatHelper.newArray,,,55,17744507,0.000310,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.StringConcatHelper.stringSize,,,51,17744507,0.000287,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.util.Optional* LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.PhaseSuite::notApplicableTo,,,51,17744507,0.000287,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.System$Out.write,,,50,17744507,0.000282,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,Run.printResult,,,47,17744507,0.000265,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,G1CollectedHeap::is_in,,,46,17744507,0.000259,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,load_balance_[k],121,2,46,17744507,0.000259,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,clear_page_erms_[k],,,45,17744507,0.000254,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,syscall_exit_work_[k],,,45,17744507,0.000254,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,CodeHeap::next_used,,,44,17744507,0.000248,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,Mutex::check_block_state,,,42,17744507,0.000237,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,__get_user_8_[k],,,42,17744507,0.000237,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,__radix_tree_lookup_[k],,,42,17744507,0.000237,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,restore_sigcontext_[k],121,2,42,17744507,0.000237,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,xfs_dir2_leaf_getdents?[xfs]_[k],,,42,17744507,0.000237,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,__get_user_nocheck_8_[k],121,2,38,17744507,0.000214,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,generic_exec_single_[k],121,1,38,17744507,0.000214,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,do_sigaltstack.constprop.0_[k],121,2,37,17744507,0.000209,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,update_sd_lb_stats.constprop.0_[k],121,2,37,17744507,0.000209,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,fpregs_mark_activate_[k],121,2,34,17744507,0.000192,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,should_we_balance_[k],121,2,32,17744507,0.000180,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,copy_user_short_string_[k],121,2,29,17744507,0.000163,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,__get_user_nocheck_4_[k],121,2,28,17744507,0.000158,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,__x64_sys_futex_[k],,,27,17744507,0.000152,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,finish_task_switch.isra.0_[k],,,27,17744507,0.000152,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,schedule_debug.constprop.0_[k],,,27,17744507,0.000152,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,futex_wake_[k],,,26,17744507,0.000147,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,getrusage_[k],,,24,17744507,0.000135,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,__audit_syscall_exit_[k],121,2,23,17744507,0.000130,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,__list_del_entry_valid_[k],,,21,17744507,0.000118,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,rcu_core_[k],121,2,17,17744507,0.000096,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,do_syscall_64_[k],121,2,16,17744507,0.000090,
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,Mandelbrot.innerBenchmarkLoop,121,2,16281582,17186828,94.732908,
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,Mandelbrot.innerBenchmarkLoop,121,1,876426,17186828,5.099405,
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,Mandelbrot.innerBenchmarkLoop,120,2,15633,17186828,0.090959,
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,Mandelbrot.mandelbrot,,,4586,17186828,0.026683,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,Mandelbrot.innerBenchmarkLoop,121,0,4016,17186828,0.023367,
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,Mandelbrot.innerBenchmarkLoop,120,1,939,17186828,0.005463,
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,__do_softirq_[k],121,2,305,17186828,0.001775,
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,e1000_irq_enable?[e1000e]_[k],121,2,281,17186828,0.001635,
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.AbstractStringBuilder* java.lang.AbstractStringBuilder::append,,,195,17186828,0.001135,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,__futex_abstimed_wait_common,,,157,17186828,0.000913,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.String* com.oracle.svm.core.util.Utf8::utf8ToString,,,154,17186828,0.000896,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,do_user_addr_fault_[k],,,149,17186828,0.000867,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,void com.oracle.svm.core.genscavenge.GreyToBlackObjRefVisitor::visitObjectReferences,,,116,17186828,0.000675,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,readConfiguration0,,,108,17186828,0.000628,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,memchr_[k],,,99,17186828,0.000576,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,__memcpy_avx_unaligned_erms,,,89,17186828,0.000518,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,void sun.security.provider.SHA2::implCompress0,,,80,17186828,0.000465,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,_raw_spin_unlock_irqrestore_[k],,,77,17186828,0.000448,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,nft_do_chain?[nf_tables]_[k],121,2,76,17186828,0.000442,
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,void com.oracle.svm.core.genscavenge.GreyToBlackObjectVisitor::visitObject,,,73,17186828,0.000425,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,Run.measure,,,72,17186828,0.000419,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.StringCoding.implEncodeAsciiArray,,,67,17186828,0.000390,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.StringLatin1.inflate,,,65,17186828,0.000378,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,clear_page_erms_[k],,,56,17186828,0.000326,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,filldir64_[k],,,55,17186828,0.000320,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,__audit_syscall_exit_[k],,,53,17186828,0.000308,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,__get_user_8_[k],,,52,17186828,0.000303,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,jdk.internal.util.DecimalDigits.stringSize,,,50,17186828,0.000291,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,exit_to_user_mode_loop_[k],,,46,17186828,0.000268,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,boolean LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.common.CanonicalizerPhase::processNode,,,44,17186828,0.000256,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,sun.nio.cs.UTF_8$Encoder.encodeArrayLoop,,,42,17186828,0.000244,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,ObjectSynchronizer::is_async_deflation_needed,,,38,17186828,0.000221,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,boolean LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.common.CanonicalizerPhase::tryCanonicalize,,,33,17186828,0.000192,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,mem_cgroup_handle_over_high_[k],,,33,17186828,0.000192,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,zap_pte_range_[k],,,33,17186828,0.000192,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,LibGraalClassLoader_30c8681::jdk.graal.compiler.nodes.extended.AnchoringNode* LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.common.LoweringPhase::process,,,32,17186828,0.000186,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,load_balance_[k],121,2,32,17186828,0.000186,
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,LibGraalClassLoader_30c8681::jdk.vm.ci.code.CallingConvention* LibGraalClassLoader_30c8681::jdk.vm.ci.hotspot.amd64.AMD64HotSpotRegisterConfig::callingConvention,,,30,17186828,0.000175,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,xfs_dir2_leaf_getdents?[xfs]_[k],,,27,17186828,0.000157,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.String$$StringConcat.0x000000005b044000.concat,,,26,17186828,0.000151,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,void LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.BasePhase::apply,,,26,17186828,0.000151,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,jdk.internal.util.DecimalDigits.uncheckedGetCharsLatin1,,,25,17186828,0.000145,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,void LibGraalClassLoader_30c8681::jdk.graal.compiler.lir.LIRIntrospection::forEach,,,25,17186828,0.000145,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,void LibGraalClassLoader_30c8681::jdk.graal.compiler.lir.LIRIntrospection::visitEach,,,25,17186828,0.000145,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,void LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.schedule.SchedulePhase$Instance::sortNodesLatestWithinBlock,,,25,17186828,0.000145,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.io.FileOutputStream.write,,,24,17186828,0.000140,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,boolean LibGraalClassLoader_30c8681::jdk.graal.compiler.lir.RedundantMoveElimination$Optimization::solveDataFlow,,,23,17186828,0.000134,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,byte[]* java.lang.AbstractStringBuilder::ensureCapacityNewCoder,,,23,17186828,0.000134,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,void LibGraalClassLoader_30c8681::jdk.graal.compiler.lir.alloc.lsra.IntervalWalker::walkTo,,,23,17186828,0.000134,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,int jdk.internal.util.ArraysSupport::hashCodeOfUnsigned,,,22,17186828,0.000128,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,jdk.internal.misc.Blocker.begin,,,22,17186828,0.000128,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,/usr/lib64/libz.so.1.2.11,,,21,17186828,0.000122,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,Mandelbrot.innerBenchmarkLoop,120,0,21,17186828,0.000122,
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,__clock_gettime_2,,,21,17186828,0.000122,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,e1000_clean_rx_irq?[e1000e]_[k],121,2,21,17186828,0.000122,
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.System$Out.write,,,21,17186828,0.000122,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.nio.Buffer.limit,,,21,17186828,0.000122,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.util.Properties$LineReader.readLine,,,21,17186828,0.000122,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,update_sg_lb_stats_[k],121,2,21,17186828,0.000122,
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,void LibGraalClassLoader_30c8681::jdk.graal.compiler.lir.alloc.lsra.LinearScanLifetimeAnalysisPhase::buildIntervals,,,21,17186828,0.000122,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.io.BufferedOutputStream.flushBuffer,,,20,17186828,0.000116,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.Math.round,,,20,17186828,0.000116,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,sun.nio.cs.StreamEncoder.writeBytes,,,20,17186828,0.000116,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,Mandelbrot.verifyResult,,,19,17186828,0.000111,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,ServiceThread::service_thread_entry,,,19,17186828,0.000111,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,__tls_get_addr,,,19,17186828,0.000111,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.String.checkBoundsBeginEnd,,,19,17186828,0.000111,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.String.getBytes,,,19,17186828,0.000111,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.util.Optional* LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.PhaseSuite::notApplicableTo,,,19,17186828,0.000111,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,jdk.internal.misc.Unsafe.allocateUninitializedArray0,,,19,17186828,0.000111,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,syscall_enter_from_user_mode_[k],,,19,17186828,0.000111,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,update_sd_lb_stats.constprop.0_[k],121,2,19,17186828,0.000111,
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,void LibGraalClassLoader_30c8681::jdk.graal.compiler.core.gen.NodeLIRBuilder::doBlock,,,19,17186828,0.000111,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,Monitor::wait_without_safepoint_check,,,18,17186828,0.000105,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,e1000_irq_enable?[e1000e]_[k],121,1,18,17186828,0.000105,
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,e1000e_poll?[e1000e]_[k],121,2,17,17186828,0.000099,
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,__GI___pthread_cond_timedwait,,,16,17186828,0.000093,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,__rseq_handle_notify_resume_[k],,,16,17186828,0.000093,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,async,JvmtiDeferredEventQueue::has_events,,,14,17186828,0.000081,no_marker

@@ -1,14 +1,74 @@
 benchmark,suite,mode,tag,profiler,method,comp_id,loop_id,samples,total_samples,runtime_share_pct,notes
-Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,Benchmark.innerBenchmarkLoop,126,1,4804,8263,58.138691,
-Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,SpaceMangler::mangle_region,,,2432,8263,29.432410,no_marker
-Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,Benchmark.innerBenchmarkLoop,126,2,349,8263,4.223648,
-Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,MemAllocator::mem_allocate_inside_tlab_slow,,,238,8263,2.880310,no_marker
-Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,Bounce.benchmark,,,207,8263,2.505143,no_marker
-Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,Benchmark.innerBenchmarkLoop,126,0,198,8263,2.396224,
-Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.util.Arrays.setAll,,,15,8263,0.181532,no_marker
-Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,clear_page_erms_[k],,,8,8263,0.096817,no_marker
-Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,MarkBitMap::get_next_marked_addr,,,4,8263,0.048409,no_marker
-Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,Benchmark.innerBenchmarkLoop,126,3,2,8263,0.024204,
-Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,G1FromCardCache::clear,,,2,8263,0.024204,no_marker
-Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,G1ParScanThreadState::do_copy_to_survivor_space,,,2,8263,0.024204,no_marker
-Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,__memset_avx2_unaligned_erms,,,2,8263,0.024204,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,Benchmark.innerBenchmarkLoop,126,1,6443239,7462852,86.337489,
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,Benchmark.innerBenchmarkLoop,126,2,421636,7462852,5.649797,
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,Bounce.benchmark,,,279754,7462852,3.748621,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,Benchmark.innerBenchmarkLoop,126,0,260800,7462852,3.494643,
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.util.Arrays.setAll,,,18226,7462852,0.244223,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,Benchmark.innerBenchmarkLoop,126,3,10210,7462852,0.136811,
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.Integer.valueOf,,,6133,7462852,0.082180,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,Run.measure,144,0,5044,7462852,0.067588,
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,jdk.internal.misc.Unsafe.allocateInstance,,,2853,7462852,0.038229,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,Bounce.lambda$benchmark$0,,,2598,7462852,0.034812,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,Benchmark.innerBenchmarkLoop,,,2561,7462852,0.034317,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,G1ParScanThreadState::trim_queue_to_threshold,,,2517,7462852,0.033727,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,G1HeapRegionManager::par_iterate,,,773,7462852,0.010358,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,__memset_avx2_unaligned_erms,,,488,7462852,0.006539,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,void G1ScanEvacuatedObjClosure::do_oop_work<narrowOop>,,,394,7462852,0.005279,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,G1ParScanThreadState::steal_and_trim_queue,,,345,7462852,0.004623,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,"void WeakProcessor::Task::work<G1STWIsAliveClosure, G1KeepAliveClosure>",,,231,7462852,0.003095,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,__futex_abstimed_wait_common,,,228,7462852,0.003055,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,__audit_syscall_exit_[k],,,214,7462852,0.002868,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,G1CodeRootSet::reset_table_scanner,,,188,7462852,0.002519,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,G1FromCardCache::clear,,,177,7462852,0.002372,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,SpinPause,,,168,7462852,0.002251,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,void G1ScanCardClosure::do_oop_work<narrowOop>,,,155,7462852,0.002077,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,mem_cgroup_handle_over_high_[k],,,151,7462852,0.002023,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,do_user_addr_fault_[k],,,150,7462852,0.002010,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.String* com.oracle.svm.core.util.Utf8::utf8ToString,,,147,7462852,0.001970,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.AbstractStringBuilder* java.lang.AbstractStringBuilder::append,,,140,7462852,0.001876,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,G1HeapRegionClaimer::claim_region,,,133,7462852,0.001782,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,G1ConcurrentMark::clear_statistics,,,128,7462852,0.001715,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,exit_to_user_mode_loop_[k],,,124,7462852,0.001662,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,__new_sem_wait_slow64.constprop.0,,,114,7462852,0.001528,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,"void OopOopIterateBackwardsDispatch<G1ScanEvacuatedObjClosure>::Table::oop_oop_iterate_backwards<InstanceKlass, narrowOop>",,,109,7462852,0.001461,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,void sun.security.provider.SHA2::implCompress0,,,109,7462852,0.001461,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,blkcg_maybe_throttle_current_[k],,,108,7462852,0.001447,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,WorkerThread::run,,,103,7462852,0.001380,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,ConstantPool::name_and_type_ref_index_at,,,93,7462852,0.001246,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,G1HeapRegionManager::allocate_free_region,,,92,7462852,0.001233,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,ObjArrayAllocator::initialize,,,92,7462852,0.001233,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,G1RebuildFreeListTask::work,,,89,7462852,0.001193,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,void com.oracle.svm.core.genscavenge.GreyToBlackObjRefVisitor::visitObjectReferences,,,88,7462852,0.001179,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,G1CodeRootSet::nmethods_do,,,86,7462852,0.001152,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,InstanceKlass::allocate_objArray,,,85,7462852,0.001139,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,ThreadLocalAllocBuffer::fill,,,83,7462852,0.001112,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,frame::oops_interpreted_do,,,80,7462852,0.001072,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,readConfiguration0,,,79,7462852,0.001059,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,syscall_enter_from_user_mode_[k],,,77,7462852,0.001032,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,"void OopOopIterateDispatch<G1ScanCardClosure>::Table::oop_oop_iterate<InstanceMirrorKlass, narrowOop>",,,77,7462852,0.001032,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,__tls_get_addr,,,76,7462852,0.001018,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.StringCoding.implEncodeAsciiArray,,,72,7462852,0.000965,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,void com.oracle.svm.core.genscavenge.GreyToBlackObjectVisitor::visitObject,,,71,7462852,0.000951,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,filldir64_[k],,,69,7462852,0.000925,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,Run.measure,,,65,7462852,0.000871,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,memchr_[k],,,64,7462852,0.000858,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,G1GCPhaseTimes::reset,,,63,7462852,0.000844,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,MemAllocator::mem_allocate_inside_tlab_slow,,,63,7462852,0.000844,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,TruncatedSeq::add,,,63,7462852,0.000844,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,_raw_spin_unlock_irqrestore_[k],,,62,7462852,0.000831,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,FreeCSetClosure::do_heap_region,,,59,7462852,0.000791,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,G1MergeHeapRootsTask::work,,,56,7462852,0.000750,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,G1HeapRegion::hr_clear,,,55,7462852,0.000737,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,[vdso],,,55,7462852,0.000737,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,__get_user_8_[k],,,55,7462852,0.000737,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,syscall_exit_work_[k],,,55,7462852,0.000737,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,native_queued_spin_lock_slowpath_[k],,,53,7462852,0.000710,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,G1BatchedTask::work,,,50,7462852,0.000670,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,OopMapCache::lookup,,,48,7462852,0.000643,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,G1SurvRateGroup::record_surviving_words,,,46,7462852,0.000616,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,G1RemSet::prepare_region_for_scan,,,43,7462852,0.000576,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,generic_exec_single_[k],126,1,39,7462852,0.000523,
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,G1CollectedHeap::prepare_for_mutator_after_young_collection,,,33,7462852,0.000442,no_marker
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,__fpu_restore_sig_[k],126,1,31,7462852,0.000415,
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,__x64_sys_rt_sigreturn_[k],126,1,31,7462852,0.000415,
+Bounce,AWFY,WithoutProbe,AUTO_PIPELINE,async,generic_exec_single_[k],,,6,7462852,0.000080,no_marker

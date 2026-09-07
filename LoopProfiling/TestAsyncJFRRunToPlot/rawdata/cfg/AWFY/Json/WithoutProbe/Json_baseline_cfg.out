@@ -469,7 +469,7 @@ Number of loops: 1
 Block 0
   Successors:
     -> 1
-    -> 12
+    -> 2
   Predecessors:
   In loop: <none>
   Source positions in block:
@@ -478,8 +478,6 @@ Block 0
 
 Block 1
   Successors:
-    -> 2
-    -> 3
   Predecessors:
     <- 0
   In loop: <none>
@@ -489,9 +487,10 @@ Block 1
 
 Block 2
   Successors:
-    -> 13
+    -> 3
+    -> 5
   Predecessors:
-    <- 1
+    <- 0
   In loop: <none>
   Source positions in block:
     HotSpotMethod<ImmutableCollections$SetN$SetNIterator.next()>
@@ -499,10 +498,9 @@ Block 2
 
 Block 3
   Successors:
-    -> 4
-    -> 10
+    -> 5
   Predecessors:
-    <- 1
+    <- 2
   In loop: <none>
   Source positions in block:
     HotSpotMethod<ImmutableCollections$SetN$SetNIterator.next()>
@@ -512,7 +510,7 @@ Block 4
   Successors:
     -> 5
   Predecessors:
-    <- 3
+    <- 2
   In loop: <none>
   Source positions in block:
     HotSpotMethod<ImmutableCollections$SetN$SetNIterator.next()>
@@ -521,90 +519,144 @@ Block 4
 Block 5
   Successors:
     -> 6
-    -> 9
+    -> 18
   Predecessors:
-    <- 4
-    <- 7
-  In loop: L0
-  Source positions in block:
-    HotSpotMethod<BuboAgentCompilerMarkers.Marker0()>
- BuboLoopMakers: 
-
-Block 6
-  Successors:
-    -> 7
-    -> 8
-  Predecessors:
-    <- 5
-  In loop: L0
-  Source positions in block:
-    HotSpotMethod<BuboAgentCompilerMarkers.Marker0()>
- BuboLoopMakers: 
-
-Block 7
-  Successors:
-    -> 5
-  Predecessors:
-    <- 6
-  In loop: L0
-  Source positions in block:
-    HotSpotMethod<BuboAgentCompilerMarkers.Marker0()>
- BuboLoopMakers: 
-
-Block 8
-  Successors:
-    -> 11
-  Predecessors:
-    <- 6
-  In loop: <none>
-  Source positions in block:
-    HotSpotMethod<ImmutableCollections$SetN$SetNIterator.next()>
- BuboLoopMakers: 
-
-Block 9
-  Successors:
-  Predecessors:
-    <- 5
-  In loop: <none>
-  Source positions in block:
-    HotSpotMethod<ImmutableCollections$SetN$SetNIterator.next()>
- BuboLoopMakers: 
-
-Block 10
-  Successors:
-    -> 11
-  Predecessors:
+    <- 2
     <- 3
   In loop: <none>
   Source positions in block:
     HotSpotMethod<ImmutableCollections$SetN$SetNIterator.next()>
  BuboLoopMakers: 
 
-Block 11
+Block 6
   Successors:
+    -> 7
+    -> 16
   Predecessors:
-    <- 8
-    <- 10
+    <- 5
   In loop: <none>
   Source positions in block:
     HotSpotMethod<ImmutableCollections$SetN$SetNIterator.next()>
+ BuboLoopMakers: 
+
+Block 7
+  Successors:
+    -> 8
+  Predecessors:
+    <- 6
+  In loop: <none>
+  Source positions in block:
+    HotSpotMethod<ImmutableCollections$SetN$SetNIterator.next()>
+ BuboLoopMakers: 
+
+Block 8
+  Successors:
+    -> 9
+    -> 10
+  Predecessors:
+    <- 7
+    <- 13
+  In loop: L0
+  Source positions in block:
+    HotSpotMethod<BuboAgentCompilerMarkers.Marker0()>
+ BuboLoopMakers: 
+
+Block 9
+  Successors:
+    -> 11
+  Predecessors:
+    <- 8
+  In loop: L0
+  Source positions in block:
+    HotSpotMethod<BuboAgentCompilerMarkers.Marker0()>
+ BuboLoopMakers: 
+
+Block 10
+  Successors:
+    -> 11
+  Predecessors:
+    <- 8
+  In loop: L0
+  Source positions in block:
+    HotSpotMethod<BuboAgentCompilerMarkers.Marker0()>
+ BuboLoopMakers: 
+
+Block 11
+  Successors:
+    -> 12
+    -> 15
+  Predecessors:
+    <- 10
+    <- 9
+  In loop: L0
+  Source positions in block:
+    HotSpotMethod<BuboAgentCompilerMarkers.Marker0()>
  BuboLoopMakers: 
 
 Block 12
   Successors:
     -> 13
+    -> 14
   Predecessors:
-    <- 0
+    <- 11
+  In loop: L0
+  Source positions in block:
+    HotSpotMethod<BuboAgentCompilerMarkers.Marker0()>
+ BuboLoopMakers: 
+
+Block 13
+  Successors:
+    -> 8
+  Predecessors:
+    <- 12
+  In loop: L0
+  Source positions in block:
+    HotSpotMethod<BuboAgentCompilerMarkers.Marker0()>
+ BuboLoopMakers: 
+
+Block 14
+  Successors:
+    -> 17
+  Predecessors:
+    <- 12
   In loop: <none>
   Source positions in block:
     HotSpotMethod<ImmutableCollections$SetN$SetNIterator.next()>
  BuboLoopMakers: 
 
-Block 13
+Block 15
   Successors:
   Predecessors:
-    <- 2
-    <- 12
+    <- 11
+  In loop: <none>
+  Source positions in block:
+    HotSpotMethod<ImmutableCollections$SetN$SetNIterator.next()>
+ BuboLoopMakers: 
+
+Block 16
+  Successors:
+    -> 17
+  Predecessors:
+    <- 6
+  In loop: <none>
+  Source positions in block:
+    HotSpotMethod<ImmutableCollections$SetN$SetNIterator.next()>
+ BuboLoopMakers: 
+
+Block 17
+  Successors:
+  Predecessors:
+    <- 14
+    <- 16
+  In loop: <none>
+  Source positions in block:
+    HotSpotMethod<ImmutableCollections$SetN$SetNIterator.next()>
+ BuboLoopMakers: 
+
+Block 18
+  Successors:
+  Predecessors:
+    <- 5
   In loop: <none>
   Source positions in block:
     HotSpotMethod<ImmutableCollections$SetN$SetNIterator.next()>
@@ -1603,20 +1655,7 @@ Block 62
 
 === End HumphreysDebugDataPhase ===
 === HumphreysDebugDataPhase ===
-Compilation: 58-java.util.HashMap$Node.<init>(int, Object, Object, HashMap$Node)
-Number of loops: 0
-
-Block 0
-  Successors:
-  Predecessors:
-  In loop: <none>
-  Source positions in block:
-    HotSpotMethod<HashMap$Node.<init>(int, Object, Object, HashMap$Node)>
- BuboLoopMakers: 
-
-=== End HumphreysDebugDataPhase ===
-=== HumphreysDebugDataPhase ===
-Compilation: 59-java.lang.String.equals(Object)
+Compilation: 58-java.lang.String.equals(Object)
 Number of loops: 1
 
 Block 0
@@ -1867,7 +1906,7 @@ Block 22
 
 === End HumphreysDebugDataPhase ===
 === HumphreysDebugDataPhase ===
-Compilation: 60-java.util.KeyValueHolder.getKey()
+Compilation: 59-java.util.KeyValueHolder.getKey()
 Number of loops: 0
 
 Block 0
@@ -1880,7 +1919,7 @@ Block 0
 
 === End HumphreysDebugDataPhase ===
 === HumphreysDebugDataPhase ===
-Compilation: 61-java.util.KeyValueHolder.getValue()
+Compilation: 60-java.util.KeyValueHolder.getValue()
 Number of loops: 0
 
 Block 0
@@ -1893,7 +1932,7 @@ Block 0
 
 === End HumphreysDebugDataPhase ===
 === HumphreysDebugDataPhase ===
-Compilation: 62-java.lang.module.ModuleDescriptor.packages()
+Compilation: 61-java.lang.module.ModuleDescriptor.packages()
 Number of loops: 0
 
 Block 0
@@ -1906,7 +1945,7 @@ Block 0
 
 === End HumphreysDebugDataPhase ===
 === HumphreysDebugDataPhase ===
-Compilation: 63-java.lang.module.ResolvedModule.reference()
+Compilation: 62-java.lang.module.ResolvedModule.reference()
 Number of loops: 0
 
 Block 0
@@ -1915,6 +1954,19 @@ Block 0
   In loop: <none>
   Source positions in block:
     HotSpotMethod<ResolvedModule.reference()>
+ BuboLoopMakers: 
+
+=== End HumphreysDebugDataPhase ===
+=== HumphreysDebugDataPhase ===
+Compilation: 63-java.util.HashMap$Node.<init>(int, Object, Object, HashMap$Node)
+Number of loops: 0
+
+Block 0
+  Successors:
+  Predecessors:
+  In loop: <none>
+  Source positions in block:
+    HotSpotMethod<HashMap$Node.<init>(int, Object, Object, HashMap$Node)>
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
@@ -2019,7 +2071,33 @@ Block 0
 
 === End HumphreysDebugDataPhase ===
 === HumphreysDebugDataPhase ===
-Compilation: 73-java.util.HashMap.resize()
+Compilation: 72-java.lang.module.ModuleDescriptor.isOpen()
+Number of loops: 0
+
+Block 0
+  Successors:
+  Predecessors:
+  In loop: <none>
+  Source positions in block:
+    HotSpotMethod<ModuleDescriptor.isOpen()>
+ BuboLoopMakers: 
+
+=== End HumphreysDebugDataPhase ===
+=== HumphreysDebugDataPhase ===
+Compilation: 73-java.util.HashMap.size()
+Number of loops: 0
+
+Block 0
+  Successors:
+  Predecessors:
+  In loop: <none>
+  Source positions in block:
+    HotSpotMethod<HashMap.size()>
+ BuboLoopMakers: 
+
+=== End HumphreysDebugDataPhase ===
+=== HumphreysDebugDataPhase ===
+Compilation: 75-java.util.HashMap.resize()
 Number of loops: 3
 
 Block 0
@@ -2151,7 +2229,7 @@ Block 11
 Block 12
   Successors:
     -> 13
-    -> 19
+    -> 20
   Predecessors:
     <- 11
     <- 6
@@ -2238,7 +2316,7 @@ Block 20
     -> 21
     -> 22
   Predecessors:
-    <- 19
+    <- 12
     <- 15
   In loop: <none>
   Source positions in block:
@@ -2965,36 +3043,10 @@ Block 87
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-=== HumphreysDebugDataPhase ===
-Compilation: 74-java.lang.module.ModuleDescriptor.isOpen()
-Number of loops: 0
-
-Block 0
-  Successors:
-  Predecessors:
-  In loop: <none>
-  Source positions in block:
-    HotSpotMethod<ModuleDescriptor.isOpen()>
- BuboLoopMakers: 
-
-=== End HumphreysDebugDataPhase ===
-=== HumphreysDebugDataPhase ===
-Compilation: 75-java.util.HashMap.size()
-Number of loops: 0
-
-Block 0
-  Successors:
-  Predecessors:
-  In loop: <none>
-  Source positions in block:
-    HotSpotMethod<HashMap.size()>
- BuboLoopMakers: 
-
-=== End HumphreysDebugDataPhase ===
 Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
-Compilation: 80-java.util.zip.ZipCoder$UTF8ZipCoder.isUTF8()
+Compilation: 81-java.util.zip.ZipCoder$UTF8ZipCoder.isUTF8()
 Number of loops: 0
 
 Block 0
@@ -8331,7 +8383,20 @@ Block 0
 
 === End HumphreysDebugDataPhase ===
 === HumphreysDebugDataPhase ===
-Compilation: 111-java.lang.StringLatin1.equals(byte[], byte[])
+Compilation: 113-jdk.internal.util.WeakReferenceKey.hashCode()
+Number of loops: 0
+
+Block 0
+  Successors:
+  Predecessors:
+  In loop: <none>
+  Source positions in block:
+    HotSpotMethod<WeakReferenceKey.hashCode()>
+ BuboLoopMakers: 
+
+=== End HumphreysDebugDataPhase ===
+=== HumphreysDebugDataPhase ===
+Compilation: 115-java.lang.StringLatin1.equals(byte[], byte[])
 Number of loops: 1
 
 Block 0
@@ -8496,19 +8561,6 @@ Block 15
   In loop: <none>
   Source positions in block:
     HotSpotMethod<StringLatin1.equals(byte[], byte[])>
- BuboLoopMakers: 
-
-=== End HumphreysDebugDataPhase ===
-=== HumphreysDebugDataPhase ===
-Compilation: 114-jdk.internal.util.WeakReferenceKey.hashCode()
-Number of loops: 0
-
-Block 0
-  Successors:
-  Predecessors:
-  In loop: <none>
-  Source positions in block:
-    HotSpotMethod<WeakReferenceKey.hashCode()>
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
@@ -15496,7 +15548,6 @@ Block 9
   In loop: <none>
   Source positions in block:
     SnippetResolvedJavaMethod{name='instanceofDynamic', type=SnippetResolvedJavaType{javaClass=class jdk.graal.compiler.hotspot.replacements.InstanceOfSnippets}}
-    HotSpotMethod<Vector.append(Object)>
  BuboLoopMakers: 
 
 Block 10
@@ -17718,7 +17769,6 @@ Block 7
   In loop: <none>
   Source positions in block:
     SnippetResolvedJavaMethod{name='instanceofDynamic', type=SnippetResolvedJavaType{javaClass=class jdk.graal.compiler.hotspot.replacements.InstanceOfSnippets}}
-    HotSpotMethod<Vector.append(Object)>
  BuboLoopMakers: 
 
 Block 8
@@ -21405,7 +21455,7 @@ Block 135
 
 Block 136
   Successors:
-    -> 137
+    -> 150
     -> 138
   Predecessors:
     <- 134
@@ -21421,7 +21471,7 @@ Block 137
     <- 136
   In loop: L0
   Source positions in block:
-    HotSpotMethod<BuboAgentCompilerMarkers.Marker0()>
+    SnippetResolvedJavaMethod{name='instanceofDynamic', type=SnippetResolvedJavaType{javaClass=class jdk.graal.compiler.hotspot.replacements.InstanceOfSnippets}}
  BuboLoopMakers: 
 
 Block 138
@@ -21557,7 +21607,7 @@ Block 150
     -> 151
     -> 165
   Predecessors:
-    <- 137
+    <- 136
     <- 140
     <- 135
     <- 149
@@ -25128,7 +25178,7 @@ Block 11
 
 Block 12
   Successors:
-    -> 23
+    -> 13
     -> 14
   Predecessors:
     <- 11
@@ -25254,7 +25304,7 @@ Block 23
     -> 25
   Predecessors:
     <- 9
-    <- 12
+    <- 13
     <- 7
     <- 19
   In loop: <none>
@@ -25361,7 +25411,6 @@ Block 32
   In loop: <none>
   Source positions in block:
     SnippetResolvedJavaMethod{name='instanceofDynamic', type=SnippetResolvedJavaType{javaClass=class jdk.graal.compiler.hotspot.replacements.InstanceOfSnippets}}
-    HotSpotMethod<Vector.append(Object)>
  BuboLoopMakers: 
 
 Block 33
@@ -35092,7 +35141,7 @@ Block 0
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-Json: iterations=1 runtime: 617654us
+Json: iterations=1 runtime: 478164us
 === HumphreysDebugDataPhase ===
 Compilation: 181-json.JsonArray.isArray()
 Number of loops: 0
@@ -35106,7 +35155,7 @@ Block 0
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-Json: iterations=2 runtime: 106430us
+Json: iterations=2 runtime: 65539us
 === HumphreysDebugDataPhase ===
 Compilation: 182-json.JsonPureStringParser.readTrue()
 Number of loops: 0
@@ -36548,15 +36597,15 @@ Block 127
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-Json: iterations=3 runtime: 131950us
-Json: iterations=4 runtime: 103373us
-Json: iterations=5 runtime: 77644us
-Json: iterations=6 runtime: 138694us
-Json: iterations=7 runtime: 81810us
-Json: iterations=8 runtime: 140187us
-Json: iterations=9 runtime: 81917us
-Json: iterations=10 runtime: 139867us
-Json: iterations=11 runtime: 81833us
+Json: iterations=3 runtime: 84766us
+Json: iterations=4 runtime: 60996us
+Json: iterations=5 runtime: 64346us
+Json: iterations=6 runtime: 61128us
+Json: iterations=7 runtime: 60584us
+Json: iterations=8 runtime: 60422us
+Json: iterations=9 runtime: 60603us
+Json: iterations=10 runtime: 60439us
+Json: iterations=11 runtime: 61821us
 === HumphreysDebugDataPhase ===
 Compilation: 184-som.Vector.at(int)
 Number of loops: 0
@@ -36590,14 +36639,14 @@ Block 2
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-Json: iterations=12 runtime: 83144us
-Json: iterations=13 runtime: 138025us
-Json: iterations=14 runtime: 78268us
-Json: iterations=15 runtime: 77974us
-Json: iterations=16 runtime: 77996us
-Json: iterations=17 runtime: 77903us
-Json: iterations=18 runtime: 230091us
-Json: iterations=19 runtime: 82299us
+Json: iterations=12 runtime: 63721us
+Json: iterations=13 runtime: 60753us
+Json: iterations=14 runtime: 61994us
+Json: iterations=15 runtime: 61478us
+Json: iterations=16 runtime: 59521us
+Json: iterations=17 runtime: 61928us
+Json: iterations=18 runtime: 60140us
+Json: iterations=19 runtime: 59853us
 === HumphreysDebugDataPhase ===
 Compilation: 185-java.nio.Buffer.position()
 Number of loops: 0
@@ -36611,8 +36660,8 @@ Block 0
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-Json: iterations=20 runtime: 82369us
-Json: iterations=21 runtime: 82123us
+Json: iterations=20 runtime: 60120us
+Json: iterations=21 runtime: 59469us
 === HumphreysDebugDataPhase ===
 Compilation: 186-java.lang.Math.min(int, int)
 Number of loops: 0
@@ -36626,7 +36675,7 @@ Block 0
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-Json: iterations=22 runtime: 83091us
+Json: iterations=22 runtime: 60868us
 === HumphreysDebugDataPhase ===
 Compilation: 187-json.JsonPureStringParser.readFalse()
 Number of loops: 0
@@ -39038,18 +39087,16 @@ Block 2
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-Json: iterations=23 runtime: 122878us
-Json: iterations=24 runtime: 233160us
-Json: iterations=25 runtime: 82397us
-Json: iterations=26 runtime: 82225us
-Json: iterations=27 runtime: 82055us
-Json: iterations=28 runtime: 81870us
-Json: iterations=29 runtime: 81815us
-Json: iterations=30 runtime: 230855us
-Json: iterations=31 runtime: 82404us
-Json: iterations=32 runtime: 82195us
-Could not locate BlockSlowdown.json
-Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
+Json: iterations=23 runtime: 96221us
+Json: iterations=24 runtime: 59971us
+Json: iterations=25 runtime: 59125us
+Json: iterations=26 runtime: 59840us
+Json: iterations=27 runtime: 59781us
+Json: iterations=28 runtime: 59839us
+Json: iterations=29 runtime: 59799us
+Json: iterations=30 runtime: 59202us
+Json: iterations=31 runtime: 59829us
+Json: iterations=32 runtime: 59626us
 === HumphreysDebugDataPhase ===
 Compilation: 192-java.util.Arrays.copyOf(Object[], int, Class)
 Number of loops: 1
@@ -39118,7 +39165,7 @@ Block 5
     <- 6
   In loop: L0
   Source positions in block:
-    SnippetResolvedJavaMethod{name='allocateArray', type=SnippetResolvedJavaType{javaClass=class jdk.graal.compiler.hotspot.replacements.HotSpotAllocationSnippets}}
+    HotSpotMethod<BuboAgentCompilerMarkers.Marker0()>
  BuboLoopMakers: 
 
 Block 6
@@ -39128,7 +39175,6 @@ Block 6
     <- 5
   In loop: L0
   Source positions in block:
-    SnippetResolvedJavaMethod{name='allocateArray', type=SnippetResolvedJavaType{javaClass=class jdk.graal.compiler.hotspot.replacements.HotSpotAllocationSnippets}}
     HotSpotMethod<BuboAgentCompilerMarkers.Marker0()>
  BuboLoopMakers: 
 
@@ -39267,41 +39313,41 @@ Block 18
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-Json: iterations=33 runtime: 94355us
-Json: iterations=34 runtime: 81259us
-Json: iterations=35 runtime: 81210us
-Json: iterations=36 runtime: 228885us
-Json: iterations=37 runtime: 77904us
-Json: iterations=38 runtime: 77783us
-Json: iterations=39 runtime: 77612us
-Json: iterations=40 runtime: 81696us
-Json: iterations=41 runtime: 81589us
-Json: iterations=42 runtime: 81655us
-Json: iterations=43 runtime: 273690us
-Json: iterations=44 runtime: 82174us
-Json: iterations=45 runtime: 81900us
-Json: iterations=46 runtime: 81812us
-Json: iterations=47 runtime: 81972us
-Json: iterations=48 runtime: 81736us
-Json: iterations=49 runtime: 81387us
-Json: iterations=50 runtime: 274620us
-Json: iterations=51 runtime: 82038us
-Json: iterations=52 runtime: 82080us
-Json: iterations=53 runtime: 82136us
-Json: iterations=54 runtime: 81827us
-Json: iterations=55 runtime: 81783us
-Json: iterations=56 runtime: 81598us
-Json: iterations=57 runtime: 81462us
-Json: iterations=58 runtime: 278026us
-Json: iterations=59 runtime: 82053us
-Json: iterations=60 runtime: 82078us
-Json: iterations=61 runtime: 82044us
-Json: iterations=62 runtime: 81864us
-Json: iterations=63 runtime: 81742us
-Json: iterations=64 runtime: 81549us
-Json: iterations=65 runtime: 81471us
-Json: iterations=66 runtime: 271158us
-Json: iterations=67 runtime: 77801us
+Json: iterations=33 runtime: 63020us
+Json: iterations=34 runtime: 59055us
+Json: iterations=35 runtime: 59718us
+Json: iterations=36 runtime: 59705us
+Json: iterations=37 runtime: 59701us
+Json: iterations=38 runtime: 59516us
+Json: iterations=39 runtime: 59026us
+Json: iterations=40 runtime: 59573us
+Json: iterations=41 runtime: 60194us
+Json: iterations=42 runtime: 59914us
+Json: iterations=43 runtime: 59331us
+Json: iterations=44 runtime: 59903us
+Json: iterations=45 runtime: 59554us
+Json: iterations=46 runtime: 59601us
+Json: iterations=47 runtime: 59259us
+Json: iterations=48 runtime: 59975us
+Json: iterations=49 runtime: 59714us
+Json: iterations=50 runtime: 60096us
+Json: iterations=51 runtime: 63048us
+Json: iterations=52 runtime: 66432us
+Json: iterations=53 runtime: 64388us
+Json: iterations=54 runtime: 59991us
+Json: iterations=55 runtime: 60228us
+Json: iterations=56 runtime: 59533us
+Json: iterations=57 runtime: 59935us
+Json: iterations=58 runtime: 60841us
+Json: iterations=59 runtime: 60513us
+Json: iterations=60 runtime: 60942us
+Json: iterations=61 runtime: 59380us
+Json: iterations=62 runtime: 60493us
+Json: iterations=63 runtime: 60275us
+Json: iterations=64 runtime: 60110us
+Json: iterations=65 runtime: 59604us
+Json: iterations=66 runtime: 60589us
+Json: iterations=67 runtime: 60236us
 Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
@@ -41574,29 +41620,29 @@ Block 0
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-Json: iterations=68 runtime: 147196us
-Json: iterations=69 runtime: 81908us
-Json: iterations=70 runtime: 81763us
-Json: iterations=71 runtime: 81535us
-Json: iterations=72 runtime: 81490us
-Json: iterations=73 runtime: 275136us
-Json: iterations=74 runtime: 82457us
-Json: iterations=75 runtime: 82213us
-Json: iterations=76 runtime: 82052us
-Json: iterations=77 runtime: 81961us
-Json: iterations=78 runtime: 81956us
-Json: iterations=79 runtime: 81691us
-Json: iterations=80 runtime: 81848us
-Json: iterations=81 runtime: 277605us
-Json: iterations=82 runtime: 82312us
-Json: iterations=83 runtime: 82162us
-Json: iterations=84 runtime: 82012us
-Json: iterations=85 runtime: 82056us
-Json: iterations=86 runtime: 81835us
-Json: iterations=87 runtime: 81656us
-Json: iterations=88 runtime: 81606us
-Json: iterations=89 runtime: 277636us
-Json: iterations=90 runtime: 81905us
+Json: iterations=68 runtime: 118557us
+Json: iterations=69 runtime: 60145us
+Json: iterations=70 runtime: 59474us
+Json: iterations=71 runtime: 60225us
+Json: iterations=72 runtime: 60101us
+Json: iterations=73 runtime: 59953us
+Json: iterations=74 runtime: 59326us
+Json: iterations=75 runtime: 59735us
+Json: iterations=76 runtime: 59587us
+Json: iterations=77 runtime: 61439us
+Json: iterations=78 runtime: 59198us
+Json: iterations=79 runtime: 59707us
+Json: iterations=80 runtime: 59949us
+Json: iterations=81 runtime: 60020us
+Json: iterations=82 runtime: 60221us
+Json: iterations=83 runtime: 59282us
+Json: iterations=84 runtime: 59827us
+Json: iterations=85 runtime: 60177us
+Json: iterations=86 runtime: 59900us
+Json: iterations=87 runtime: 59477us
+Json: iterations=88 runtime: 59954us
+Json: iterations=89 runtime: 59638us
+Json: iterations=90 runtime: 59718us
 Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
@@ -41612,42 +41658,42 @@ Block 0
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-Json: iterations=91 runtime: 81990us
-Json: iterations=92 runtime: 81897us
-Json: iterations=93 runtime: 81854us
-Json: iterations=94 runtime: 81751us
-Json: iterations=95 runtime: 81683us
-Json: iterations=96 runtime: 278570us
-Json: iterations=97 runtime: 78229us
-Json: iterations=98 runtime: 79705us
-Json: iterations=99 runtime: 81998us
-Json: iterations=100 runtime: 81821us
-Json: iterations=101 runtime: 81945us
-Json: iterations=102 runtime: 81663us
-Json: iterations=103 runtime: 81607us
-Json: iterations=104 runtime: 278924us
-Json: iterations=105 runtime: 82516us
-Json: iterations=106 runtime: 82348us
-Json: iterations=107 runtime: 82379us
-Json: iterations=108 runtime: 82135us
-Json: iterations=109 runtime: 82062us
-Json: iterations=110 runtime: 81953us
-Json: iterations=111 runtime: 81857us
-Json: iterations=112 runtime: 280367us
-Json: iterations=113 runtime: 82450us
-Json: iterations=114 runtime: 82350us
-Json: iterations=115 runtime: 81865us
-Json: iterations=116 runtime: 81863us
-Json: iterations=117 runtime: 81750us
-Json: iterations=118 runtime: 81773us
-Json: iterations=119 runtime: 81520us
-Json: iterations=120 runtime: 281216us
-Json: iterations=121 runtime: 82498us
-Json: iterations=122 runtime: 82318us
-Json: iterations=123 runtime: 82276us
-Json: iterations=124 runtime: 82106us
-Json: iterations=125 runtime: 81976us
-Json: iterations=126 runtime: 81909us
+Json: iterations=91 runtime: 59741us
+Json: iterations=92 runtime: 58948us
+Json: iterations=93 runtime: 59722us
+Json: iterations=94 runtime: 59405us
+Json: iterations=95 runtime: 59920us
+Json: iterations=96 runtime: 59064us
+Json: iterations=97 runtime: 59730us
+Json: iterations=98 runtime: 59410us
+Json: iterations=99 runtime: 59589us
+Json: iterations=100 runtime: 59473us
+Json: iterations=101 runtime: 58890us
+Json: iterations=102 runtime: 59779us
+Json: iterations=103 runtime: 59727us
+Json: iterations=104 runtime: 59433us
+Json: iterations=105 runtime: 58775us
+Json: iterations=106 runtime: 59243us
+Json: iterations=107 runtime: 59215us
+Json: iterations=108 runtime: 59363us
+Json: iterations=109 runtime: 58765us
+Json: iterations=110 runtime: 59540us
+Json: iterations=111 runtime: 59420us
+Json: iterations=112 runtime: 59372us
+Json: iterations=113 runtime: 59341us
+Json: iterations=114 runtime: 58830us
+Json: iterations=115 runtime: 59400us
+Json: iterations=116 runtime: 59321us
+Json: iterations=117 runtime: 60163us
+Json: iterations=118 runtime: 58929us
+Json: iterations=119 runtime: 59568us
+Json: iterations=120 runtime: 59412us
+Json: iterations=121 runtime: 59555us
+Json: iterations=122 runtime: 59772us
+Json: iterations=123 runtime: 58861us
+Json: iterations=124 runtime: 59682us
+Json: iterations=125 runtime: 59471us
+Json: iterations=126 runtime: 59317us
 Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
@@ -41663,84 +41709,84 @@ Block 0
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-Json: iterations=127 runtime: 280889us
-Json: iterations=128 runtime: 78455us
-Json: iterations=129 runtime: 81308us
-Json: iterations=130 runtime: 82476us
-Json: iterations=131 runtime: 82378us
-Json: iterations=132 runtime: 82203us
-Json: iterations=133 runtime: 82162us
-Json: iterations=134 runtime: 82179us
-Json: iterations=135 runtime: 280871us
-Json: iterations=136 runtime: 82671us
-Json: iterations=137 runtime: 82512us
-Json: iterations=138 runtime: 82048us
-Json: iterations=139 runtime: 82185us
-Json: iterations=140 runtime: 82166us
-Json: iterations=141 runtime: 81813us
-Json: iterations=142 runtime: 81692us
-Json: iterations=143 runtime: 282119us
-Json: iterations=144 runtime: 82633us
-Json: iterations=145 runtime: 82720us
-Json: iterations=146 runtime: 82392us
-Json: iterations=147 runtime: 82276us
-Json: iterations=148 runtime: 82190us
-Json: iterations=149 runtime: 82069us
-Json: iterations=150 runtime: 82125us
-Json: iterations=151 runtime: 281031us
-Json: iterations=152 runtime: 82675us
-Json: iterations=153 runtime: 82549us
-Json: iterations=154 runtime: 82411us
-Json: iterations=155 runtime: 82260us
-Json: iterations=156 runtime: 82369us
-Json: iterations=157 runtime: 82067us
-Json: iterations=158 runtime: 82027us
-Json: iterations=159 runtime: 279819us
-Json: iterations=160 runtime: 81472us
-Json: iterations=161 runtime: 88706us
-Json: iterations=162 runtime: 86229us
-Json: iterations=163 runtime: 82007us
-Json: iterations=164 runtime: 81974us
-Json: iterations=165 runtime: 81838us
-Json: iterations=166 runtime: 81758us
-Json: iterations=167 runtime: 281662us
-Json: iterations=168 runtime: 82714us
-Json: iterations=169 runtime: 82587us
-Json: iterations=170 runtime: 82492us
-Json: iterations=171 runtime: 82370us
-Json: iterations=172 runtime: 82376us
-Json: iterations=173 runtime: 82119us
-Json: iterations=174 runtime: 282465us
-Json: iterations=175 runtime: 82316us
-Json: iterations=176 runtime: 82285us
-Json: iterations=177 runtime: 82389us
-Json: iterations=178 runtime: 82064us
-Json: iterations=179 runtime: 81986us
-Json: iterations=180 runtime: 81874us
-Json: iterations=181 runtime: 81779us
-Json: iterations=182 runtime: 281392us
-Json: iterations=183 runtime: 82475us
-Json: iterations=184 runtime: 82173us
-Json: iterations=185 runtime: 82208us
-Json: iterations=186 runtime: 82056us
-Json: iterations=187 runtime: 82038us
-Json: iterations=188 runtime: 82010us
-Json: iterations=189 runtime: 81751us
-Json: iterations=190 runtime: 280523us
-Json: iterations=191 runtime: 80511us
-Json: iterations=192 runtime: 82354us
-Json: iterations=193 runtime: 82241us
-Json: iterations=194 runtime: 82340us
-Json: iterations=195 runtime: 82030us
-Json: iterations=196 runtime: 81895us
-Json: iterations=197 runtime: 81884us
-Json: iterations=198 runtime: 282680us
-Json: iterations=199 runtime: 82602us
-Json: iterations=200 runtime: 82322us
-Json: iterations=201 runtime: 82194us
-Json: iterations=202 runtime: 82142us
-Json: iterations=203 runtime: 82050us
-Json: iterations=204 runtime: 81967us
+Json: iterations=127 runtime: 58822us
+Json: iterations=128 runtime: 59757us
+Json: iterations=129 runtime: 59378us
+Json: iterations=130 runtime: 59362us
+Json: iterations=131 runtime: 59576us
+Json: iterations=132 runtime: 58846us
+Json: iterations=133 runtime: 59711us
+Json: iterations=134 runtime: 59435us
+Json: iterations=135 runtime: 59485us
+Json: iterations=136 runtime: 58879us
+Json: iterations=137 runtime: 59392us
+Json: iterations=138 runtime: 59414us
+Json: iterations=139 runtime: 59551us
+Json: iterations=140 runtime: 58863us
+Json: iterations=141 runtime: 59678us
+Json: iterations=142 runtime: 59980us
+Json: iterations=143 runtime: 59656us
+Json: iterations=144 runtime: 59856us
+Json: iterations=145 runtime: 58878us
+Json: iterations=146 runtime: 59646us
+Json: iterations=147 runtime: 59564us
+Json: iterations=148 runtime: 59295us
+Json: iterations=149 runtime: 58892us
+Json: iterations=150 runtime: 59464us
+Json: iterations=151 runtime: 59611us
+Json: iterations=152 runtime: 59472us
+Json: iterations=153 runtime: 59541us
+Json: iterations=154 runtime: 58857us
+Json: iterations=155 runtime: 59642us
+Json: iterations=156 runtime: 59872us
+Json: iterations=157 runtime: 59517us
+Json: iterations=158 runtime: 58816us
+Json: iterations=159 runtime: 59466us
+Json: iterations=160 runtime: 59622us
+Json: iterations=161 runtime: 59401us
+Json: iterations=162 runtime: 64022us
+Json: iterations=163 runtime: 58774us
+Json: iterations=164 runtime: 59532us
+Json: iterations=165 runtime: 59523us
+Json: iterations=166 runtime: 59359us
+Json: iterations=167 runtime: 58798us
+Json: iterations=168 runtime: 59455us
+Json: iterations=169 runtime: 59235us
+Json: iterations=170 runtime: 59254us
+Json: iterations=171 runtime: 59314us
+Json: iterations=172 runtime: 59017us
+Json: iterations=173 runtime: 59666us
+Json: iterations=174 runtime: 59422us
+Json: iterations=175 runtime: 59738us
+Json: iterations=176 runtime: 58858us
+Json: iterations=177 runtime: 59724us
+Json: iterations=178 runtime: 59269us
+Json: iterations=179 runtime: 60024us
+Json: iterations=180 runtime: 59107us
+Json: iterations=181 runtime: 59846us
+Json: iterations=182 runtime: 59761us
+Json: iterations=183 runtime: 59629us
+Json: iterations=184 runtime: 59759us
+Json: iterations=185 runtime: 58842us
+Json: iterations=186 runtime: 59669us
+Json: iterations=187 runtime: 59571us
+Json: iterations=188 runtime: 59403us
+Json: iterations=189 runtime: 58806us
+Json: iterations=190 runtime: 59277us
+Json: iterations=191 runtime: 59425us
+Json: iterations=192 runtime: 59483us
+Json: iterations=193 runtime: 59268us
+Json: iterations=194 runtime: 58761us
+Json: iterations=195 runtime: 59558us
+Json: iterations=196 runtime: 59391us
+Json: iterations=197 runtime: 59440us
+Json: iterations=198 runtime: 58804us
+Json: iterations=199 runtime: 59510us
+Json: iterations=200 runtime: 59173us
+Json: iterations=201 runtime: 59482us
+Json: iterations=202 runtime: 59334us
+Json: iterations=203 runtime: 58858us
+Json: iterations=204 runtime: 59344us
 Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
@@ -46011,231 +46057,231 @@ Block 154
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-Json: iterations=205 runtime: 194692us
-Json: iterations=206 runtime: 282443us
-Json: iterations=207 runtime: 82433us
-Json: iterations=208 runtime: 82284us
-Json: iterations=209 runtime: 82252us
-Json: iterations=210 runtime: 82264us
-Json: iterations=211 runtime: 82010us
-Json: iterations=212 runtime: 81910us
-Json: iterations=213 runtime: 81790us
-Json: iterations=214 runtime: 281888us
-Json: iterations=215 runtime: 82636us
-Json: iterations=216 runtime: 82300us
-Json: iterations=217 runtime: 82121us
-Json: iterations=218 runtime: 82164us
-Json: iterations=219 runtime: 81986us
-Json: iterations=220 runtime: 81867us
-Json: iterations=221 runtime: 82074us
-Json: iterations=222 runtime: 280861us
-Json: iterations=223 runtime: 82406us
-Json: iterations=224 runtime: 82328us
-Json: iterations=225 runtime: 82312us
-Json: iterations=226 runtime: 82280us
-Json: iterations=227 runtime: 82032us
-Json: iterations=228 runtime: 81935us
-Json: iterations=229 runtime: 81798us
-Json: iterations=230 runtime: 283409us
-Json: iterations=231 runtime: 82634us
-Json: iterations=232 runtime: 82527us
-Json: iterations=233 runtime: 82179us
-Json: iterations=234 runtime: 82141us
-Json: iterations=235 runtime: 82021us
-Json: iterations=236 runtime: 81925us
-Json: iterations=237 runtime: 282485us
-Json: iterations=238 runtime: 82561us
-Json: iterations=239 runtime: 82448us
-Json: iterations=240 runtime: 82311us
-Json: iterations=241 runtime: 82268us
-Json: iterations=242 runtime: 82071us
-Json: iterations=243 runtime: 82183us
-Json: iterations=244 runtime: 81974us
-Json: iterations=245 runtime: 282478us
-Json: iterations=246 runtime: 82359us
-Json: iterations=247 runtime: 82365us
-Json: iterations=248 runtime: 82459us
-Json: iterations=249 runtime: 82148us
-Json: iterations=250 runtime: 82145us
-Json: iterations=251 runtime: 82015us
-Json: iterations=252 runtime: 81886us
-Json: iterations=253 runtime: 280724us
-Json: iterations=254 runtime: 82194us
-Json: iterations=255 runtime: 82365us
-Json: iterations=256 runtime: 82329us
-Json: iterations=257 runtime: 82270us
-Json: iterations=258 runtime: 82086us
-Json: iterations=259 runtime: 82198us
-Json: iterations=260 runtime: 81882us
-Json: iterations=261 runtime: 282664us
-Json: iterations=262 runtime: 82444us
-Json: iterations=263 runtime: 82443us
-Json: iterations=264 runtime: 82429us
-Json: iterations=265 runtime: 82208us
-Json: iterations=266 runtime: 82161us
-Json: iterations=267 runtime: 82042us
-Json: iterations=268 runtime: 81931us
-Json: iterations=269 runtime: 282700us
-Json: iterations=270 runtime: 82649us
-Json: iterations=271 runtime: 82417us
-Json: iterations=272 runtime: 82270us
-Json: iterations=273 runtime: 82275us
-Json: iterations=274 runtime: 82098us
-Json: iterations=275 runtime: 82099us
-Json: iterations=276 runtime: 81927us
-Json: iterations=277 runtime: 283245us
-Json: iterations=278 runtime: 82567us
-Json: iterations=279 runtime: 82398us
-Json: iterations=280 runtime: 82238us
-Json: iterations=281 runtime: 82426us
-Json: iterations=282 runtime: 82071us
-Json: iterations=283 runtime: 82006us
-Json: iterations=284 runtime: 81898us
-Json: iterations=285 runtime: 281192us
-Json: iterations=286 runtime: 82686us
-Json: iterations=287 runtime: 82400us
-Json: iterations=288 runtime: 82324us
-Json: iterations=289 runtime: 82234us
-Json: iterations=290 runtime: 82077us
-Json: iterations=291 runtime: 82075us
-Json: iterations=292 runtime: 82168us
-Json: iterations=293 runtime: 283043us
-Json: iterations=294 runtime: 82475us
-Json: iterations=295 runtime: 82407us
-Json: iterations=296 runtime: 82305us
-Json: iterations=297 runtime: 82356us
-Json: iterations=298 runtime: 82120us
-Json: iterations=299 runtime: 82085us
-Json: iterations=300 runtime: 282467us
-Json: iterations=301 runtime: 82519us
-Json: iterations=302 runtime: 82661us
-Json: iterations=303 runtime: 82402us
-Json: iterations=304 runtime: 82253us
-Json: iterations=305 runtime: 82236us
-Json: iterations=306 runtime: 82035us
-Json: iterations=307 runtime: 81962us
-Json: iterations=308 runtime: 283152us
-Json: iterations=309 runtime: 86152us
-Json: iterations=310 runtime: 119537us
-Json: iterations=311 runtime: 82375us
-Json: iterations=312 runtime: 82233us
-Json: iterations=313 runtime: 82371us
-Json: iterations=314 runtime: 82144us
-Json: iterations=315 runtime: 81995us
-Json: iterations=316 runtime: 282515us
-Json: iterations=317 runtime: 82645us
-Json: iterations=318 runtime: 82454us
-Json: iterations=319 runtime: 82466us
-Json: iterations=320 runtime: 82360us
-Json: iterations=321 runtime: 82207us
-Json: iterations=322 runtime: 82119us
-Json: iterations=323 runtime: 81996us
-Json: iterations=324 runtime: 282981us
-Json: iterations=325 runtime: 82609us
-Json: iterations=326 runtime: 82448us
-Json: iterations=327 runtime: 82440us
-Json: iterations=328 runtime: 82380us
-Json: iterations=329 runtime: 82151us
-Json: iterations=330 runtime: 82323us
-Json: iterations=331 runtime: 81946us
-Json: iterations=332 runtime: 282111us
-Json: iterations=333 runtime: 82575us
-Json: iterations=334 runtime: 82454us
-Json: iterations=335 runtime: 82547us
-Json: iterations=336 runtime: 82268us
-Json: iterations=337 runtime: 82164us
-Json: iterations=338 runtime: 82125us
-Json: iterations=339 runtime: 82057us
-Json: iterations=340 runtime: 283480us
-Json: iterations=341 runtime: 82607us
-Json: iterations=342 runtime: 82364us
-Json: iterations=343 runtime: 82319us
-Json: iterations=344 runtime: 82246us
-Json: iterations=345 runtime: 82068us
-Json: iterations=346 runtime: 82344us
-Json: iterations=347 runtime: 81963us
-Json: iterations=348 runtime: 281167us
-Json: iterations=349 runtime: 82573us
-Json: iterations=350 runtime: 82396us
-Json: iterations=351 runtime: 82522us
-Json: iterations=352 runtime: 82269us
-Json: iterations=353 runtime: 82181us
-Json: iterations=354 runtime: 82040us
-Json: iterations=355 runtime: 82054us
-Json: iterations=356 runtime: 281982us
-Json: iterations=357 runtime: 82697us
-Json: iterations=358 runtime: 82487us
-Json: iterations=359 runtime: 82417us
-Json: iterations=360 runtime: 82203us
-Json: iterations=361 runtime: 82162us
-Json: iterations=362 runtime: 82250us
-Json: iterations=363 runtime: 282304us
-Json: iterations=364 runtime: 82574us
-Json: iterations=365 runtime: 82578us
-Json: iterations=366 runtime: 82413us
-Json: iterations=367 runtime: 82296us
-Json: iterations=368 runtime: 82406us
-Json: iterations=369 runtime: 82155us
-Json: iterations=370 runtime: 82062us
-Json: iterations=371 runtime: 282454us
-Json: iterations=372 runtime: 82578us
-Json: iterations=373 runtime: 82610us
-Json: iterations=374 runtime: 82383us
-Json: iterations=375 runtime: 82378us
-Json: iterations=376 runtime: 82264us
-Json: iterations=377 runtime: 82107us
-Json: iterations=378 runtime: 82209us
-Json: iterations=379 runtime: 281755us
-Json: iterations=380 runtime: 82558us
-Json: iterations=381 runtime: 82543us
-Json: iterations=382 runtime: 82401us
-Json: iterations=383 runtime: 82278us
-Json: iterations=384 runtime: 82414us
-Json: iterations=385 runtime: 82122us
-Json: iterations=386 runtime: 82096us
-Json: iterations=387 runtime: 283595us
-Json: iterations=388 runtime: 82632us
-Json: iterations=389 runtime: 82642us
-Json: iterations=390 runtime: 82361us
-Json: iterations=391 runtime: 82384us
-Json: iterations=392 runtime: 82206us
-Json: iterations=393 runtime: 82118us
-Json: iterations=394 runtime: 82011us
-Json: iterations=395 runtime: 282660us
-Json: iterations=396 runtime: 82545us
-Json: iterations=397 runtime: 82447us
-Json: iterations=398 runtime: 82334us
-Json: iterations=399 runtime: 82368us
-Json: iterations=400 runtime: 82349us
-Json: iterations=401 runtime: 82069us
-Json: iterations=402 runtime: 82008us
-Json: iterations=403 runtime: 282542us
-Json: iterations=404 runtime: 82544us
-Json: iterations=405 runtime: 85719us
-Json: iterations=406 runtime: 82582us
-Json: iterations=407 runtime: 82311us
-Json: iterations=408 runtime: 82165us
-Json: iterations=409 runtime: 82067us
-Json: iterations=410 runtime: 81958us
-Json: iterations=411 runtime: 283681us
-Json: iterations=412 runtime: 82585us
-Json: iterations=413 runtime: 82580us
-Json: iterations=414 runtime: 82293us
-Json: iterations=415 runtime: 82324us
-Json: iterations=416 runtime: 82358us
-Json: iterations=417 runtime: 82120us
-Json: iterations=418 runtime: 81933us
-Json: iterations=419 runtime: 283058us
-Json: iterations=420 runtime: 83006us
-Json: iterations=421 runtime: 82874us
-Json: iterations=422 runtime: 82921us
-Json: iterations=423 runtime: 82539us
-Json: iterations=424 runtime: 82112us
-Json: iterations=425 runtime: 82106us
-Json: iterations=426 runtime: 282144us
-Json: iterations=427 runtime: 83177us
-Json: iterations=428 runtime: 83001us
-Json: iterations=429 runtime: 82844us
+Json: iterations=205 runtime: 159050us
+Json: iterations=206 runtime: 59296us
+Json: iterations=207 runtime: 58802us
+Json: iterations=208 runtime: 59377us
+Json: iterations=209 runtime: 61840us
+Json: iterations=210 runtime: 59488us
+Json: iterations=211 runtime: 58781us
+Json: iterations=212 runtime: 59239us
+Json: iterations=213 runtime: 59383us
+Json: iterations=214 runtime: 59380us
+Json: iterations=215 runtime: 59306us
+Json: iterations=216 runtime: 58812us
+Json: iterations=217 runtime: 59184us
+Json: iterations=218 runtime: 59332us
+Json: iterations=219 runtime: 59246us
+Json: iterations=220 runtime: 58784us
+Json: iterations=221 runtime: 59387us
+Json: iterations=222 runtime: 59631us
+Json: iterations=223 runtime: 59486us
+Json: iterations=224 runtime: 59491us
+Json: iterations=225 runtime: 58905us
+Json: iterations=226 runtime: 59512us
+Json: iterations=227 runtime: 59218us
+Json: iterations=228 runtime: 59447us
+Json: iterations=229 runtime: 58824us
+Json: iterations=230 runtime: 59496us
+Json: iterations=231 runtime: 59498us
+Json: iterations=232 runtime: 59537us
+Json: iterations=233 runtime: 59660us
+Json: iterations=234 runtime: 58881us
+Json: iterations=235 runtime: 59630us
+Json: iterations=236 runtime: 59297us
+Json: iterations=237 runtime: 59469us
+Json: iterations=238 runtime: 58905us
+Json: iterations=239 runtime: 59374us
+Json: iterations=240 runtime: 59401us
+Json: iterations=241 runtime: 59564us
+Json: iterations=242 runtime: 58879us
+Json: iterations=243 runtime: 59437us
+Json: iterations=244 runtime: 59578us
+Json: iterations=245 runtime: 59618us
+Json: iterations=246 runtime: 59555us
+Json: iterations=247 runtime: 58902us
+Json: iterations=248 runtime: 59410us
+Json: iterations=249 runtime: 59437us
+Json: iterations=250 runtime: 59509us
+Json: iterations=251 runtime: 58867us
+Json: iterations=252 runtime: 59624us
+Json: iterations=253 runtime: 59511us
+Json: iterations=254 runtime: 59456us
+Json: iterations=255 runtime: 59500us
+Json: iterations=256 runtime: 58780us
+Json: iterations=257 runtime: 59670us
+Json: iterations=258 runtime: 59288us
+Json: iterations=259 runtime: 59489us
+Json: iterations=260 runtime: 58923us
+Json: iterations=261 runtime: 59466us
+Json: iterations=262 runtime: 60060us
+Json: iterations=263 runtime: 59967us
+Json: iterations=264 runtime: 59790us
+Json: iterations=265 runtime: 58789us
+Json: iterations=266 runtime: 59568us
+Json: iterations=267 runtime: 59607us
+Json: iterations=268 runtime: 59547us
+Json: iterations=269 runtime: 58884us
+Json: iterations=270 runtime: 59582us
+Json: iterations=271 runtime: 59555us
+Json: iterations=272 runtime: 59720us
+Json: iterations=273 runtime: 59660us
+Json: iterations=274 runtime: 58879us
+Json: iterations=275 runtime: 59674us
+Json: iterations=276 runtime: 59720us
+Json: iterations=277 runtime: 59624us
+Json: iterations=278 runtime: 58858us
+Json: iterations=279 runtime: 59419us
+Json: iterations=280 runtime: 59609us
+Json: iterations=281 runtime: 59437us
+Json: iterations=282 runtime: 58829us
+Json: iterations=283 runtime: 59421us
+Json: iterations=284 runtime: 59493us
+Json: iterations=285 runtime: 59635us
+Json: iterations=286 runtime: 59594us
+Json: iterations=287 runtime: 58769us
+Json: iterations=288 runtime: 59512us
+Json: iterations=289 runtime: 59529us
+Json: iterations=290 runtime: 59412us
+Json: iterations=291 runtime: 58885us
+Json: iterations=292 runtime: 59359us
+Json: iterations=293 runtime: 59513us
+Json: iterations=294 runtime: 59594us
+Json: iterations=295 runtime: 59436us
+Json: iterations=296 runtime: 58939us
+Json: iterations=297 runtime: 59525us
+Json: iterations=298 runtime: 59587us
+Json: iterations=299 runtime: 59485us
+Json: iterations=300 runtime: 58916us
+Json: iterations=301 runtime: 59593us
+Json: iterations=302 runtime: 59369us
+Json: iterations=303 runtime: 59580us
+Json: iterations=304 runtime: 59582us
+Json: iterations=305 runtime: 58872us
+Json: iterations=306 runtime: 59490us
+Json: iterations=307 runtime: 59410us
+Json: iterations=308 runtime: 59700us
+Json: iterations=309 runtime: 58923us
+Json: iterations=310 runtime: 59381us
+Json: iterations=311 runtime: 59293us
+Json: iterations=312 runtime: 59559us
+Json: iterations=313 runtime: 58924us
+Json: iterations=314 runtime: 59462us
+Json: iterations=315 runtime: 59422us
+Json: iterations=316 runtime: 59666us
+Json: iterations=317 runtime: 59501us
+Json: iterations=318 runtime: 58802us
+Json: iterations=319 runtime: 59414us
+Json: iterations=320 runtime: 59411us
+Json: iterations=321 runtime: 59556us
+Json: iterations=322 runtime: 58847us
+Json: iterations=323 runtime: 59530us
+Json: iterations=324 runtime: 59465us
+Json: iterations=325 runtime: 59384us
+Json: iterations=326 runtime: 59267us
+Json: iterations=327 runtime: 58806us
+Json: iterations=328 runtime: 59437us
+Json: iterations=329 runtime: 59453us
+Json: iterations=330 runtime: 59325us
+Json: iterations=331 runtime: 58776us
+Json: iterations=332 runtime: 59305us
+Json: iterations=333 runtime: 59309us
+Json: iterations=334 runtime: 59233us
+Json: iterations=335 runtime: 59299us
+Json: iterations=336 runtime: 58789us
+Json: iterations=337 runtime: 59444us
+Json: iterations=338 runtime: 59347us
+Json: iterations=339 runtime: 59748us
+Json: iterations=340 runtime: 58742us
+Json: iterations=341 runtime: 59433us
+Json: iterations=342 runtime: 59178us
+Json: iterations=343 runtime: 59205us
+Json: iterations=344 runtime: 58727us
+Json: iterations=345 runtime: 59334us
+Json: iterations=346 runtime: 59783us
+Json: iterations=347 runtime: 59800us
+Json: iterations=348 runtime: 59573us
+Json: iterations=349 runtime: 58745us
+Json: iterations=350 runtime: 59308us
+Json: iterations=351 runtime: 59431us
+Json: iterations=352 runtime: 59215us
+Json: iterations=353 runtime: 58707us
+Json: iterations=354 runtime: 59327us
+Json: iterations=355 runtime: 59192us
+Json: iterations=356 runtime: 59359us
+Json: iterations=357 runtime: 59498us
+Json: iterations=358 runtime: 58767us
+Json: iterations=359 runtime: 59479us
+Json: iterations=360 runtime: 59337us
+Json: iterations=361 runtime: 59545us
+Json: iterations=362 runtime: 58781us
+Json: iterations=363 runtime: 59394us
+Json: iterations=364 runtime: 59389us
+Json: iterations=365 runtime: 59255us
+Json: iterations=366 runtime: 59271us
+Json: iterations=367 runtime: 58749us
+Json: iterations=368 runtime: 59545us
+Json: iterations=369 runtime: 59486us
+Json: iterations=370 runtime: 59569us
+Json: iterations=371 runtime: 58768us
+Json: iterations=372 runtime: 59493us
+Json: iterations=373 runtime: 59439us
+Json: iterations=374 runtime: 59340us
+Json: iterations=375 runtime: 58758us
+Json: iterations=376 runtime: 59431us
+Json: iterations=377 runtime: 59383us
+Json: iterations=378 runtime: 59304us
+Json: iterations=379 runtime: 59499us
+Json: iterations=380 runtime: 58813us
+Json: iterations=381 runtime: 59414us
+Json: iterations=382 runtime: 59586us
+Json: iterations=383 runtime: 59243us
+Json: iterations=384 runtime: 58753us
+Json: iterations=385 runtime: 59365us
+Json: iterations=386 runtime: 59536us
+Json: iterations=387 runtime: 59391us
+Json: iterations=388 runtime: 59383us
+Json: iterations=389 runtime: 58799us
+Json: iterations=390 runtime: 59282us
+Json: iterations=391 runtime: 59629us
+Json: iterations=392 runtime: 59428us
+Json: iterations=393 runtime: 58798us
+Json: iterations=394 runtime: 59213us
+Json: iterations=395 runtime: 59314us
+Json: iterations=396 runtime: 59272us
+Json: iterations=397 runtime: 59386us
+Json: iterations=398 runtime: 58789us
+Json: iterations=399 runtime: 59347us
+Json: iterations=400 runtime: 59485us
+Json: iterations=401 runtime: 59393us
+Json: iterations=402 runtime: 58763us
+Json: iterations=403 runtime: 59589us
+Json: iterations=404 runtime: 59352us
+Json: iterations=405 runtime: 59374us
+Json: iterations=406 runtime: 59474us
+Json: iterations=407 runtime: 58742us
+Json: iterations=408 runtime: 59433us
+Json: iterations=409 runtime: 59280us
+Json: iterations=410 runtime: 59610us
+Json: iterations=411 runtime: 58795us
+Json: iterations=412 runtime: 59489us
+Json: iterations=413 runtime: 59728us
+Json: iterations=414 runtime: 59237us
+Json: iterations=415 runtime: 58758us
+Json: iterations=416 runtime: 59209us
+Json: iterations=417 runtime: 59380us
+Json: iterations=418 runtime: 59200us
+Json: iterations=419 runtime: 59380us
+Json: iterations=420 runtime: 58750us
+Json: iterations=421 runtime: 59417us
+Json: iterations=422 runtime: 59438us
+Json: iterations=423 runtime: 59723us
+Json: iterations=424 runtime: 58753us
+Json: iterations=425 runtime: 59298us
+Json: iterations=426 runtime: 59292us
+Json: iterations=427 runtime: 59220us
+Json: iterations=428 runtime: 59378us
+Json: iterations=429 runtime: 58776us
 Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
@@ -46583,77 +46629,77 @@ Block 31
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-Json: iterations=430 runtime: 82739us
-Json: iterations=431 runtime: 82568us
-Json: iterations=432 runtime: 82514us
-Json: iterations=433 runtime: 82414us
-Json: iterations=434 runtime: 282920us
-Json: iterations=435 runtime: 82744us
-Json: iterations=436 runtime: 82509us
-Json: iterations=437 runtime: 82376us
-Json: iterations=438 runtime: 82451us
-Json: iterations=439 runtime: 82191us
-Json: iterations=440 runtime: 82201us
-Json: iterations=441 runtime: 82105us
-Json: iterations=442 runtime: 284029us
-Json: iterations=443 runtime: 83031us
-Json: iterations=444 runtime: 83159us
-Json: iterations=445 runtime: 82794us
-Json: iterations=446 runtime: 82755us
-Json: iterations=447 runtime: 82664us
-Json: iterations=448 runtime: 82491us
-Json: iterations=449 runtime: 82611us
-Json: iterations=450 runtime: 283587us
-Json: iterations=451 runtime: 82562us
-Json: iterations=452 runtime: 82440us
-Json: iterations=453 runtime: 82395us
-Json: iterations=454 runtime: 82317us
-Json: iterations=455 runtime: 82387us
-Json: iterations=456 runtime: 82122us
-Json: iterations=457 runtime: 81986us
-Json: iterations=458 runtime: 283567us
-Json: iterations=459 runtime: 83010us
-Json: iterations=460 runtime: 83144us
-Json: iterations=461 runtime: 82375us
-Json: iterations=462 runtime: 82251us
-Json: iterations=463 runtime: 82162us
-Json: iterations=464 runtime: 82092us
-Json: iterations=465 runtime: 82102us
-Json: iterations=466 runtime: 282195us
-Json: iterations=467 runtime: 83113us
-Json: iterations=468 runtime: 82834us
-Json: iterations=469 runtime: 82770us
-Json: iterations=470 runtime: 82650us
-Json: iterations=471 runtime: 82330us
-Json: iterations=472 runtime: 82029us
-Json: iterations=473 runtime: 82048us
-Json: iterations=474 runtime: 283440us
-Json: iterations=475 runtime: 82945us
-Json: iterations=476 runtime: 83096us
-Json: iterations=477 runtime: 82766us
-Json: iterations=478 runtime: 82719us
-Json: iterations=479 runtime: 82551us
-Json: iterations=480 runtime: 82463us
-Json: iterations=481 runtime: 282036us
-Json: iterations=482 runtime: 83174us
-Json: iterations=483 runtime: 83004us
-Json: iterations=484 runtime: 82845us
-Json: iterations=485 runtime: 82762us
-Json: iterations=486 runtime: 82613us
-Json: iterations=487 runtime: 82675us
-Json: iterations=488 runtime: 82427us
-Json: iterations=489 runtime: 281602us
-Json: iterations=490 runtime: 83094us
-Json: iterations=491 runtime: 83001us
-Json: iterations=492 runtime: 82787us
-Json: iterations=493 runtime: 82916us
-Json: iterations=494 runtime: 82604us
-Json: iterations=495 runtime: 82553us
-Json: iterations=496 runtime: 82392us
-Json: iterations=497 runtime: 282696us
-Json: iterations=498 runtime: 82920us
-Json: iterations=499 runtime: 82524us
-Json: iterations=500 runtime: 82407us
+Json: iterations=430 runtime: 59894us
+Json: iterations=431 runtime: 60049us
+Json: iterations=432 runtime: 59742us
+Json: iterations=433 runtime: 58813us
+Json: iterations=434 runtime: 59534us
+Json: iterations=435 runtime: 79713us
+Json: iterations=436 runtime: 120847us
+Json: iterations=437 runtime: 59329us
+Json: iterations=438 runtime: 58771us
+Json: iterations=439 runtime: 59393us
+Json: iterations=440 runtime: 59267us
+Json: iterations=441 runtime: 59316us
+Json: iterations=442 runtime: 58780us
+Json: iterations=443 runtime: 59278us
+Json: iterations=444 runtime: 59347us
+Json: iterations=445 runtime: 59688us
+Json: iterations=446 runtime: 59309us
+Json: iterations=447 runtime: 59378us
+Json: iterations=448 runtime: 59271us
+Json: iterations=449 runtime: 59311us
+Json: iterations=450 runtime: 59252us
+Json: iterations=451 runtime: 58797us
+Json: iterations=452 runtime: 59291us
+Json: iterations=453 runtime: 59270us
+Json: iterations=454 runtime: 59453us
+Json: iterations=455 runtime: 58766us
+Json: iterations=456 runtime: 59741us
+Json: iterations=457 runtime: 59593us
+Json: iterations=458 runtime: 59733us
+Json: iterations=459 runtime: 59382us
+Json: iterations=460 runtime: 59367us
+Json: iterations=461 runtime: 59597us
+Json: iterations=462 runtime: 59514us
+Json: iterations=463 runtime: 59881us
+Json: iterations=464 runtime: 58866us
+Json: iterations=465 runtime: 59792us
+Json: iterations=466 runtime: 59653us
+Json: iterations=467 runtime: 59381us
+Json: iterations=468 runtime: 59840us
+Json: iterations=469 runtime: 58987us
+Json: iterations=470 runtime: 60006us
+Json: iterations=471 runtime: 59636us
+Json: iterations=472 runtime: 59358us
+Json: iterations=473 runtime: 58925us
+Json: iterations=474 runtime: 59366us
+Json: iterations=475 runtime: 59380us
+Json: iterations=476 runtime: 59527us
+Json: iterations=477 runtime: 58859us
+Json: iterations=478 runtime: 59318us
+Json: iterations=479 runtime: 59332us
+Json: iterations=480 runtime: 59416us
+Json: iterations=481 runtime: 59456us
+Json: iterations=482 runtime: 58955us
+Json: iterations=483 runtime: 59385us
+Json: iterations=484 runtime: 59682us
+Json: iterations=485 runtime: 59606us
+Json: iterations=486 runtime: 59010us
+Json: iterations=487 runtime: 59679us
+Json: iterations=488 runtime: 59436us
+Json: iterations=489 runtime: 59729us
+Json: iterations=490 runtime: 59607us
+Json: iterations=491 runtime: 58923us
+Json: iterations=492 runtime: 59393us
+Json: iterations=493 runtime: 59399us
+Json: iterations=494 runtime: 59491us
+Json: iterations=495 runtime: 58846us
+Json: iterations=496 runtime: 59398us
+Json: iterations=497 runtime: 59495us
+Json: iterations=498 runtime: 59338us
+Json: iterations=499 runtime: 59307us
+Json: iterations=500 runtime: 58849us
 Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
@@ -46721,7 +46767,7 @@ Block 0
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-Json: iterations=500 average: 109109us total: 54554842us
+Json: iterations=500 average: 60977us total: 30488874us
 
 
 === HumphreysDebugDataPhase ===
@@ -46737,5 +46783,5 @@ Block 0
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-Total Runtime: 54554842us
-Bubo.RDTSC.Harness.main Total RDTSC cycles: 181135042638
+Total Runtime: 30488874us
+Bubo.RDTSC.Harness.main Total RDTSC cycles: 101270447906

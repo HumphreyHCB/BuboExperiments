@@ -1658,20 +1658,7 @@ Block 62
 === End HumphreysDebugDataPhase ===
 java.util.HashMap.putVal(int, java.lang.Object, java.lang.Object, boolean, boolean)java.lang.Object -1 graphSignature differs 71c7befc4bcc50903c01cb500806055811a71080bd754d077284439fcd10103c != 5a74e12f320f5360d51b0bb3946f087ce2dce5afa144b15d312a3acc1621c4cf
 === HumphreysDebugDataPhase ===
-Compilation: 58-java.util.HashMap$Node.<init>(int, Object, Object, HashMap$Node)
-Number of loops: 0
-
-Block 0
-  Successors:
-  Predecessors:
-  In loop: <none>
-  Source positions in block:
-    HotSpotMethod<HashMap$Node.<init>(int, Object, Object, HashMap$Node)>
- BuboLoopMakers: 
-
-=== End HumphreysDebugDataPhase ===
-=== HumphreysDebugDataPhase ===
-Compilation: 59-java.lang.String.equals(Object)
+Compilation: 58-java.lang.String.equals(Object)
 Number of loops: 1
 
 Block 0
@@ -1923,7 +1910,7 @@ Block 22
 === End HumphreysDebugDataPhase ===
 java.lang.String.equals(java.lang.Object)boolean -1 graphSignature differs 240f841b413bb8bd2af4877cb3753eac11d3bdc482d702e067df992e72784ebb != 2d841e5f6ff33687ba2a8e89c73735b82c892266d476f740b43f9fc2b4d21873
 === HumphreysDebugDataPhase ===
-Compilation: 60-java.util.KeyValueHolder.getKey()
+Compilation: 59-java.util.KeyValueHolder.getKey()
 Number of loops: 0
 
 Block 0
@@ -1936,7 +1923,7 @@ Block 0
 
 === End HumphreysDebugDataPhase ===
 === HumphreysDebugDataPhase ===
-Compilation: 61-java.util.KeyValueHolder.getValue()
+Compilation: 60-java.util.KeyValueHolder.getValue()
 Number of loops: 0
 
 Block 0
@@ -1949,7 +1936,7 @@ Block 0
 
 === End HumphreysDebugDataPhase ===
 === HumphreysDebugDataPhase ===
-Compilation: 62-java.lang.module.ModuleDescriptor.packages()
+Compilation: 61-java.lang.module.ModuleDescriptor.packages()
 Number of loops: 0
 
 Block 0
@@ -1962,7 +1949,7 @@ Block 0
 
 === End HumphreysDebugDataPhase ===
 === HumphreysDebugDataPhase ===
-Compilation: 63-java.lang.module.ResolvedModule.reference()
+Compilation: 62-java.lang.module.ResolvedModule.reference()
 Number of loops: 0
 
 Block 0
@@ -1971,6 +1958,19 @@ Block 0
   In loop: <none>
   Source positions in block:
     HotSpotMethod<ResolvedModule.reference()>
+ BuboLoopMakers: 
+
+=== End HumphreysDebugDataPhase ===
+=== HumphreysDebugDataPhase ===
+Compilation: 63-java.util.HashMap$Node.<init>(int, Object, Object, HashMap$Node)
+Number of loops: 0
+
+Block 0
+  Successors:
+  Predecessors:
+  In loop: <none>
+  Source positions in block:
+    HotSpotMethod<HashMap$Node.<init>(int, Object, Object, HashMap$Node)>
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
@@ -2062,20 +2062,7 @@ Block 0
 
 === End HumphreysDebugDataPhase ===
 === HumphreysDebugDataPhase ===
-Compilation: 71-java.lang.module.ResolvedModule.configuration()
-Number of loops: 0
-
-Block 0
-  Successors:
-  Predecessors:
-  In loop: <none>
-  Source positions in block:
-    HotSpotMethod<ResolvedModule.configuration()>
- BuboLoopMakers: 
-
-=== End HumphreysDebugDataPhase ===
-=== HumphreysDebugDataPhase ===
-Compilation: 73-java.util.HashMap.resize()
+Compilation: 69-java.util.HashMap.resize()
 Number of loops: 3
 
 Block 0
@@ -3023,6 +3010,19 @@ Block 87
 === End HumphreysDebugDataPhase ===
 java.util.HashMap.resize()java.util.HashMap$Node[] -1 graphSignature differs 8621339e67ed630b148c0b60d4ece2a8f5e4dc640c7e625f721a8babedbc3813 != 907f32e8439d3100299993dcad76560e08b0f705baa3a6e36f739c5640084aa9
 === HumphreysDebugDataPhase ===
+Compilation: 72-java.lang.module.ResolvedModule.configuration()
+Number of loops: 0
+
+Block 0
+  Successors:
+  Predecessors:
+  In loop: <none>
+  Source positions in block:
+    HotSpotMethod<ResolvedModule.configuration()>
+ BuboLoopMakers: 
+
+=== End HumphreysDebugDataPhase ===
+=== HumphreysDebugDataPhase ===
 Compilation: 74-java.lang.module.ModuleDescriptor.isOpen()
 Number of loops: 0
 
@@ -3051,7 +3051,7 @@ Block 0
 Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
-Compilation: 80-java.util.zip.ZipCoder$UTF8ZipCoder.isUTF8()
+Compilation: 81-java.util.zip.ZipCoder$UTF8ZipCoder.isUTF8()
 Number of loops: 0
 
 Block 0
@@ -5990,7 +5990,20 @@ Block 0
 
 === End HumphreysDebugDataPhase ===
 === HumphreysDebugDataPhase ===
-Compilation: 110-java.lang.StringLatin1.equals(byte[], byte[])
+Compilation: 111-jdk.internal.util.WeakReferenceKey.hashCode()
+Number of loops: 0
+
+Block 0
+  Successors:
+  Predecessors:
+  In loop: <none>
+  Source positions in block:
+    HotSpotMethod<WeakReferenceKey.hashCode()>
+ BuboLoopMakers: 
+
+=== End HumphreysDebugDataPhase ===
+=== HumphreysDebugDataPhase ===
+Compilation: 113-java.lang.StringLatin1.equals(byte[], byte[])
 Number of loops: 1
 
 Block 0
@@ -6159,19 +6172,6 @@ Block 15
 
 === End HumphreysDebugDataPhase ===
 java.lang.StringLatin1.equals(byte[], byte[])boolean -1 graphSignature differs f47d0b1647dabd6f0108a1c873e12c6a64939992dcc9e97f79a9e6e1f1af8649 != cda1bda6b067c21da86f5c9b00220a168b94ff95811df6ee0a57435eb4ec0473
-=== HumphreysDebugDataPhase ===
-Compilation: 112-jdk.internal.util.WeakReferenceKey.hashCode()
-Number of loops: 0
-
-Block 0
-  Successors:
-  Predecessors:
-  In loop: <none>
-  Source positions in block:
-    HotSpotMethod<WeakReferenceKey.hashCode()>
- BuboLoopMakers: 
-
-=== End HumphreysDebugDataPhase ===
 === HumphreysDebugDataPhase ===
 Compilation: 114-java.lang.String.value()
 Number of loops: 0
@@ -30516,7 +30516,7 @@ Block 0
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-CD: iterations=1 runtime: 638952us
+CD: iterations=1 runtime: 555260us
 === HumphreysDebugDataPhase ===
 Compilation: 180-java.lang.Math.min(int, int)
 Number of loops: 0
@@ -30530,7 +30530,7 @@ Block 0
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-CD: iterations=2 runtime: 167623us
+CD: iterations=2 runtime: 121579us
 === HumphreysDebugDataPhase ===
 Compilation: 181-java.util.Arrays.copyOf(Object[], int, Class)
 Number of loops: 2
@@ -31053,10 +31053,10 @@ Block 46
 
 === End HumphreysDebugDataPhase ===
 java.util.Arrays.copyOf(java.lang.Object[], int, java.lang.Class)java.lang.Object[] -1 graphSignature differs 9d3152a12f349c14f190e78c2a842afd95b07d37fdf61e1e72b0da5ca14722c6 != 93813dceaac1b720fe1c2a6be459e2809b36f179462af16dd7d40620c2acc4df
-CD: iterations=3 runtime: 176623us
-CD: iterations=4 runtime: 156121us
-CD: iterations=5 runtime: 132484us
-CD: iterations=6 runtime: 186524us
+CD: iterations=3 runtime: 132565us
+CD: iterations=4 runtime: 116578us
+CD: iterations=5 runtime: 116803us
+CD: iterations=6 runtime: 116680us
 === HumphreysDebugDataPhase ===
 Compilation: 182-cd.CallSign.<init>(int)
 Number of loops: 0
@@ -31070,19 +31070,19 @@ Block 0
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-CD: iterations=7 runtime: 193769us
-CD: iterations=8 runtime: 136149us
-CD: iterations=9 runtime: 185707us
-CD: iterations=10 runtime: 135285us
-CD: iterations=11 runtime: 185651us
-CD: iterations=12 runtime: 132131us
-CD: iterations=13 runtime: 132153us
-CD: iterations=14 runtime: 132187us
-CD: iterations=15 runtime: 133122us
-CD: iterations=16 runtime: 239552us
-CD: iterations=17 runtime: 136458us
-CD: iterations=18 runtime: 136171us
-CD: iterations=19 runtime: 135657us
+CD: iterations=7 runtime: 121190us
+CD: iterations=8 runtime: 116740us
+CD: iterations=9 runtime: 116851us
+CD: iterations=10 runtime: 115785us
+CD: iterations=11 runtime: 119935us
+CD: iterations=12 runtime: 116293us
+CD: iterations=13 runtime: 116613us
+CD: iterations=14 runtime: 117035us
+CD: iterations=15 runtime: 116047us
+CD: iterations=16 runtime: 117305us
+CD: iterations=17 runtime: 116090us
+CD: iterations=18 runtime: 116113us
+CD: iterations=19 runtime: 115069us
 Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
@@ -31098,7 +31098,7 @@ Block 0
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-CD: iterations=20 runtime: 238637us
+CD: iterations=20 runtime: 114978us
 === HumphreysDebugDataPhase ===
 Compilation: 185-cd.Simulator.<init>(int)
 Number of loops: 1
@@ -32599,76 +32599,76 @@ Block 45
 
 === End HumphreysDebugDataPhase ===
 cd.Simulator.<init>(int)void -1 graphSignature differs a28ba8342fd43680e6821472783034a3982dccab282d403a9ab9f3ff394ff010 != dbbc65ae198dfceb5662d8b4ccb1dde865d4108c57b912bf4503c6d393d869f6
-CD: iterations=21 runtime: 191894us
-CD: iterations=22 runtime: 136397us
-CD: iterations=23 runtime: 136088us
-CD: iterations=24 runtime: 239766us
-CD: iterations=25 runtime: 136545us
-CD: iterations=26 runtime: 136391us
-CD: iterations=27 runtime: 136254us
-CD: iterations=28 runtime: 240010us
-CD: iterations=29 runtime: 131320us
-CD: iterations=30 runtime: 130299us
-CD: iterations=31 runtime: 130099us
-CD: iterations=32 runtime: 131780us
-CD: iterations=33 runtime: 134359us
-CD: iterations=34 runtime: 134210us
-CD: iterations=35 runtime: 288530us
-CD: iterations=36 runtime: 134726us
-CD: iterations=37 runtime: 134367us
-CD: iterations=38 runtime: 134174us
-CD: iterations=39 runtime: 134148us
-CD: iterations=40 runtime: 134332us
-CD: iterations=41 runtime: 289620us
-CD: iterations=42 runtime: 134667us
-CD: iterations=43 runtime: 134691us
-CD: iterations=44 runtime: 134285us
-CD: iterations=45 runtime: 134289us
-CD: iterations=46 runtime: 134696us
-CD: iterations=47 runtime: 134087us
-CD: iterations=48 runtime: 292628us
-CD: iterations=49 runtime: 134358us
-CD: iterations=50 runtime: 134459us
-CD: iterations=51 runtime: 134005us
-CD: iterations=52 runtime: 134227us
-CD: iterations=53 runtime: 134129us
-CD: iterations=54 runtime: 287819us
-CD: iterations=55 runtime: 131134us
-CD: iterations=56 runtime: 130497us
-CD: iterations=57 runtime: 131882us
-CD: iterations=58 runtime: 134356us
-CD: iterations=59 runtime: 134590us
-CD: iterations=60 runtime: 134351us
-CD: iterations=61 runtime: 134010us
-CD: iterations=62 runtime: 327953us
-CD: iterations=63 runtime: 135172us
-CD: iterations=64 runtime: 134445us
-CD: iterations=65 runtime: 134705us
-CD: iterations=66 runtime: 134444us
-CD: iterations=67 runtime: 134389us
-CD: iterations=68 runtime: 134310us
-CD: iterations=69 runtime: 134098us
-CD: iterations=70 runtime: 327410us
-CD: iterations=71 runtime: 134421us
-CD: iterations=72 runtime: 134679us
-CD: iterations=73 runtime: 134323us
-CD: iterations=74 runtime: 134554us
-CD: iterations=75 runtime: 134420us
-CD: iterations=76 runtime: 134189us
-CD: iterations=77 runtime: 134322us
-CD: iterations=78 runtime: 134290us
-CD: iterations=79 runtime: 328721us
-CD: iterations=80 runtime: 134486us
-CD: iterations=81 runtime: 134674us
-CD: iterations=82 runtime: 134513us
-CD: iterations=83 runtime: 134390us
-CD: iterations=84 runtime: 134368us
-CD: iterations=85 runtime: 134476us
-CD: iterations=86 runtime: 134228us
-CD: iterations=87 runtime: 327094us
-CD: iterations=88 runtime: 132188us
-CD: iterations=89 runtime: 132166us
-CD: iterations=90 runtime: 134553us
+CD: iterations=21 runtime: 172256us
+CD: iterations=22 runtime: 114880us
+CD: iterations=23 runtime: 115637us
+CD: iterations=24 runtime: 115746us
+CD: iterations=25 runtime: 116006us
+CD: iterations=26 runtime: 115961us
+CD: iterations=27 runtime: 115517us
+CD: iterations=28 runtime: 115143us
+CD: iterations=29 runtime: 115207us
+CD: iterations=30 runtime: 115848us
+CD: iterations=31 runtime: 115440us
+CD: iterations=32 runtime: 116120us
+CD: iterations=33 runtime: 118282us
+CD: iterations=34 runtime: 115899us
+CD: iterations=35 runtime: 116069us
+CD: iterations=36 runtime: 114626us
+CD: iterations=37 runtime: 114973us
+CD: iterations=38 runtime: 116343us
+CD: iterations=39 runtime: 116393us
+CD: iterations=40 runtime: 116662us
+CD: iterations=41 runtime: 115908us
+CD: iterations=42 runtime: 114957us
+CD: iterations=43 runtime: 115153us
+CD: iterations=44 runtime: 114565us
+CD: iterations=45 runtime: 114578us
+CD: iterations=46 runtime: 114441us
+CD: iterations=47 runtime: 114720us
+CD: iterations=48 runtime: 115620us
+CD: iterations=49 runtime: 116125us
+CD: iterations=50 runtime: 115138us
+CD: iterations=51 runtime: 115161us
+CD: iterations=52 runtime: 114720us
+CD: iterations=53 runtime: 114005us
+CD: iterations=54 runtime: 114972us
+CD: iterations=55 runtime: 114904us
+CD: iterations=56 runtime: 115360us
+CD: iterations=57 runtime: 114925us
+CD: iterations=58 runtime: 115205us
+CD: iterations=59 runtime: 115345us
+CD: iterations=60 runtime: 115330us
+CD: iterations=61 runtime: 114755us
+CD: iterations=62 runtime: 115060us
+CD: iterations=63 runtime: 114910us
+CD: iterations=64 runtime: 114775us
+CD: iterations=65 runtime: 114950us
+CD: iterations=66 runtime: 115149us
+CD: iterations=67 runtime: 115140us
+CD: iterations=68 runtime: 115374us
+CD: iterations=69 runtime: 114962us
+CD: iterations=70 runtime: 114879us
+CD: iterations=71 runtime: 115596us
+CD: iterations=72 runtime: 115748us
+CD: iterations=73 runtime: 115509us
+CD: iterations=74 runtime: 115576us
+CD: iterations=75 runtime: 115923us
+CD: iterations=76 runtime: 125618us
+CD: iterations=77 runtime: 124128us
+CD: iterations=78 runtime: 115384us
+CD: iterations=79 runtime: 115396us
+CD: iterations=80 runtime: 115931us
+CD: iterations=81 runtime: 115413us
+CD: iterations=82 runtime: 115630us
+CD: iterations=83 runtime: 115737us
+CD: iterations=84 runtime: 115911us
+CD: iterations=85 runtime: 115901us
+CD: iterations=86 runtime: 115481us
+CD: iterations=87 runtime: 115707us
+CD: iterations=88 runtime: 115641us
+CD: iterations=89 runtime: 116413us
+CD: iterations=90 runtime: 115683us
 Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
@@ -32684,18 +32684,18 @@ Block 0
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-CD: iterations=91 runtime: 134905us
-CD: iterations=92 runtime: 143383us
-CD: iterations=93 runtime: 134339us
-CD: iterations=94 runtime: 134563us
-CD: iterations=95 runtime: 331312us
-CD: iterations=96 runtime: 134830us
-CD: iterations=97 runtime: 134710us
-CD: iterations=98 runtime: 134624us
-CD: iterations=99 runtime: 134470us
-CD: iterations=100 runtime: 134733us
-CD: iterations=101 runtime: 134784us
-CD: iterations=102 runtime: 134375us
+CD: iterations=91 runtime: 115641us
+CD: iterations=92 runtime: 124889us
+CD: iterations=93 runtime: 116007us
+CD: iterations=94 runtime: 115556us
+CD: iterations=95 runtime: 115203us
+CD: iterations=96 runtime: 115129us
+CD: iterations=97 runtime: 115381us
+CD: iterations=98 runtime: 115788us
+CD: iterations=99 runtime: 115695us
+CD: iterations=100 runtime: 115943us
+CD: iterations=101 runtime: 116022us
+CD: iterations=102 runtime: 115935us
 Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
@@ -36378,30 +36378,30 @@ Block 136
 
 === End HumphreysDebugDataPhase ===
 CD.benchmark(int)int -1 graphSignature differs a00d9da9deba041a2861e01273c733e30eb6ed20e224e55b6731c6b74da0749f != cbde9ca1e3c03c015f641ca8b6b2d2e1a1e096a5927ae4234cd14569d8139d94
-CD: iterations=103 runtime: 471198us
-CD: iterations=104 runtime: 135502us
-CD: iterations=105 runtime: 134579us
-CD: iterations=106 runtime: 134754us
-CD: iterations=107 runtime: 134912us
-CD: iterations=108 runtime: 134395us
-CD: iterations=109 runtime: 134641us
-CD: iterations=110 runtime: 134554us
-CD: iterations=111 runtime: 134130us
-CD: iterations=112 runtime: 331882us
-CD: iterations=113 runtime: 134915us
-CD: iterations=114 runtime: 134589us
-CD: iterations=115 runtime: 134678us
-CD: iterations=116 runtime: 134383us
-CD: iterations=117 runtime: 134242us
-CD: iterations=118 runtime: 134162us
-CD: iterations=119 runtime: 134188us
-CD: iterations=120 runtime: 331668us
-CD: iterations=121 runtime: 130491us
-CD: iterations=122 runtime: 133296us
-CD: iterations=123 runtime: 134729us
-CD: iterations=124 runtime: 134511us
-CD: iterations=125 runtime: 134621us
-CD: iterations=126 runtime: 134661us
+CD: iterations=103 runtime: 230045us
+CD: iterations=104 runtime: 115950us
+CD: iterations=105 runtime: 115512us
+CD: iterations=106 runtime: 115489us
+CD: iterations=107 runtime: 115522us
+CD: iterations=108 runtime: 116049us
+CD: iterations=109 runtime: 115944us
+CD: iterations=110 runtime: 115871us
+CD: iterations=111 runtime: 115328us
+CD: iterations=112 runtime: 115353us
+CD: iterations=113 runtime: 115762us
+CD: iterations=114 runtime: 115655us
+CD: iterations=115 runtime: 115814us
+CD: iterations=116 runtime: 115645us
+CD: iterations=117 runtime: 116077us
+CD: iterations=118 runtime: 118254us
+CD: iterations=119 runtime: 115955us
+CD: iterations=120 runtime: 115451us
+CD: iterations=121 runtime: 115330us
+CD: iterations=122 runtime: 115708us
+CD: iterations=123 runtime: 115519us
+CD: iterations=124 runtime: 115375us
+CD: iterations=125 runtime: 115627us
+CD: iterations=126 runtime: 115904us
 Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
@@ -36417,297 +36417,297 @@ Block 0
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-CD: iterations=127 runtime: 134467us
-CD: iterations=128 runtime: 142766us
-CD: iterations=129 runtime: 333581us
-CD: iterations=130 runtime: 134856us
-CD: iterations=131 runtime: 134845us
-CD: iterations=132 runtime: 142310us
-CD: iterations=133 runtime: 142346us
-CD: iterations=134 runtime: 134509us
-CD: iterations=135 runtime: 134311us
-CD: iterations=136 runtime: 134572us
-CD: iterations=137 runtime: 333494us
-CD: iterations=138 runtime: 134943us
-CD: iterations=139 runtime: 134855us
-CD: iterations=140 runtime: 134379us
-CD: iterations=141 runtime: 134346us
-CD: iterations=142 runtime: 134711us
-CD: iterations=143 runtime: 134234us
-CD: iterations=144 runtime: 134373us
-CD: iterations=145 runtime: 333793us
-CD: iterations=146 runtime: 134772us
-CD: iterations=147 runtime: 134724us
-CD: iterations=148 runtime: 134930us
-CD: iterations=149 runtime: 134465us
-CD: iterations=150 runtime: 134352us
-CD: iterations=151 runtime: 134312us
-CD: iterations=152 runtime: 134311us
-CD: iterations=153 runtime: 134244us
-CD: iterations=154 runtime: 330924us
-CD: iterations=155 runtime: 132240us
-CD: iterations=156 runtime: 134894us
-CD: iterations=157 runtime: 134780us
-CD: iterations=158 runtime: 134696us
-CD: iterations=159 runtime: 134617us
-CD: iterations=160 runtime: 134412us
-CD: iterations=161 runtime: 134478us
-CD: iterations=162 runtime: 334375us
-CD: iterations=163 runtime: 135532us
-CD: iterations=164 runtime: 134956us
-CD: iterations=165 runtime: 134677us
-CD: iterations=166 runtime: 134901us
-CD: iterations=167 runtime: 134626us
-CD: iterations=168 runtime: 135304us
-CD: iterations=169 runtime: 134472us
-CD: iterations=170 runtime: 333449us
-CD: iterations=171 runtime: 135224us
-CD: iterations=172 runtime: 134836us
-CD: iterations=173 runtime: 134996us
-CD: iterations=174 runtime: 135046us
-CD: iterations=175 runtime: 134580us
-CD: iterations=176 runtime: 134418us
-CD: iterations=177 runtime: 134732us
-CD: iterations=178 runtime: 134343us
-CD: iterations=179 runtime: 334382us
-CD: iterations=180 runtime: 137013us
-CD: iterations=181 runtime: 136979us
-CD: iterations=182 runtime: 136569us
-CD: iterations=183 runtime: 134859us
-CD: iterations=184 runtime: 134798us
-CD: iterations=185 runtime: 134511us
-CD: iterations=186 runtime: 134381us
-CD: iterations=187 runtime: 332601us
-CD: iterations=188 runtime: 130610us
-CD: iterations=189 runtime: 135062us
-CD: iterations=190 runtime: 135028us
-CD: iterations=191 runtime: 134863us
-CD: iterations=192 runtime: 134637us
-CD: iterations=193 runtime: 134895us
-CD: iterations=194 runtime: 134478us
-CD: iterations=195 runtime: 134560us
-CD: iterations=196 runtime: 334798us
-CD: iterations=197 runtime: 137350us
-CD: iterations=198 runtime: 137181us
-CD: iterations=199 runtime: 137045us
-CD: iterations=200 runtime: 135223us
-CD: iterations=201 runtime: 134561us
-CD: iterations=202 runtime: 134554us
-CD: iterations=203 runtime: 134831us
-CD: iterations=204 runtime: 336221us
-CD: iterations=205 runtime: 135874us
-CD: iterations=206 runtime: 135395us
-CD: iterations=207 runtime: 134749us
-CD: iterations=208 runtime: 134916us
-CD: iterations=209 runtime: 134906us
-CD: iterations=210 runtime: 134484us
-CD: iterations=211 runtime: 134634us
-CD: iterations=212 runtime: 134551us
-CD: iterations=213 runtime: 335557us
-CD: iterations=214 runtime: 137270us
-CD: iterations=215 runtime: 137223us
-CD: iterations=216 runtime: 137215us
-CD: iterations=217 runtime: 134908us
-CD: iterations=218 runtime: 134632us
-CD: iterations=219 runtime: 134605us
-CD: iterations=220 runtime: 134601us
-CD: iterations=221 runtime: 333187us
-CD: iterations=222 runtime: 134136us
-CD: iterations=223 runtime: 134921us
-CD: iterations=224 runtime: 136591us
-CD: iterations=225 runtime: 140762us
-CD: iterations=226 runtime: 134512us
-CD: iterations=227 runtime: 134659us
-CD: iterations=228 runtime: 134657us
-CD: iterations=229 runtime: 335220us
-CD: iterations=230 runtime: 137617us
-CD: iterations=231 runtime: 137351us
-CD: iterations=232 runtime: 137679us
-CD: iterations=233 runtime: 137052us
-CD: iterations=234 runtime: 135067us
-CD: iterations=235 runtime: 134874us
-CD: iterations=236 runtime: 134519us
-CD: iterations=237 runtime: 134508us
-CD: iterations=238 runtime: 335403us
-CD: iterations=239 runtime: 135591us
-CD: iterations=240 runtime: 135012us
-CD: iterations=241 runtime: 134931us
-CD: iterations=242 runtime: 134785us
-CD: iterations=243 runtime: 134834us
-CD: iterations=244 runtime: 134700us
-CD: iterations=245 runtime: 134385us
-CD: iterations=246 runtime: 334120us
-CD: iterations=247 runtime: 137517us
-CD: iterations=248 runtime: 137787us
-CD: iterations=249 runtime: 137313us
-CD: iterations=250 runtime: 137511us
-CD: iterations=251 runtime: 135238us
-CD: iterations=252 runtime: 134514us
-CD: iterations=253 runtime: 134686us
-CD: iterations=254 runtime: 134569us
-CD: iterations=255 runtime: 333685us
-CD: iterations=256 runtime: 135587us
-CD: iterations=257 runtime: 135354us
-CD: iterations=258 runtime: 134845us
-CD: iterations=259 runtime: 134825us
-CD: iterations=260 runtime: 134961us
-CD: iterations=261 runtime: 134511us
-CD: iterations=262 runtime: 134691us
-CD: iterations=263 runtime: 334023us
-CD: iterations=264 runtime: 137937us
-CD: iterations=265 runtime: 137540us
-CD: iterations=266 runtime: 137609us
-CD: iterations=267 runtime: 137408us
-CD: iterations=268 runtime: 135156us
-CD: iterations=269 runtime: 134671us
-CD: iterations=270 runtime: 135097us
-CD: iterations=271 runtime: 333485us
-CD: iterations=272 runtime: 137424us
-CD: iterations=273 runtime: 135730us
-CD: iterations=274 runtime: 134914us
-CD: iterations=275 runtime: 134934us
-CD: iterations=276 runtime: 134782us
-CD: iterations=277 runtime: 134433us
-CD: iterations=278 runtime: 134669us
-CD: iterations=279 runtime: 134479us
-CD: iterations=280 runtime: 336095us
-CD: iterations=281 runtime: 137676us
-CD: iterations=282 runtime: 137264us
-CD: iterations=283 runtime: 137645us
-CD: iterations=284 runtime: 137105us
-CD: iterations=285 runtime: 134785us
-CD: iterations=286 runtime: 134838us
-CD: iterations=287 runtime: 134675us
-CD: iterations=288 runtime: 333260us
-CD: iterations=289 runtime: 134339us
-CD: iterations=290 runtime: 135138us
-CD: iterations=291 runtime: 134972us
-CD: iterations=292 runtime: 135032us
-CD: iterations=293 runtime: 134606us
-CD: iterations=294 runtime: 134836us
-CD: iterations=295 runtime: 134641us
-CD: iterations=296 runtime: 134805us
-CD: iterations=297 runtime: 335057us
-CD: iterations=298 runtime: 137439us
-CD: iterations=299 runtime: 137305us
-CD: iterations=300 runtime: 137080us
-CD: iterations=301 runtime: 137053us
-CD: iterations=302 runtime: 135192us
-CD: iterations=303 runtime: 134742us
-CD: iterations=304 runtime: 134589us
-CD: iterations=305 runtime: 335752us
-CD: iterations=306 runtime: 135991us
-CD: iterations=307 runtime: 135181us
-CD: iterations=308 runtime: 134999us
-CD: iterations=309 runtime: 134906us
-CD: iterations=310 runtime: 134918us
-CD: iterations=311 runtime: 134719us
-CD: iterations=312 runtime: 134785us
-CD: iterations=313 runtime: 334149us
-CD: iterations=314 runtime: 137500us
-CD: iterations=315 runtime: 137467us
-CD: iterations=316 runtime: 137213us
-CD: iterations=317 runtime: 137198us
-CD: iterations=318 runtime: 137299us
-CD: iterations=319 runtime: 134754us
-CD: iterations=320 runtime: 134736us
-CD: iterations=321 runtime: 134740us
-CD: iterations=322 runtime: 335470us
-CD: iterations=323 runtime: 137728us
-CD: iterations=324 runtime: 135495us
-CD: iterations=325 runtime: 134902us
-CD: iterations=326 runtime: 134969us
-CD: iterations=327 runtime: 134887us
-CD: iterations=328 runtime: 135133us
-CD: iterations=329 runtime: 134616us
-CD: iterations=330 runtime: 334028us
-CD: iterations=331 runtime: 135260us
-CD: iterations=332 runtime: 135015us
-CD: iterations=333 runtime: 135073us
-CD: iterations=334 runtime: 135030us
-CD: iterations=335 runtime: 134623us
-CD: iterations=336 runtime: 134742us
-CD: iterations=337 runtime: 134956us
-CD: iterations=338 runtime: 134733us
-CD: iterations=339 runtime: 334352us
-CD: iterations=340 runtime: 137818us
-CD: iterations=341 runtime: 137594us
-CD: iterations=342 runtime: 137556us
-CD: iterations=343 runtime: 137535us
-CD: iterations=344 runtime: 137602us
-CD: iterations=345 runtime: 137088us
-CD: iterations=346 runtime: 136318us
-CD: iterations=347 runtime: 335021us
-CD: iterations=348 runtime: 137328us
-CD: iterations=349 runtime: 137365us
-CD: iterations=350 runtime: 137349us
-CD: iterations=351 runtime: 139842us
-CD: iterations=352 runtime: 136759us
-CD: iterations=353 runtime: 136981us
-CD: iterations=354 runtime: 137985us
-CD: iterations=355 runtime: 349172us
-CD: iterations=356 runtime: 136318us
-CD: iterations=357 runtime: 137615us
-CD: iterations=358 runtime: 137643us
-CD: iterations=359 runtime: 137498us
-CD: iterations=360 runtime: 135766us
-CD: iterations=361 runtime: 135066us
-CD: iterations=362 runtime: 134861us
-CD: iterations=363 runtime: 134914us
-CD: iterations=364 runtime: 334854us
-CD: iterations=365 runtime: 137769us
-CD: iterations=366 runtime: 138055us
-CD: iterations=367 runtime: 137524us
-CD: iterations=368 runtime: 137494us
-CD: iterations=369 runtime: 137474us
-CD: iterations=370 runtime: 137244us
-CD: iterations=371 runtime: 135700us
-CD: iterations=372 runtime: 335074us
-CD: iterations=373 runtime: 137694us
-CD: iterations=374 runtime: 137575us
-CD: iterations=375 runtime: 137735us
-CD: iterations=376 runtime: 137560us
-CD: iterations=377 runtime: 137275us
-CD: iterations=378 runtime: 137372us
-CD: iterations=379 runtime: 137458us
-CD: iterations=380 runtime: 136884us
-CD: iterations=381 runtime: 336436us
-CD: iterations=382 runtime: 138153us
-CD: iterations=383 runtime: 137528us
-CD: iterations=384 runtime: 137648us
-CD: iterations=385 runtime: 135455us
-CD: iterations=386 runtime: 134931us
-CD: iterations=387 runtime: 134696us
-CD: iterations=388 runtime: 134740us
-CD: iterations=389 runtime: 335494us
-CD: iterations=390 runtime: 137860us
-CD: iterations=391 runtime: 137654us
-CD: iterations=392 runtime: 137869us
-CD: iterations=393 runtime: 137489us
-CD: iterations=394 runtime: 137580us
-CD: iterations=395 runtime: 137344us
-CD: iterations=396 runtime: 134939us
-CD: iterations=397 runtime: 334128us
-CD: iterations=398 runtime: 137805us
-CD: iterations=399 runtime: 137602us
-CD: iterations=400 runtime: 137585us
-CD: iterations=401 runtime: 137636us
-CD: iterations=402 runtime: 137402us
-CD: iterations=403 runtime: 137378us
-CD: iterations=404 runtime: 137278us
-CD: iterations=405 runtime: 137205us
-CD: iterations=406 runtime: 334934us
-CD: iterations=407 runtime: 137286us
-CD: iterations=408 runtime: 137526us
-CD: iterations=409 runtime: 137167us
-CD: iterations=410 runtime: 134962us
-CD: iterations=411 runtime: 135183us
-CD: iterations=412 runtime: 134872us
-CD: iterations=413 runtime: 134655us
-CD: iterations=414 runtime: 334655us
-CD: iterations=415 runtime: 137776us
-CD: iterations=416 runtime: 137559us
-CD: iterations=417 runtime: 137848us
+CD: iterations=127 runtime: 116069us
+CD: iterations=128 runtime: 120372us
+CD: iterations=129 runtime: 115159us
+CD: iterations=130 runtime: 115495us
+CD: iterations=131 runtime: 115396us
+CD: iterations=132 runtime: 115912us
+CD: iterations=133 runtime: 115857us
+CD: iterations=134 runtime: 117315us
+CD: iterations=135 runtime: 115844us
+CD: iterations=136 runtime: 115431us
+CD: iterations=137 runtime: 115228us
+CD: iterations=138 runtime: 115455us
+CD: iterations=139 runtime: 115788us
+CD: iterations=140 runtime: 115378us
+CD: iterations=141 runtime: 115562us
+CD: iterations=142 runtime: 115732us
+CD: iterations=143 runtime: 115827us
+CD: iterations=144 runtime: 115937us
+CD: iterations=145 runtime: 115541us
+CD: iterations=146 runtime: 115185us
+CD: iterations=147 runtime: 115365us
+CD: iterations=148 runtime: 115806us
+CD: iterations=149 runtime: 115529us
+CD: iterations=150 runtime: 115714us
+CD: iterations=151 runtime: 115827us
+CD: iterations=152 runtime: 116108us
+CD: iterations=153 runtime: 115256us
+CD: iterations=154 runtime: 116036us
+CD: iterations=155 runtime: 115226us
+CD: iterations=156 runtime: 115800us
+CD: iterations=157 runtime: 115545us
+CD: iterations=158 runtime: 116510us
+CD: iterations=159 runtime: 115898us
+CD: iterations=160 runtime: 116050us
+CD: iterations=161 runtime: 118244us
+CD: iterations=162 runtime: 115526us
+CD: iterations=163 runtime: 115363us
+CD: iterations=164 runtime: 115515us
+CD: iterations=165 runtime: 115566us
+CD: iterations=166 runtime: 115442us
+CD: iterations=167 runtime: 115672us
+CD: iterations=168 runtime: 115882us
+CD: iterations=169 runtime: 115949us
+CD: iterations=170 runtime: 114715us
+CD: iterations=171 runtime: 114645us
+CD: iterations=172 runtime: 114817us
+CD: iterations=173 runtime: 114984us
+CD: iterations=174 runtime: 115017us
+CD: iterations=175 runtime: 114918us
+CD: iterations=176 runtime: 115176us
+CD: iterations=177 runtime: 115498us
+CD: iterations=178 runtime: 115436us
+CD: iterations=179 runtime: 114785us
+CD: iterations=180 runtime: 114848us
+CD: iterations=181 runtime: 114857us
+CD: iterations=182 runtime: 114763us
+CD: iterations=183 runtime: 114869us
+CD: iterations=184 runtime: 114931us
+CD: iterations=185 runtime: 115138us
+CD: iterations=186 runtime: 115335us
+CD: iterations=187 runtime: 114942us
+CD: iterations=188 runtime: 114192us
+CD: iterations=189 runtime: 114581us
+CD: iterations=190 runtime: 114729us
+CD: iterations=191 runtime: 114755us
+CD: iterations=192 runtime: 115009us
+CD: iterations=193 runtime: 115048us
+CD: iterations=194 runtime: 115249us
+CD: iterations=195 runtime: 114758us
+CD: iterations=196 runtime: 122609us
+CD: iterations=197 runtime: 114752us
+CD: iterations=198 runtime: 114567us
+CD: iterations=199 runtime: 115018us
+CD: iterations=200 runtime: 114861us
+CD: iterations=201 runtime: 114771us
+CD: iterations=202 runtime: 115203us
+CD: iterations=203 runtime: 115318us
+CD: iterations=204 runtime: 115610us
+CD: iterations=205 runtime: 115062us
+CD: iterations=206 runtime: 114474us
+CD: iterations=207 runtime: 115079us
+CD: iterations=208 runtime: 115522us
+CD: iterations=209 runtime: 116099us
+CD: iterations=210 runtime: 115928us
+CD: iterations=211 runtime: 116116us
+CD: iterations=212 runtime: 115467us
+CD: iterations=213 runtime: 115617us
+CD: iterations=214 runtime: 115317us
+CD: iterations=215 runtime: 115897us
+CD: iterations=216 runtime: 115763us
+CD: iterations=217 runtime: 115653us
+CD: iterations=218 runtime: 115903us
+CD: iterations=219 runtime: 115932us
+CD: iterations=220 runtime: 115682us
+CD: iterations=221 runtime: 116014us
+CD: iterations=222 runtime: 115091us
+CD: iterations=223 runtime: 115365us
+CD: iterations=224 runtime: 115563us
+CD: iterations=225 runtime: 116411us
+CD: iterations=226 runtime: 116119us
+CD: iterations=227 runtime: 119292us
+CD: iterations=228 runtime: 115934us
+CD: iterations=229 runtime: 115503us
+CD: iterations=230 runtime: 115299us
+CD: iterations=231 runtime: 115161us
+CD: iterations=232 runtime: 117367us
+CD: iterations=233 runtime: 116267us
+CD: iterations=234 runtime: 115653us
+CD: iterations=235 runtime: 115866us
+CD: iterations=236 runtime: 118979us
+CD: iterations=237 runtime: 115483us
+CD: iterations=238 runtime: 115557us
+CD: iterations=239 runtime: 114955us
+CD: iterations=240 runtime: 115176us
+CD: iterations=241 runtime: 115622us
+CD: iterations=242 runtime: 116230us
+CD: iterations=243 runtime: 116253us
+CD: iterations=244 runtime: 115999us
+CD: iterations=245 runtime: 116200us
+CD: iterations=246 runtime: 115359us
+CD: iterations=247 runtime: 116220us
+CD: iterations=248 runtime: 116362us
+CD: iterations=249 runtime: 115354us
+CD: iterations=250 runtime: 115505us
+CD: iterations=251 runtime: 115674us
+CD: iterations=252 runtime: 115635us
+CD: iterations=253 runtime: 115615us
+CD: iterations=254 runtime: 115095us
+CD: iterations=255 runtime: 114856us
+CD: iterations=256 runtime: 118636us
+CD: iterations=257 runtime: 114995us
+CD: iterations=258 runtime: 115055us
+CD: iterations=259 runtime: 115558us
+CD: iterations=260 runtime: 115682us
+CD: iterations=261 runtime: 115905us
+CD: iterations=262 runtime: 115831us
+CD: iterations=263 runtime: 115083us
+CD: iterations=264 runtime: 114851us
+CD: iterations=265 runtime: 115266us
+CD: iterations=266 runtime: 115468us
+CD: iterations=267 runtime: 115817us
+CD: iterations=268 runtime: 115644us
+CD: iterations=269 runtime: 115616us
+CD: iterations=270 runtime: 115766us
+CD: iterations=271 runtime: 115019us
+CD: iterations=272 runtime: 115000us
+CD: iterations=273 runtime: 115228us
+CD: iterations=274 runtime: 114984us
+CD: iterations=275 runtime: 115349us
+CD: iterations=276 runtime: 115450us
+CD: iterations=277 runtime: 115554us
+CD: iterations=278 runtime: 115548us
+CD: iterations=279 runtime: 115267us
+CD: iterations=280 runtime: 114636us
+CD: iterations=281 runtime: 114819us
+CD: iterations=282 runtime: 114969us
+CD: iterations=283 runtime: 115178us
+CD: iterations=284 runtime: 115377us
+CD: iterations=285 runtime: 115441us
+CD: iterations=286 runtime: 115428us
+CD: iterations=287 runtime: 115649us
+CD: iterations=288 runtime: 115293us
+CD: iterations=289 runtime: 114799us
+CD: iterations=290 runtime: 115869us
+CD: iterations=291 runtime: 116205us
+CD: iterations=292 runtime: 115364us
+CD: iterations=293 runtime: 115576us
+CD: iterations=294 runtime: 115822us
+CD: iterations=295 runtime: 116075us
+CD: iterations=296 runtime: 115171us
+CD: iterations=297 runtime: 115162us
+CD: iterations=298 runtime: 115594us
+CD: iterations=299 runtime: 115331us
+CD: iterations=300 runtime: 115036us
+CD: iterations=301 runtime: 115369us
+CD: iterations=302 runtime: 115393us
+CD: iterations=303 runtime: 115351us
+CD: iterations=304 runtime: 115838us
+CD: iterations=305 runtime: 114837us
+CD: iterations=306 runtime: 114875us
+CD: iterations=307 runtime: 115009us
+CD: iterations=308 runtime: 115073us
+CD: iterations=309 runtime: 115364us
+CD: iterations=310 runtime: 115100us
+CD: iterations=311 runtime: 115624us
+CD: iterations=312 runtime: 115469us
+CD: iterations=313 runtime: 114657us
+CD: iterations=314 runtime: 115038us
+CD: iterations=315 runtime: 114698us
+CD: iterations=316 runtime: 114868us
+CD: iterations=317 runtime: 115340us
+CD: iterations=318 runtime: 115327us
+CD: iterations=319 runtime: 115292us
+CD: iterations=320 runtime: 115419us
+CD: iterations=321 runtime: 115814us
+CD: iterations=322 runtime: 114645us
+CD: iterations=323 runtime: 114771us
+CD: iterations=324 runtime: 114906us
+CD: iterations=325 runtime: 115852us
+CD: iterations=326 runtime: 115500us
+CD: iterations=327 runtime: 115398us
+CD: iterations=328 runtime: 115327us
+CD: iterations=329 runtime: 115402us
+CD: iterations=330 runtime: 114692us
+CD: iterations=331 runtime: 114734us
+CD: iterations=332 runtime: 114875us
+CD: iterations=333 runtime: 115436us
+CD: iterations=334 runtime: 116416us
+CD: iterations=335 runtime: 116856us
+CD: iterations=336 runtime: 116323us
+CD: iterations=337 runtime: 115973us
+CD: iterations=338 runtime: 115420us
+CD: iterations=339 runtime: 115164us
+CD: iterations=340 runtime: 115137us
+CD: iterations=341 runtime: 115198us
+CD: iterations=342 runtime: 115257us
+CD: iterations=343 runtime: 115385us
+CD: iterations=344 runtime: 115615us
+CD: iterations=345 runtime: 115558us
+CD: iterations=346 runtime: 115922us
+CD: iterations=347 runtime: 115485us
+CD: iterations=348 runtime: 114596us
+CD: iterations=349 runtime: 115248us
+CD: iterations=350 runtime: 115100us
+CD: iterations=351 runtime: 115993us
+CD: iterations=352 runtime: 116976us
+CD: iterations=353 runtime: 115385us
+CD: iterations=354 runtime: 115362us
+CD: iterations=355 runtime: 115514us
+CD: iterations=356 runtime: 115069us
+CD: iterations=357 runtime: 115130us
+CD: iterations=358 runtime: 114958us
+CD: iterations=359 runtime: 115477us
+CD: iterations=360 runtime: 116102us
+CD: iterations=361 runtime: 116161us
+CD: iterations=362 runtime: 115864us
+CD: iterations=363 runtime: 116118us
+CD: iterations=364 runtime: 115531us
+CD: iterations=365 runtime: 115107us
+CD: iterations=366 runtime: 115689us
+CD: iterations=367 runtime: 115184us
+CD: iterations=368 runtime: 115240us
+CD: iterations=369 runtime: 116156us
+CD: iterations=370 runtime: 115698us
+CD: iterations=371 runtime: 121097us
+CD: iterations=372 runtime: 115135us
+CD: iterations=373 runtime: 114918us
+CD: iterations=374 runtime: 114850us
+CD: iterations=375 runtime: 115586us
+CD: iterations=376 runtime: 115394us
+CD: iterations=377 runtime: 116312us
+CD: iterations=378 runtime: 116209us
+CD: iterations=379 runtime: 115858us
+CD: iterations=380 runtime: 115193us
+CD: iterations=381 runtime: 115155us
+CD: iterations=382 runtime: 114918us
+CD: iterations=383 runtime: 115322us
+CD: iterations=384 runtime: 115413us
+CD: iterations=385 runtime: 115576us
+CD: iterations=386 runtime: 115543us
+CD: iterations=387 runtime: 115763us
+CD: iterations=388 runtime: 115872us
+CD: iterations=389 runtime: 115346us
+CD: iterations=390 runtime: 115370us
+CD: iterations=391 runtime: 115400us
+CD: iterations=392 runtime: 115797us
+CD: iterations=393 runtime: 122035us
+CD: iterations=394 runtime: 126108us
+CD: iterations=395 runtime: 115734us
+CD: iterations=396 runtime: 115899us
+CD: iterations=397 runtime: 115068us
+CD: iterations=398 runtime: 115841us
+CD: iterations=399 runtime: 115220us
+CD: iterations=400 runtime: 115160us
+CD: iterations=401 runtime: 115362us
+CD: iterations=402 runtime: 115645us
+CD: iterations=403 runtime: 115546us
+CD: iterations=404 runtime: 115601us
+CD: iterations=405 runtime: 117967us
+CD: iterations=406 runtime: 116933us
+CD: iterations=407 runtime: 115193us
+CD: iterations=408 runtime: 115060us
+CD: iterations=409 runtime: 114891us
+CD: iterations=410 runtime: 115009us
+CD: iterations=411 runtime: 115434us
+CD: iterations=412 runtime: 115136us
+CD: iterations=413 runtime: 115786us
+CD: iterations=414 runtime: 117518us
+CD: iterations=415 runtime: 115177us
+CD: iterations=416 runtime: 115078us
+CD: iterations=417 runtime: 115344us
 Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
@@ -37056,89 +37056,89 @@ Block 31
 
 === End HumphreysDebugDataPhase ===
 java.lang.StringLatin1.inflate(byte[], int, char[], int, int)void -1 graphSignature differs 17e6f3ed6596e5d6840a8a77065c9470c41838c2630b4535538ec163efd33e69 != e838eb1809aadd841c1ff5fe2e7a1043b73670d291c51dcf64d0aae8eaa2b7e0
-CD: iterations=418 runtime: 137472us
-CD: iterations=419 runtime: 137244us
-CD: iterations=420 runtime: 136998us
-CD: iterations=421 runtime: 134581us
-CD: iterations=422 runtime: 134966us
-CD: iterations=423 runtime: 335951us
-CD: iterations=424 runtime: 135399us
-CD: iterations=425 runtime: 134976us
-CD: iterations=426 runtime: 135032us
-CD: iterations=427 runtime: 134886us
-CD: iterations=428 runtime: 134833us
-CD: iterations=429 runtime: 134873us
-CD: iterations=430 runtime: 135203us
-CD: iterations=431 runtime: 334138us
-CD: iterations=432 runtime: 136221us
-CD: iterations=433 runtime: 135322us
-CD: iterations=434 runtime: 135153us
-CD: iterations=435 runtime: 135172us
-CD: iterations=436 runtime: 135042us
-CD: iterations=437 runtime: 134971us
-CD: iterations=438 runtime: 134909us
-CD: iterations=439 runtime: 334680us
-CD: iterations=440 runtime: 137547us
-CD: iterations=441 runtime: 137461us
-CD: iterations=442 runtime: 137276us
-CD: iterations=443 runtime: 137345us
-CD: iterations=444 runtime: 136999us
-CD: iterations=445 runtime: 136871us
-CD: iterations=446 runtime: 134983us
-CD: iterations=447 runtime: 134704us
-CD: iterations=448 runtime: 334440us
-CD: iterations=449 runtime: 137867us
-CD: iterations=450 runtime: 137675us
-CD: iterations=451 runtime: 137825us
-CD: iterations=452 runtime: 137606us
-CD: iterations=453 runtime: 137358us
-CD: iterations=454 runtime: 137283us
-CD: iterations=455 runtime: 137128us
-CD: iterations=456 runtime: 337741us
-CD: iterations=457 runtime: 137720us
-CD: iterations=458 runtime: 137597us
-CD: iterations=459 runtime: 137152us
-CD: iterations=460 runtime: 135047us
-CD: iterations=461 runtime: 134975us
-CD: iterations=462 runtime: 135397us
-CD: iterations=463 runtime: 134759us
-CD: iterations=464 runtime: 134772us
-CD: iterations=465 runtime: 335974us
-CD: iterations=466 runtime: 137997us
-CD: iterations=467 runtime: 137865us
-CD: iterations=468 runtime: 137682us
-CD: iterations=469 runtime: 137523us
-CD: iterations=470 runtime: 136867us
-CD: iterations=471 runtime: 134967us
-CD: iterations=472 runtime: 135251us
-CD: iterations=473 runtime: 336015us
-CD: iterations=474 runtime: 137799us
-CD: iterations=475 runtime: 137758us
-CD: iterations=476 runtime: 137368us
-CD: iterations=477 runtime: 137404us
-CD: iterations=478 runtime: 136365us
-CD: iterations=479 runtime: 134702us
-CD: iterations=480 runtime: 134999us
-CD: iterations=481 runtime: 334229us
-CD: iterations=482 runtime: 137672us
-CD: iterations=483 runtime: 137822us
-CD: iterations=484 runtime: 137063us
-CD: iterations=485 runtime: 134984us
-CD: iterations=486 runtime: 134978us
-CD: iterations=487 runtime: 134961us
-CD: iterations=488 runtime: 135208us
-CD: iterations=489 runtime: 134981us
-CD: iterations=490 runtime: 336779us
-CD: iterations=491 runtime: 137884us
-CD: iterations=492 runtime: 137560us
-CD: iterations=493 runtime: 137737us
-CD: iterations=494 runtime: 137918us
-CD: iterations=495 runtime: 136658us
-CD: iterations=496 runtime: 134827us
-CD: iterations=497 runtime: 134933us
-CD: iterations=498 runtime: 337769us
-CD: iterations=499 runtime: 135220us
-CD: iterations=500 runtime: 135142us
+CD: iterations=418 runtime: 114912us
+CD: iterations=419 runtime: 117580us
+CD: iterations=420 runtime: 116623us
+CD: iterations=421 runtime: 116339us
+CD: iterations=422 runtime: 117456us
+CD: iterations=423 runtime: 114822us
+CD: iterations=424 runtime: 115510us
+CD: iterations=425 runtime: 114898us
+CD: iterations=426 runtime: 114957us
+CD: iterations=427 runtime: 115198us
+CD: iterations=428 runtime: 115409us
+CD: iterations=429 runtime: 115414us
+CD: iterations=430 runtime: 115753us
+CD: iterations=431 runtime: 114953us
+CD: iterations=432 runtime: 114800us
+CD: iterations=433 runtime: 115118us
+CD: iterations=434 runtime: 115004us
+CD: iterations=435 runtime: 116419us
+CD: iterations=436 runtime: 116873us
+CD: iterations=437 runtime: 116082us
+CD: iterations=438 runtime: 117961us
+CD: iterations=439 runtime: 114999us
+CD: iterations=440 runtime: 114965us
+CD: iterations=441 runtime: 115128us
+CD: iterations=442 runtime: 115431us
+CD: iterations=443 runtime: 115512us
+CD: iterations=444 runtime: 115335us
+CD: iterations=445 runtime: 115545us
+CD: iterations=446 runtime: 115695us
+CD: iterations=447 runtime: 115541us
+CD: iterations=448 runtime: 117111us
+CD: iterations=449 runtime: 115078us
+CD: iterations=450 runtime: 115429us
+CD: iterations=451 runtime: 115351us
+CD: iterations=452 runtime: 115185us
+CD: iterations=453 runtime: 115835us
+CD: iterations=454 runtime: 115525us
+CD: iterations=455 runtime: 115990us
+CD: iterations=456 runtime: 115107us
+CD: iterations=457 runtime: 114823us
+CD: iterations=458 runtime: 115228us
+CD: iterations=459 runtime: 115226us
+CD: iterations=460 runtime: 115140us
+CD: iterations=461 runtime: 115368us
+CD: iterations=462 runtime: 115359us
+CD: iterations=463 runtime: 116240us
+CD: iterations=464 runtime: 116132us
+CD: iterations=465 runtime: 115376us
+CD: iterations=466 runtime: 115333us
+CD: iterations=467 runtime: 115828us
+CD: iterations=468 runtime: 115379us
+CD: iterations=469 runtime: 115859us
+CD: iterations=470 runtime: 116302us
+CD: iterations=471 runtime: 116018us
+CD: iterations=472 runtime: 116395us
+CD: iterations=473 runtime: 115395us
+CD: iterations=474 runtime: 115519us
+CD: iterations=475 runtime: 115135us
+CD: iterations=476 runtime: 118977us
+CD: iterations=477 runtime: 117378us
+CD: iterations=478 runtime: 116073us
+CD: iterations=479 runtime: 115742us
+CD: iterations=480 runtime: 115721us
+CD: iterations=481 runtime: 115391us
+CD: iterations=482 runtime: 115178us
+CD: iterations=483 runtime: 115281us
+CD: iterations=484 runtime: 115416us
+CD: iterations=485 runtime: 115935us
+CD: iterations=486 runtime: 115386us
+CD: iterations=487 runtime: 115805us
+CD: iterations=488 runtime: 115922us
+CD: iterations=489 runtime: 115975us
+CD: iterations=490 runtime: 115493us
+CD: iterations=491 runtime: 114993us
+CD: iterations=492 runtime: 115471us
+CD: iterations=493 runtime: 115799us
+CD: iterations=494 runtime: 115455us
+CD: iterations=495 runtime: 115710us
+CD: iterations=496 runtime: 115914us
+CD: iterations=497 runtime: 116304us
+CD: iterations=498 runtime: 115398us
+CD: iterations=499 runtime: 115061us
+CD: iterations=500 runtime: 115082us
 Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
@@ -37193,7 +37193,7 @@ Block 0
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-CD: iterations=500 average: 160683us total: 80341784us
+CD: iterations=500 average: 116982us total: 58491374us
 
 
 === HumphreysDebugDataPhase ===
@@ -37209,5 +37209,5 @@ Block 0
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-Total Runtime: 80341784us
-Bubo.RDTSC.Harness.main Total RDTSC cycles: 266734060486
+Total Runtime: 58491374us
+Bubo.RDTSC.Harness.main Total RDTSC cycles: 194295008282

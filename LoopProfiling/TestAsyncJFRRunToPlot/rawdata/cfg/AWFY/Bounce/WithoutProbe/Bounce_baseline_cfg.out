@@ -462,6 +462,9 @@ Block 0
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
+[Use -Djdk.graal.LogFile=<path> to redirect Graal log output to a file.]
+Requesting uncached profile for bci 44 in java.util.ImmutableCollections$SetN$SetNIterator.next()java.lang.Object method getBytecodeProfile
+Requesting uncached profile for bci 44 in java.util.ImmutableCollections$SetN$SetNIterator.next()java.lang.Object method getBranchTakenProbability
 === HumphreysDebugDataPhase ===
 Compilation: 52-java.util.ImmutableCollections$SetN$SetNIterator.next()
 Number of loops: 1
@@ -469,7 +472,7 @@ Number of loops: 1
 Block 0
   Successors:
     -> 1
-    -> 12
+    -> 2
   Predecessors:
   In loop: <none>
   Source positions in block:
@@ -478,8 +481,6 @@ Block 0
 
 Block 1
   Successors:
-    -> 2
-    -> 3
   Predecessors:
     <- 0
   In loop: <none>
@@ -489,9 +490,10 @@ Block 1
 
 Block 2
   Successors:
-    -> 13
+    -> 3
+    -> 5
   Predecessors:
-    <- 1
+    <- 0
   In loop: <none>
   Source positions in block:
     HotSpotMethod<ImmutableCollections$SetN$SetNIterator.next()>
@@ -499,10 +501,9 @@ Block 2
 
 Block 3
   Successors:
-    -> 4
-    -> 10
+    -> 5
   Predecessors:
-    <- 1
+    <- 2
   In loop: <none>
   Source positions in block:
     HotSpotMethod<ImmutableCollections$SetN$SetNIterator.next()>
@@ -512,7 +513,7 @@ Block 4
   Successors:
     -> 5
   Predecessors:
-    <- 3
+    <- 2
   In loop: <none>
   Source positions in block:
     HotSpotMethod<ImmutableCollections$SetN$SetNIterator.next()>
@@ -521,98 +522,151 @@ Block 4
 Block 5
   Successors:
     -> 6
-    -> 9
+    -> 18
   Predecessors:
-    <- 4
-    <- 7
-  In loop: L0
-  Source positions in block:
-    HotSpotMethod<BuboAgentCompilerMarkers.Marker0()>
- BuboLoopMakers: 
-
-Block 6
-  Successors:
-    -> 7
-    -> 8
-  Predecessors:
-    <- 5
-  In loop: L0
-  Source positions in block:
-    HotSpotMethod<BuboAgentCompilerMarkers.Marker0()>
- BuboLoopMakers: 
-
-Block 7
-  Successors:
-    -> 5
-  Predecessors:
-    <- 6
-  In loop: L0
-  Source positions in block:
-    HotSpotMethod<BuboAgentCompilerMarkers.Marker0()>
- BuboLoopMakers: 
-
-Block 8
-  Successors:
-    -> 11
-  Predecessors:
-    <- 6
-  In loop: <none>
-  Source positions in block:
-    HotSpotMethod<ImmutableCollections$SetN$SetNIterator.next()>
- BuboLoopMakers: 
-
-Block 9
-  Successors:
-  Predecessors:
-    <- 5
-  In loop: <none>
-  Source positions in block:
-    HotSpotMethod<ImmutableCollections$SetN$SetNIterator.next()>
- BuboLoopMakers: 
-
-Block 10
-  Successors:
-    -> 11
-  Predecessors:
+    <- 2
     <- 3
   In loop: <none>
   Source positions in block:
     HotSpotMethod<ImmutableCollections$SetN$SetNIterator.next()>
  BuboLoopMakers: 
 
-Block 11
+Block 6
   Successors:
+    -> 7
+    -> 16
   Predecessors:
-    <- 8
-    <- 10
+    <- 5
   In loop: <none>
   Source positions in block:
     HotSpotMethod<ImmutableCollections$SetN$SetNIterator.next()>
+ BuboLoopMakers: 
+
+Block 7
+  Successors:
+    -> 8
+  Predecessors:
+    <- 6
+  In loop: <none>
+  Source positions in block:
+    HotSpotMethod<ImmutableCollections$SetN$SetNIterator.next()>
+ BuboLoopMakers: 
+
+Block 8
+  Successors:
+    -> 9
+    -> 10
+  Predecessors:
+    <- 7
+    <- 13
+  In loop: L0
+  Source positions in block:
+    HotSpotMethod<BuboAgentCompilerMarkers.Marker0()>
+ BuboLoopMakers: 
+
+Block 9
+  Successors:
+    -> 11
+  Predecessors:
+    <- 8
+  In loop: L0
+  Source positions in block:
+    HotSpotMethod<BuboAgentCompilerMarkers.Marker0()>
+ BuboLoopMakers: 
+
+Block 10
+  Successors:
+    -> 11
+  Predecessors:
+    <- 8
+  In loop: L0
+  Source positions in block:
+    HotSpotMethod<BuboAgentCompilerMarkers.Marker0()>
+ BuboLoopMakers: 
+
+Block 11
+  Successors:
+    -> 12
+    -> 15
+  Predecessors:
+    <- 10
+    <- 9
+  In loop: L0
+  Source positions in block:
+    HotSpotMethod<BuboAgentCompilerMarkers.Marker0()>
  BuboLoopMakers: 
 
 Block 12
   Successors:
     -> 13
+    -> 14
   Predecessors:
-    <- 0
-  In loop: <none>
+    <- 11
+  In loop: L0
   Source positions in block:
-    HotSpotMethod<ImmutableCollections$SetN$SetNIterator.next()>
+    HotSpotMethod<BuboAgentCompilerMarkers.Marker0()>
  BuboLoopMakers: 
 
 Block 13
   Successors:
+    -> 8
   Predecessors:
-    <- 2
+    <- 12
+  In loop: L0
+  Source positions in block:
+    HotSpotMethod<BuboAgentCompilerMarkers.Marker0()>
+ BuboLoopMakers: 
+
+Block 14
+  Successors:
+    -> 17
+  Predecessors:
     <- 12
   In loop: <none>
   Source positions in block:
     HotSpotMethod<ImmutableCollections$SetN$SetNIterator.next()>
  BuboLoopMakers: 
 
+Block 15
+  Successors:
+  Predecessors:
+    <- 11
+  In loop: <none>
+  Source positions in block:
+    HotSpotMethod<ImmutableCollections$SetN$SetNIterator.next()>
+ BuboLoopMakers: 
+
+Block 16
+  Successors:
+    -> 17
+  Predecessors:
+    <- 6
+  In loop: <none>
+  Source positions in block:
+    HotSpotMethod<ImmutableCollections$SetN$SetNIterator.next()>
+ BuboLoopMakers: 
+
+Block 17
+  Successors:
+  Predecessors:
+    <- 14
+    <- 16
+  In loop: <none>
+  Source positions in block:
+    HotSpotMethod<ImmutableCollections$SetN$SetNIterator.next()>
+ BuboLoopMakers: 
+
+Block 18
+  Successors:
+  Predecessors:
+    <- 5
+  In loop: <none>
+  Source positions in block:
+    HotSpotMethod<ImmutableCollections$SetN$SetNIterator.next()>
+ BuboLoopMakers: 
+
 === End HumphreysDebugDataPhase ===
-[Use -Djdk.graal.LogFile=<path> to redirect Graal log output to a file.]
-java.util.ImmutableCollections$SetN$SetNIterator.next()java.lang.Object -1 graphSignature differs b05d592371fcce917a90fc28debaf21f7e7532d4836b1c9812ac396e129c7095 != dd493989519e7f328311cfecc7abfe1946186eaebdea7e8b59878a8ba9e25a26
+java.util.ImmutableCollections$SetN$SetNIterator.next()java.lang.Object -1 graphSignature differs cc325e064e7585e0e6736addc07d3b5b1a1e9ec52f960e7777496af159b5096f != dd493989519e7f328311cfecc7abfe1946186eaebdea7e8b59878a8ba9e25a26
 === HumphreysDebugDataPhase ===
 Compilation: 53-java.util.HashMap.hash(Object)
 Number of loops: 0
@@ -1606,20 +1660,7 @@ Block 62
 === End HumphreysDebugDataPhase ===
 java.util.HashMap.putVal(int, java.lang.Object, java.lang.Object, boolean, boolean)java.lang.Object -1 graphSignature differs 71c7befc4bcc50903c01cb500806055811a71080bd754d077284439fcd10103c != 5a74e12f320f5360d51b0bb3946f087ce2dce5afa144b15d312a3acc1621c4cf
 === HumphreysDebugDataPhase ===
-Compilation: 58-java.util.HashMap$Node.<init>(int, Object, Object, HashMap$Node)
-Number of loops: 0
-
-Block 0
-  Successors:
-  Predecessors:
-  In loop: <none>
-  Source positions in block:
-    HotSpotMethod<HashMap$Node.<init>(int, Object, Object, HashMap$Node)>
- BuboLoopMakers: 
-
-=== End HumphreysDebugDataPhase ===
-=== HumphreysDebugDataPhase ===
-Compilation: 59-java.lang.String.equals(Object)
+Compilation: 58-java.lang.String.equals(Object)
 Number of loops: 1
 
 Block 0
@@ -1871,7 +1912,7 @@ Block 22
 === End HumphreysDebugDataPhase ===
 java.lang.String.equals(java.lang.Object)boolean -1 graphSignature differs 240f841b413bb8bd2af4877cb3753eac11d3bdc482d702e067df992e72784ebb != 2d841e5f6ff33687ba2a8e89c73735b82c892266d476f740b43f9fc2b4d21873
 === HumphreysDebugDataPhase ===
-Compilation: 60-java.util.KeyValueHolder.getKey()
+Compilation: 59-java.util.KeyValueHolder.getKey()
 Number of loops: 0
 
 Block 0
@@ -1884,7 +1925,7 @@ Block 0
 
 === End HumphreysDebugDataPhase ===
 === HumphreysDebugDataPhase ===
-Compilation: 61-java.util.KeyValueHolder.getValue()
+Compilation: 60-java.util.KeyValueHolder.getValue()
 Number of loops: 0
 
 Block 0
@@ -1897,7 +1938,7 @@ Block 0
 
 === End HumphreysDebugDataPhase ===
 === HumphreysDebugDataPhase ===
-Compilation: 62-java.lang.module.ModuleDescriptor.packages()
+Compilation: 61-java.lang.module.ModuleDescriptor.packages()
 Number of loops: 0
 
 Block 0
@@ -1910,7 +1951,7 @@ Block 0
 
 === End HumphreysDebugDataPhase ===
 === HumphreysDebugDataPhase ===
-Compilation: 63-java.lang.module.ResolvedModule.reference()
+Compilation: 62-java.lang.module.ResolvedModule.reference()
 Number of loops: 0
 
 Block 0
@@ -1919,6 +1960,19 @@ Block 0
   In loop: <none>
   Source positions in block:
     HotSpotMethod<ResolvedModule.reference()>
+ BuboLoopMakers: 
+
+=== End HumphreysDebugDataPhase ===
+=== HumphreysDebugDataPhase ===
+Compilation: 63-java.util.HashMap$Node.<init>(int, Object, Object, HashMap$Node)
+Number of loops: 0
+
+Block 0
+  Successors:
+  Predecessors:
+  In loop: <none>
+  Source positions in block:
+    HotSpotMethod<HashMap$Node.<init>(int, Object, Object, HashMap$Node)>
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
@@ -2999,7 +3053,7 @@ Block 0
 Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
-Compilation: 80-java.util.zip.ZipCoder$UTF8ZipCoder.isUTF8()
+Compilation: 81-java.util.zip.ZipCoder$UTF8ZipCoder.isUTF8()
 Number of loops: 0
 
 Block 0
@@ -5938,7 +5992,20 @@ Block 0
 
 === End HumphreysDebugDataPhase ===
 === HumphreysDebugDataPhase ===
-Compilation: 109-java.lang.StringLatin1.equals(byte[], byte[])
+Compilation: 111-jdk.internal.util.WeakReferenceKey.hashCode()
+Number of loops: 0
+
+Block 0
+  Successors:
+  Predecessors:
+  In loop: <none>
+  Source positions in block:
+    HotSpotMethod<WeakReferenceKey.hashCode()>
+ BuboLoopMakers: 
+
+=== End HumphreysDebugDataPhase ===
+=== HumphreysDebugDataPhase ===
+Compilation: 113-java.lang.StringLatin1.equals(byte[], byte[])
 Number of loops: 1
 
 Block 0
@@ -6107,19 +6174,6 @@ Block 15
 
 === End HumphreysDebugDataPhase ===
 java.lang.StringLatin1.equals(byte[], byte[])boolean -1 graphSignature differs f47d0b1647dabd6f0108a1c873e12c6a64939992dcc9e97f79a9e6e1f1af8649 != cda1bda6b067c21da86f5c9b00220a168b94ff95811df6ee0a57435eb4ec0473
-=== HumphreysDebugDataPhase ===
-Compilation: 112-jdk.internal.util.WeakReferenceKey.hashCode()
-Number of loops: 0
-
-Block 0
-  Successors:
-  Predecessors:
-  In loop: <none>
-  Source positions in block:
-    HotSpotMethod<WeakReferenceKey.hashCode()>
- BuboLoopMakers: 
-
-=== End HumphreysDebugDataPhase ===
 === HumphreysDebugDataPhase ===
 Compilation: 114-java.lang.String.value()
 Number of loops: 0
@@ -8112,8 +8166,8 @@ Block 0
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-Bounce: iterations=1 runtime: 165927us
-Bounce: iterations=2 runtime: 130458us
+Bounce: iterations=1 runtime: 161490us
+Bounce: iterations=2 runtime: 118699us
 === HumphreysDebugDataPhase ===
 Compilation: 143-Benchmark.innerBenchmarkLoop(int)
 Number of loops: 1
@@ -8955,23 +9009,23 @@ Block 30
 
 === End HumphreysDebugDataPhase ===
 Benchmark.innerBenchmarkLoop(int)boolean -1 graphSignature differs 1ce67b4520d621e4561bd5caafb0ab7415b06e884406b68566c024003a4c6740 != 7a271abf22a1270f391e80a5947622a55c5b80f49b8c0efec707ed8306ff89bb
-Bounce: iterations=3 runtime: 152080us
-Bounce: iterations=4 runtime: 117763us
-Bounce: iterations=5 runtime: 115742us
-Bounce: iterations=6 runtime: 135575us
-Bounce: iterations=7 runtime: 117736us
-Bounce: iterations=8 runtime: 116673us
-Bounce: iterations=9 runtime: 115829us
-Bounce: iterations=10 runtime: 144570us
-Bounce: iterations=11 runtime: 117059us
-Bounce: iterations=12 runtime: 115379us
-Bounce: iterations=13 runtime: 116107us
-Bounce: iterations=14 runtime: 142398us
-Bounce: iterations=15 runtime: 113933us
-Bounce: iterations=16 runtime: 116186us
-Bounce: iterations=17 runtime: 114234us
-Bounce: iterations=18 runtime: 115145us
-Bounce: iterations=19 runtime: 115352us
+Bounce: iterations=3 runtime: 128645us
+Bounce: iterations=4 runtime: 114495us
+Bounce: iterations=5 runtime: 116043us
+Bounce: iterations=6 runtime: 112459us
+Bounce: iterations=7 runtime: 112246us
+Bounce: iterations=8 runtime: 112551us
+Bounce: iterations=9 runtime: 116699us
+Bounce: iterations=10 runtime: 112269us
+Bounce: iterations=11 runtime: 111663us
+Bounce: iterations=12 runtime: 112427us
+Bounce: iterations=13 runtime: 113567us
+Bounce: iterations=14 runtime: 112329us
+Bounce: iterations=15 runtime: 111936us
+Bounce: iterations=16 runtime: 111699us
+Bounce: iterations=17 runtime: 112926us
+Bounce: iterations=18 runtime: 112454us
+Bounce: iterations=19 runtime: 111486us
 === HumphreysDebugDataPhase ===
 Compilation: 146-java.nio.Buffer.position()
 Number of loops: 0
@@ -8985,77 +9039,77 @@ Block 0
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-Bounce: iterations=20 runtime: 152967us
-Bounce: iterations=21 runtime: 118704us
-Bounce: iterations=22 runtime: 117345us
-Bounce: iterations=23 runtime: 117099us
-Bounce: iterations=24 runtime: 116708us
-Bounce: iterations=25 runtime: 116283us
-Bounce: iterations=26 runtime: 164972us
-Bounce: iterations=27 runtime: 120713us
-Bounce: iterations=28 runtime: 114152us
-Bounce: iterations=29 runtime: 114556us
-Bounce: iterations=30 runtime: 113955us
-Bounce: iterations=31 runtime: 113868us
-Bounce: iterations=32 runtime: 113822us
-Bounce: iterations=33 runtime: 153250us
-Bounce: iterations=34 runtime: 116341us
-Bounce: iterations=35 runtime: 116137us
-Bounce: iterations=36 runtime: 115945us
-Bounce: iterations=37 runtime: 115374us
-Bounce: iterations=38 runtime: 115342us
-Bounce: iterations=39 runtime: 153036us
-Bounce: iterations=40 runtime: 115751us
-Bounce: iterations=41 runtime: 115593us
-Bounce: iterations=42 runtime: 114954us
-Bounce: iterations=43 runtime: 114981us
-Bounce: iterations=44 runtime: 116028us
-Bounce: iterations=45 runtime: 115535us
-Bounce: iterations=46 runtime: 182359us
-Bounce: iterations=47 runtime: 126879us
-Bounce: iterations=48 runtime: 168227us
-Bounce: iterations=49 runtime: 116594us
-Bounce: iterations=50 runtime: 116267us
-Bounce: iterations=51 runtime: 116221us
-Bounce: iterations=52 runtime: 115731us
-Bounce: iterations=53 runtime: 115779us
-Bounce: iterations=54 runtime: 115495us
-Bounce: iterations=55 runtime: 115315us
-Bounce: iterations=56 runtime: 166212us
-Bounce: iterations=57 runtime: 117638us
-Bounce: iterations=58 runtime: 116287us
-Bounce: iterations=59 runtime: 116056us
-Bounce: iterations=60 runtime: 115985us
-Bounce: iterations=61 runtime: 115708us
-Bounce: iterations=62 runtime: 115784us
-Bounce: iterations=63 runtime: 117771us
-Bounce: iterations=64 runtime: 128331us
-Bounce: iterations=65 runtime: 166287us
-Bounce: iterations=66 runtime: 118602us
-Bounce: iterations=67 runtime: 118272us
-Bounce: iterations=68 runtime: 117143us
-Bounce: iterations=69 runtime: 116421us
-Bounce: iterations=70 runtime: 115843us
-Bounce: iterations=71 runtime: 115834us
-Bounce: iterations=72 runtime: 118455us
-Bounce: iterations=73 runtime: 117388us
-Bounce: iterations=74 runtime: 169954us
-Bounce: iterations=75 runtime: 119528us
-Bounce: iterations=76 runtime: 115695us
-Bounce: iterations=77 runtime: 120105us
-Bounce: iterations=78 runtime: 113091us
-Bounce: iterations=79 runtime: 113367us
-Bounce: iterations=80 runtime: 114044us
-Bounce: iterations=81 runtime: 114025us
-Bounce: iterations=82 runtime: 114119us
-Bounce: iterations=83 runtime: 114431us
-Bounce: iterations=84 runtime: 115836us
-Bounce: iterations=85 runtime: 115200us
-Bounce: iterations=86 runtime: 182403us
-Bounce: iterations=87 runtime: 117039us
-Bounce: iterations=88 runtime: 116515us
-Bounce: iterations=89 runtime: 115766us
-Bounce: iterations=90 runtime: 115427us
+Bounce: iterations=20 runtime: 111068us
+Bounce: iterations=21 runtime: 113142us
+Bounce: iterations=22 runtime: 115311us
+Bounce: iterations=23 runtime: 112945us
+Bounce: iterations=24 runtime: 111934us
+Bounce: iterations=25 runtime: 112060us
+Bounce: iterations=26 runtime: 114867us
+Bounce: iterations=27 runtime: 112545us
+Bounce: iterations=28 runtime: 111941us
+Bounce: iterations=29 runtime: 112675us
+Bounce: iterations=30 runtime: 114238us
+Bounce: iterations=31 runtime: 113151us
+Bounce: iterations=32 runtime: 111509us
+Bounce: iterations=33 runtime: 111819us
+Bounce: iterations=34 runtime: 113342us
+Bounce: iterations=35 runtime: 112065us
+Bounce: iterations=36 runtime: 111465us
+Bounce: iterations=37 runtime: 110845us
+Bounce: iterations=38 runtime: 113472us
+Bounce: iterations=39 runtime: 113464us
+Bounce: iterations=40 runtime: 119855us
+Bounce: iterations=41 runtime: 118690us
+Bounce: iterations=42 runtime: 113265us
+Bounce: iterations=43 runtime: 114217us
+Bounce: iterations=44 runtime: 112893us
+Bounce: iterations=45 runtime: 112118us
+Bounce: iterations=46 runtime: 111544us
+Bounce: iterations=47 runtime: 114440us
+Bounce: iterations=48 runtime: 111560us
+Bounce: iterations=49 runtime: 111460us
+Bounce: iterations=50 runtime: 111230us
+Bounce: iterations=51 runtime: 114348us
+Bounce: iterations=52 runtime: 120962us
+Bounce: iterations=53 runtime: 110599us
+Bounce: iterations=54 runtime: 110222us
+Bounce: iterations=55 runtime: 113640us
+Bounce: iterations=56 runtime: 112403us
+Bounce: iterations=57 runtime: 111898us
+Bounce: iterations=58 runtime: 111659us
+Bounce: iterations=59 runtime: 114549us
+Bounce: iterations=60 runtime: 113226us
+Bounce: iterations=61 runtime: 112596us
+Bounce: iterations=62 runtime: 112052us
+Bounce: iterations=63 runtime: 115018us
+Bounce: iterations=64 runtime: 119558us
+Bounce: iterations=65 runtime: 112614us
+Bounce: iterations=66 runtime: 112375us
+Bounce: iterations=67 runtime: 113230us
+Bounce: iterations=68 runtime: 114759us
+Bounce: iterations=69 runtime: 112904us
+Bounce: iterations=70 runtime: 111312us
+Bounce: iterations=71 runtime: 111529us
+Bounce: iterations=72 runtime: 113380us
+Bounce: iterations=73 runtime: 113094us
+Bounce: iterations=74 runtime: 112314us
+Bounce: iterations=75 runtime: 110879us
+Bounce: iterations=76 runtime: 111041us
+Bounce: iterations=77 runtime: 112527us
+Bounce: iterations=78 runtime: 112304us
+Bounce: iterations=79 runtime: 110725us
+Bounce: iterations=80 runtime: 113477us
+Bounce: iterations=81 runtime: 112278us
+Bounce: iterations=82 runtime: 113501us
+Bounce: iterations=83 runtime: 112720us
+Bounce: iterations=84 runtime: 112738us
+Bounce: iterations=85 runtime: 112774us
+Bounce: iterations=86 runtime: 111653us
+Bounce: iterations=87 runtime: 110977us
+Bounce: iterations=88 runtime: 112045us
+Bounce: iterations=89 runtime: 110882us
+Bounce: iterations=90 runtime: 110555us
 Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
@@ -9071,42 +9125,42 @@ Block 0
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-Bounce: iterations=91 runtime: 115387us
-Bounce: iterations=92 runtime: 125583us
-Bounce: iterations=93 runtime: 116919us
-Bounce: iterations=94 runtime: 116447us
-Bounce: iterations=95 runtime: 115948us
-Bounce: iterations=96 runtime: 115778us
-Bounce: iterations=97 runtime: 116058us
-Bounce: iterations=98 runtime: 183586us
-Bounce: iterations=99 runtime: 117450us
-Bounce: iterations=100 runtime: 117206us
-Bounce: iterations=101 runtime: 116802us
-Bounce: iterations=102 runtime: 117054us
-Bounce: iterations=103 runtime: 116814us
-Bounce: iterations=104 runtime: 116734us
-Bounce: iterations=105 runtime: 116213us
-Bounce: iterations=106 runtime: 115891us
-Bounce: iterations=107 runtime: 115430us
-Bounce: iterations=108 runtime: 115144us
-Bounce: iterations=109 runtime: 115075us
-Bounce: iterations=110 runtime: 186068us
-Bounce: iterations=111 runtime: 117497us
-Bounce: iterations=112 runtime: 116574us
-Bounce: iterations=113 runtime: 116313us
-Bounce: iterations=114 runtime: 116345us
-Bounce: iterations=115 runtime: 116279us
-Bounce: iterations=116 runtime: 116154us
-Bounce: iterations=117 runtime: 115952us
-Bounce: iterations=118 runtime: 145889us
-Bounce: iterations=119 runtime: 133004us
-Bounce: iterations=120 runtime: 127186us
-Bounce: iterations=121 runtime: 126084us
-Bounce: iterations=122 runtime: 186415us
-Bounce: iterations=123 runtime: 115320us
-Bounce: iterations=124 runtime: 115192us
-Bounce: iterations=125 runtime: 115105us
-Bounce: iterations=126 runtime: 114988us
+Bounce: iterations=91 runtime: 110426us
+Bounce: iterations=92 runtime: 113100us
+Bounce: iterations=93 runtime: 113817us
+Bounce: iterations=94 runtime: 112509us
+Bounce: iterations=95 runtime: 112474us
+Bounce: iterations=96 runtime: 111611us
+Bounce: iterations=97 runtime: 112594us
+Bounce: iterations=98 runtime: 111512us
+Bounce: iterations=99 runtime: 112168us
+Bounce: iterations=100 runtime: 111800us
+Bounce: iterations=101 runtime: 112089us
+Bounce: iterations=102 runtime: 111534us
+Bounce: iterations=103 runtime: 110436us
+Bounce: iterations=104 runtime: 111307us
+Bounce: iterations=105 runtime: 111658us
+Bounce: iterations=106 runtime: 111917us
+Bounce: iterations=107 runtime: 111455us
+Bounce: iterations=108 runtime: 150269us
+Bounce: iterations=109 runtime: 128826us
+Bounce: iterations=110 runtime: 117895us
+Bounce: iterations=111 runtime: 111906us
+Bounce: iterations=112 runtime: 111423us
+Bounce: iterations=113 runtime: 110646us
+Bounce: iterations=114 runtime: 112852us
+Bounce: iterations=115 runtime: 112648us
+Bounce: iterations=116 runtime: 113307us
+Bounce: iterations=117 runtime: 111286us
+Bounce: iterations=118 runtime: 110798us
+Bounce: iterations=119 runtime: 110080us
+Bounce: iterations=120 runtime: 111246us
+Bounce: iterations=121 runtime: 115398us
+Bounce: iterations=122 runtime: 117917us
+Bounce: iterations=123 runtime: 111775us
+Bounce: iterations=124 runtime: 111893us
+Bounce: iterations=125 runtime: 111687us
+Bounce: iterations=126 runtime: 111777us
 Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
@@ -9122,281 +9176,281 @@ Block 0
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-Bounce: iterations=127 runtime: 115937us
-Bounce: iterations=128 runtime: 125557us
-Bounce: iterations=129 runtime: 117036us
-Bounce: iterations=130 runtime: 116773us
-Bounce: iterations=131 runtime: 115982us
-Bounce: iterations=132 runtime: 130439us
-Bounce: iterations=133 runtime: 216480us
-Bounce: iterations=134 runtime: 217102us
-Bounce: iterations=135 runtime: 154317us
-Bounce: iterations=136 runtime: 195801us
-Bounce: iterations=137 runtime: 117346us
-Bounce: iterations=138 runtime: 116336us
-Bounce: iterations=139 runtime: 116166us
-Bounce: iterations=140 runtime: 116099us
-Bounce: iterations=141 runtime: 115639us
-Bounce: iterations=142 runtime: 115445us
-Bounce: iterations=143 runtime: 115409us
-Bounce: iterations=144 runtime: 115172us
-Bounce: iterations=145 runtime: 115330us
-Bounce: iterations=146 runtime: 115344us
-Bounce: iterations=147 runtime: 115377us
-Bounce: iterations=148 runtime: 115269us
-Bounce: iterations=149 runtime: 116143us
-Bounce: iterations=150 runtime: 115592us
-Bounce: iterations=151 runtime: 194781us
-Bounce: iterations=152 runtime: 117373us
-Bounce: iterations=153 runtime: 116872us
-Bounce: iterations=154 runtime: 117001us
-Bounce: iterations=155 runtime: 117067us
-Bounce: iterations=156 runtime: 116811us
-Bounce: iterations=157 runtime: 116930us
-Bounce: iterations=158 runtime: 116862us
-Bounce: iterations=159 runtime: 116702us
-Bounce: iterations=160 runtime: 116694us
-Bounce: iterations=161 runtime: 130631us
-Bounce: iterations=162 runtime: 216867us
-Bounce: iterations=163 runtime: 216922us
-Bounce: iterations=164 runtime: 217127us
-Bounce: iterations=165 runtime: 231356us
-Bounce: iterations=166 runtime: 118401us
-Bounce: iterations=167 runtime: 117260us
-Bounce: iterations=168 runtime: 116966us
-Bounce: iterations=169 runtime: 116735us
-Bounce: iterations=170 runtime: 116414us
-Bounce: iterations=171 runtime: 116380us
-Bounce: iterations=172 runtime: 116192us
-Bounce: iterations=173 runtime: 115981us
-Bounce: iterations=174 runtime: 116131us
-Bounce: iterations=175 runtime: 116187us
-Bounce: iterations=176 runtime: 116080us
-Bounce: iterations=177 runtime: 116258us
-Bounce: iterations=178 runtime: 118846us
-Bounce: iterations=179 runtime: 117483us
-Bounce: iterations=180 runtime: 197955us
-Bounce: iterations=181 runtime: 117946us
-Bounce: iterations=182 runtime: 116633us
-Bounce: iterations=183 runtime: 116203us
-Bounce: iterations=184 runtime: 116513us
-Bounce: iterations=185 runtime: 116523us
-Bounce: iterations=186 runtime: 116205us
-Bounce: iterations=187 runtime: 115995us
-Bounce: iterations=188 runtime: 116081us
-Bounce: iterations=189 runtime: 116174us
-Bounce: iterations=190 runtime: 116230us
-Bounce: iterations=191 runtime: 115971us
-Bounce: iterations=192 runtime: 116090us
-Bounce: iterations=193 runtime: 116137us
-Bounce: iterations=194 runtime: 116081us
-Bounce: iterations=195 runtime: 116074us
-Bounce: iterations=196 runtime: 116060us
-Bounce: iterations=197 runtime: 208279us
-Bounce: iterations=198 runtime: 117466us
-Bounce: iterations=199 runtime: 116917us
-Bounce: iterations=200 runtime: 116236us
-Bounce: iterations=201 runtime: 116298us
-Bounce: iterations=202 runtime: 116116us
-Bounce: iterations=203 runtime: 115621us
-Bounce: iterations=204 runtime: 115436us
-Bounce: iterations=205 runtime: 115322us
-Bounce: iterations=206 runtime: 115412us
-Bounce: iterations=207 runtime: 115396us
-Bounce: iterations=208 runtime: 115371us
-Bounce: iterations=209 runtime: 115251us
-Bounce: iterations=210 runtime: 115565us
-Bounce: iterations=211 runtime: 115532us
-Bounce: iterations=212 runtime: 115329us
-Bounce: iterations=213 runtime: 204835us
-Bounce: iterations=214 runtime: 118509us
-Bounce: iterations=215 runtime: 121941us
-Bounce: iterations=216 runtime: 125099us
-Bounce: iterations=217 runtime: 115564us
-Bounce: iterations=218 runtime: 115497us
-Bounce: iterations=219 runtime: 115681us
-Bounce: iterations=220 runtime: 115874us
-Bounce: iterations=221 runtime: 115651us
-Bounce: iterations=222 runtime: 115778us
-Bounce: iterations=223 runtime: 115910us
-Bounce: iterations=224 runtime: 115586us
-Bounce: iterations=225 runtime: 115758us
-Bounce: iterations=226 runtime: 115751us
-Bounce: iterations=227 runtime: 115373us
-Bounce: iterations=228 runtime: 115417us
-Bounce: iterations=229 runtime: 115144us
-Bounce: iterations=230 runtime: 206274us
-Bounce: iterations=231 runtime: 118374us
-Bounce: iterations=232 runtime: 116738us
-Bounce: iterations=233 runtime: 116593us
-Bounce: iterations=234 runtime: 116589us
-Bounce: iterations=235 runtime: 116479us
-Bounce: iterations=236 runtime: 116477us
-Bounce: iterations=237 runtime: 116434us
-Bounce: iterations=238 runtime: 116092us
-Bounce: iterations=239 runtime: 116058us
-Bounce: iterations=240 runtime: 115850us
-Bounce: iterations=241 runtime: 115297us
-Bounce: iterations=242 runtime: 127688us
-Bounce: iterations=243 runtime: 117681us
-Bounce: iterations=244 runtime: 116737us
-Bounce: iterations=245 runtime: 116303us
-Bounce: iterations=246 runtime: 116037us
-Bounce: iterations=247 runtime: 209225us
-Bounce: iterations=248 runtime: 117183us
-Bounce: iterations=249 runtime: 115998us
-Bounce: iterations=250 runtime: 115837us
-Bounce: iterations=251 runtime: 116511us
-Bounce: iterations=252 runtime: 116664us
-Bounce: iterations=253 runtime: 116552us
-Bounce: iterations=254 runtime: 116619us
-Bounce: iterations=255 runtime: 116553us
-Bounce: iterations=256 runtime: 116280us
-Bounce: iterations=257 runtime: 116350us
-Bounce: iterations=258 runtime: 120443us
-Bounce: iterations=259 runtime: 117738us
-Bounce: iterations=260 runtime: 116920us
-Bounce: iterations=261 runtime: 115739us
-Bounce: iterations=262 runtime: 115524us
-Bounce: iterations=263 runtime: 115544us
-Bounce: iterations=264 runtime: 115426us
-Bounce: iterations=265 runtime: 115377us
-Bounce: iterations=266 runtime: 218124us
-Bounce: iterations=267 runtime: 116830us
-Bounce: iterations=268 runtime: 116450us
-Bounce: iterations=269 runtime: 116515us
-Bounce: iterations=270 runtime: 116170us
-Bounce: iterations=271 runtime: 115863us
-Bounce: iterations=272 runtime: 115876us
-Bounce: iterations=273 runtime: 116029us
-Bounce: iterations=274 runtime: 115685us
-Bounce: iterations=275 runtime: 115732us
-Bounce: iterations=276 runtime: 115645us
-Bounce: iterations=277 runtime: 115325us
-Bounce: iterations=278 runtime: 115359us
-Bounce: iterations=279 runtime: 115581us
-Bounce: iterations=280 runtime: 115453us
-Bounce: iterations=281 runtime: 115553us
-Bounce: iterations=282 runtime: 115622us
-Bounce: iterations=283 runtime: 115659us
-Bounce: iterations=284 runtime: 216833us
-Bounce: iterations=285 runtime: 118644us
-Bounce: iterations=286 runtime: 117702us
-Bounce: iterations=287 runtime: 117342us
-Bounce: iterations=288 runtime: 116997us
-Bounce: iterations=289 runtime: 116596us
-Bounce: iterations=290 runtime: 116506us
-Bounce: iterations=291 runtime: 116550us
-Bounce: iterations=292 runtime: 116272us
-Bounce: iterations=293 runtime: 116194us
-Bounce: iterations=294 runtime: 116271us
-Bounce: iterations=295 runtime: 116254us
-Bounce: iterations=296 runtime: 116329us
-Bounce: iterations=297 runtime: 116418us
-Bounce: iterations=298 runtime: 115867us
-Bounce: iterations=299 runtime: 115668us
-Bounce: iterations=300 runtime: 115747us
-Bounce: iterations=301 runtime: 116230us
-Bounce: iterations=302 runtime: 116038us
-Bounce: iterations=303 runtime: 218023us
-Bounce: iterations=304 runtime: 118468us
-Bounce: iterations=305 runtime: 117904us
-Bounce: iterations=306 runtime: 117412us
-Bounce: iterations=307 runtime: 117125us
-Bounce: iterations=308 runtime: 116804us
-Bounce: iterations=309 runtime: 116165us
-Bounce: iterations=310 runtime: 115963us
-Bounce: iterations=311 runtime: 115863us
-Bounce: iterations=312 runtime: 115650us
-Bounce: iterations=313 runtime: 115540us
-Bounce: iterations=314 runtime: 115356us
-Bounce: iterations=315 runtime: 115250us
-Bounce: iterations=316 runtime: 115364us
-Bounce: iterations=317 runtime: 115263us
-Bounce: iterations=318 runtime: 114939us
-Bounce: iterations=319 runtime: 115560us
-Bounce: iterations=320 runtime: 115086us
-Bounce: iterations=321 runtime: 114865us
-Bounce: iterations=322 runtime: 217080us
-Bounce: iterations=323 runtime: 116714us
-Bounce: iterations=324 runtime: 116263us
-Bounce: iterations=325 runtime: 116100us
-Bounce: iterations=326 runtime: 116640us
-Bounce: iterations=327 runtime: 116561us
-Bounce: iterations=328 runtime: 116492us
-Bounce: iterations=329 runtime: 116268us
-Bounce: iterations=330 runtime: 115897us
-Bounce: iterations=331 runtime: 115826us
-Bounce: iterations=332 runtime: 115714us
-Bounce: iterations=333 runtime: 115658us
-Bounce: iterations=334 runtime: 115795us
-Bounce: iterations=335 runtime: 115536us
-Bounce: iterations=336 runtime: 115273us
-Bounce: iterations=337 runtime: 117490us
-Bounce: iterations=338 runtime: 117835us
-Bounce: iterations=339 runtime: 118813us
-Bounce: iterations=340 runtime: 117439us
-Bounce: iterations=341 runtime: 116995us
-Bounce: iterations=342 runtime: 116576us
-Bounce: iterations=343 runtime: 229366us
-Bounce: iterations=344 runtime: 116727us
-Bounce: iterations=345 runtime: 116025us
-Bounce: iterations=346 runtime: 116030us
-Bounce: iterations=347 runtime: 115724us
-Bounce: iterations=348 runtime: 122336us
-Bounce: iterations=349 runtime: 115391us
-Bounce: iterations=350 runtime: 116437us
-Bounce: iterations=351 runtime: 114998us
-Bounce: iterations=352 runtime: 115165us
-Bounce: iterations=353 runtime: 115126us
-Bounce: iterations=354 runtime: 115156us
-Bounce: iterations=355 runtime: 115412us
-Bounce: iterations=356 runtime: 115391us
-Bounce: iterations=357 runtime: 115333us
-Bounce: iterations=358 runtime: 115354us
-Bounce: iterations=359 runtime: 115491us
-Bounce: iterations=360 runtime: 115560us
-Bounce: iterations=361 runtime: 115588us
-Bounce: iterations=362 runtime: 115419us
-Bounce: iterations=363 runtime: 226786us
-Bounce: iterations=364 runtime: 118433us
-Bounce: iterations=365 runtime: 117679us
-Bounce: iterations=366 runtime: 117517us
-Bounce: iterations=367 runtime: 117187us
-Bounce: iterations=368 runtime: 116994us
-Bounce: iterations=369 runtime: 116682us
-Bounce: iterations=370 runtime: 116673us
-Bounce: iterations=371 runtime: 116677us
-Bounce: iterations=372 runtime: 116509us
-Bounce: iterations=373 runtime: 116680us
-Bounce: iterations=374 runtime: 116258us
-Bounce: iterations=375 runtime: 116573us
-Bounce: iterations=376 runtime: 116489us
-Bounce: iterations=377 runtime: 116456us
-Bounce: iterations=378 runtime: 116487us
-Bounce: iterations=379 runtime: 116195us
-Bounce: iterations=380 runtime: 116039us
-Bounce: iterations=381 runtime: 116190us
-Bounce: iterations=382 runtime: 116059us
-Bounce: iterations=383 runtime: 115645us
-Bounce: iterations=384 runtime: 228011us
-Bounce: iterations=385 runtime: 117301us
-Bounce: iterations=386 runtime: 116597us
-Bounce: iterations=387 runtime: 116449us
-Bounce: iterations=388 runtime: 116126us
-Bounce: iterations=389 runtime: 115731us
-Bounce: iterations=390 runtime: 115746us
-Bounce: iterations=391 runtime: 115812us
-Bounce: iterations=392 runtime: 115632us
-Bounce: iterations=393 runtime: 115696us
-Bounce: iterations=394 runtime: 115613us
-Bounce: iterations=395 runtime: 115409us
-Bounce: iterations=396 runtime: 115470us
-Bounce: iterations=397 runtime: 115628us
-Bounce: iterations=398 runtime: 115321us
-Bounce: iterations=399 runtime: 115462us
-Bounce: iterations=400 runtime: 115525us
-Bounce: iterations=401 runtime: 115089us
+Bounce: iterations=127 runtime: 111490us
+Bounce: iterations=128 runtime: 114043us
+Bounce: iterations=129 runtime: 112007us
+Bounce: iterations=130 runtime: 111859us
+Bounce: iterations=131 runtime: 112083us
+Bounce: iterations=132 runtime: 111633us
+Bounce: iterations=133 runtime: 115879us
+Bounce: iterations=134 runtime: 111324us
+Bounce: iterations=135 runtime: 111228us
+Bounce: iterations=136 runtime: 116395us
+Bounce: iterations=137 runtime: 111997us
+Bounce: iterations=138 runtime: 111153us
+Bounce: iterations=139 runtime: 112965us
+Bounce: iterations=140 runtime: 112602us
+Bounce: iterations=141 runtime: 112221us
+Bounce: iterations=142 runtime: 112065us
+Bounce: iterations=143 runtime: 112761us
+Bounce: iterations=144 runtime: 112564us
+Bounce: iterations=145 runtime: 112222us
+Bounce: iterations=146 runtime: 111712us
+Bounce: iterations=147 runtime: 111923us
+Bounce: iterations=148 runtime: 111422us
+Bounce: iterations=149 runtime: 111373us
+Bounce: iterations=150 runtime: 111695us
+Bounce: iterations=151 runtime: 111187us
+Bounce: iterations=152 runtime: 114674us
+Bounce: iterations=153 runtime: 112709us
+Bounce: iterations=154 runtime: 112172us
+Bounce: iterations=155 runtime: 111514us
+Bounce: iterations=156 runtime: 113157us
+Bounce: iterations=157 runtime: 112677us
+Bounce: iterations=158 runtime: 113351us
+Bounce: iterations=159 runtime: 111472us
+Bounce: iterations=160 runtime: 113208us
+Bounce: iterations=161 runtime: 113014us
+Bounce: iterations=162 runtime: 112688us
+Bounce: iterations=163 runtime: 112043us
+Bounce: iterations=164 runtime: 112183us
+Bounce: iterations=165 runtime: 112789us
+Bounce: iterations=166 runtime: 111246us
+Bounce: iterations=167 runtime: 111309us
+Bounce: iterations=168 runtime: 111171us
+Bounce: iterations=169 runtime: 111264us
+Bounce: iterations=170 runtime: 111094us
+Bounce: iterations=171 runtime: 110828us
+Bounce: iterations=172 runtime: 110805us
+Bounce: iterations=173 runtime: 112981us
+Bounce: iterations=174 runtime: 111513us
+Bounce: iterations=175 runtime: 111050us
+Bounce: iterations=176 runtime: 111665us
+Bounce: iterations=177 runtime: 111406us
+Bounce: iterations=178 runtime: 111489us
+Bounce: iterations=179 runtime: 110750us
+Bounce: iterations=180 runtime: 119084us
+Bounce: iterations=181 runtime: 114668us
+Bounce: iterations=182 runtime: 113625us
+Bounce: iterations=183 runtime: 113239us
+Bounce: iterations=184 runtime: 112215us
+Bounce: iterations=185 runtime: 112115us
+Bounce: iterations=186 runtime: 111343us
+Bounce: iterations=187 runtime: 111407us
+Bounce: iterations=188 runtime: 112092us
+Bounce: iterations=189 runtime: 112033us
+Bounce: iterations=190 runtime: 111606us
+Bounce: iterations=191 runtime: 111115us
+Bounce: iterations=192 runtime: 111336us
+Bounce: iterations=193 runtime: 111008us
+Bounce: iterations=194 runtime: 112073us
+Bounce: iterations=195 runtime: 111122us
+Bounce: iterations=196 runtime: 111502us
+Bounce: iterations=197 runtime: 110999us
+Bounce: iterations=198 runtime: 110799us
+Bounce: iterations=199 runtime: 111523us
+Bounce: iterations=200 runtime: 110712us
+Bounce: iterations=201 runtime: 110588us
+Bounce: iterations=202 runtime: 111960us
+Bounce: iterations=203 runtime: 111393us
+Bounce: iterations=204 runtime: 111393us
+Bounce: iterations=205 runtime: 110693us
+Bounce: iterations=206 runtime: 112073us
+Bounce: iterations=207 runtime: 113300us
+Bounce: iterations=208 runtime: 112617us
+Bounce: iterations=209 runtime: 112246us
+Bounce: iterations=210 runtime: 112113us
+Bounce: iterations=211 runtime: 115098us
+Bounce: iterations=212 runtime: 112603us
+Bounce: iterations=213 runtime: 112361us
+Bounce: iterations=214 runtime: 111847us
+Bounce: iterations=215 runtime: 114711us
+Bounce: iterations=216 runtime: 113229us
+Bounce: iterations=217 runtime: 112024us
+Bounce: iterations=218 runtime: 111914us
+Bounce: iterations=219 runtime: 114803us
+Bounce: iterations=220 runtime: 113655us
+Bounce: iterations=221 runtime: 112847us
+Bounce: iterations=222 runtime: 112623us
+Bounce: iterations=223 runtime: 113869us
+Bounce: iterations=224 runtime: 113651us
+Bounce: iterations=225 runtime: 112435us
+Bounce: iterations=226 runtime: 111860us
+Bounce: iterations=227 runtime: 112056us
+Bounce: iterations=228 runtime: 111323us
+Bounce: iterations=229 runtime: 111344us
+Bounce: iterations=230 runtime: 111345us
+Bounce: iterations=231 runtime: 111291us
+Bounce: iterations=232 runtime: 114968us
+Bounce: iterations=233 runtime: 112585us
+Bounce: iterations=234 runtime: 111971us
+Bounce: iterations=235 runtime: 111649us
+Bounce: iterations=236 runtime: 114556us
+Bounce: iterations=237 runtime: 112672us
+Bounce: iterations=238 runtime: 112432us
+Bounce: iterations=239 runtime: 112368us
+Bounce: iterations=240 runtime: 127599us
+Bounce: iterations=241 runtime: 112482us
+Bounce: iterations=242 runtime: 112277us
+Bounce: iterations=243 runtime: 112456us
+Bounce: iterations=244 runtime: 113357us
+Bounce: iterations=245 runtime: 113901us
+Bounce: iterations=246 runtime: 113010us
+Bounce: iterations=247 runtime: 112868us
+Bounce: iterations=248 runtime: 112356us
+Bounce: iterations=249 runtime: 113683us
+Bounce: iterations=250 runtime: 112278us
+Bounce: iterations=251 runtime: 111744us
+Bounce: iterations=252 runtime: 111357us
+Bounce: iterations=253 runtime: 114965us
+Bounce: iterations=254 runtime: 112979us
+Bounce: iterations=255 runtime: 112409us
+Bounce: iterations=256 runtime: 112070us
+Bounce: iterations=257 runtime: 112108us
+Bounce: iterations=258 runtime: 111633us
+Bounce: iterations=259 runtime: 111553us
+Bounce: iterations=260 runtime: 111314us
+Bounce: iterations=261 runtime: 113111us
+Bounce: iterations=262 runtime: 113267us
+Bounce: iterations=263 runtime: 112063us
+Bounce: iterations=264 runtime: 110995us
+Bounce: iterations=265 runtime: 123563us
+Bounce: iterations=266 runtime: 114004us
+Bounce: iterations=267 runtime: 111301us
+Bounce: iterations=268 runtime: 111516us
+Bounce: iterations=269 runtime: 110794us
+Bounce: iterations=270 runtime: 114131us
+Bounce: iterations=271 runtime: 111943us
+Bounce: iterations=272 runtime: 111768us
+Bounce: iterations=273 runtime: 111725us
+Bounce: iterations=274 runtime: 114798us
+Bounce: iterations=275 runtime: 113439us
+Bounce: iterations=276 runtime: 112401us
+Bounce: iterations=277 runtime: 111950us
+Bounce: iterations=278 runtime: 112273us
+Bounce: iterations=279 runtime: 111503us
+Bounce: iterations=280 runtime: 111278us
+Bounce: iterations=281 runtime: 111185us
+Bounce: iterations=282 runtime: 112167us
+Bounce: iterations=283 runtime: 110763us
+Bounce: iterations=284 runtime: 110713us
+Bounce: iterations=285 runtime: 110745us
+Bounce: iterations=286 runtime: 111467us
+Bounce: iterations=287 runtime: 110998us
+Bounce: iterations=288 runtime: 111082us
+Bounce: iterations=289 runtime: 110717us
+Bounce: iterations=290 runtime: 110697us
+Bounce: iterations=291 runtime: 115827us
+Bounce: iterations=292 runtime: 113172us
+Bounce: iterations=293 runtime: 112691us
+Bounce: iterations=294 runtime: 112238us
+Bounce: iterations=295 runtime: 113201us
+Bounce: iterations=296 runtime: 112503us
+Bounce: iterations=297 runtime: 112073us
+Bounce: iterations=298 runtime: 111910us
+Bounce: iterations=299 runtime: 112227us
+Bounce: iterations=300 runtime: 111809us
+Bounce: iterations=301 runtime: 111925us
+Bounce: iterations=302 runtime: 111932us
+Bounce: iterations=303 runtime: 112177us
+Bounce: iterations=304 runtime: 111435us
+Bounce: iterations=305 runtime: 111446us
+Bounce: iterations=306 runtime: 111516us
+Bounce: iterations=307 runtime: 112052us
+Bounce: iterations=308 runtime: 111481us
+Bounce: iterations=309 runtime: 111570us
+Bounce: iterations=310 runtime: 111592us
+Bounce: iterations=311 runtime: 111627us
+Bounce: iterations=312 runtime: 114884us
+Bounce: iterations=313 runtime: 113188us
+Bounce: iterations=314 runtime: 112493us
+Bounce: iterations=315 runtime: 112153us
+Bounce: iterations=316 runtime: 114672us
+Bounce: iterations=317 runtime: 113173us
+Bounce: iterations=318 runtime: 112626us
+Bounce: iterations=319 runtime: 111942us
+Bounce: iterations=320 runtime: 116488us
+Bounce: iterations=321 runtime: 113934us
+Bounce: iterations=322 runtime: 113309us
+Bounce: iterations=323 runtime: 112684us
+Bounce: iterations=324 runtime: 113180us
+Bounce: iterations=325 runtime: 112132us
+Bounce: iterations=326 runtime: 111863us
+Bounce: iterations=327 runtime: 111888us
+Bounce: iterations=328 runtime: 112459us
+Bounce: iterations=329 runtime: 114572us
+Bounce: iterations=330 runtime: 113389us
+Bounce: iterations=331 runtime: 112807us
+Bounce: iterations=332 runtime: 112747us
+Bounce: iterations=333 runtime: 115693us
+Bounce: iterations=334 runtime: 114215us
+Bounce: iterations=335 runtime: 113437us
+Bounce: iterations=336 runtime: 112847us
+Bounce: iterations=337 runtime: 114336us
+Bounce: iterations=338 runtime: 113196us
+Bounce: iterations=339 runtime: 112629us
+Bounce: iterations=340 runtime: 111752us
+Bounce: iterations=341 runtime: 113447us
+Bounce: iterations=342 runtime: 113311us
+Bounce: iterations=343 runtime: 112606us
+Bounce: iterations=344 runtime: 112336us
+Bounce: iterations=345 runtime: 113389us
+Bounce: iterations=346 runtime: 113548us
+Bounce: iterations=347 runtime: 112117us
+Bounce: iterations=348 runtime: 111697us
+Bounce: iterations=349 runtime: 111394us
+Bounce: iterations=350 runtime: 111650us
+Bounce: iterations=351 runtime: 110819us
+Bounce: iterations=352 runtime: 110616us
+Bounce: iterations=353 runtime: 110266us
+Bounce: iterations=354 runtime: 114885us
+Bounce: iterations=355 runtime: 113690us
+Bounce: iterations=356 runtime: 112971us
+Bounce: iterations=357 runtime: 112061us
+Bounce: iterations=358 runtime: 114757us
+Bounce: iterations=359 runtime: 113913us
+Bounce: iterations=360 runtime: 113127us
+Bounce: iterations=361 runtime: 112758us
+Bounce: iterations=362 runtime: 114005us
+Bounce: iterations=363 runtime: 113180us
+Bounce: iterations=364 runtime: 111848us
+Bounce: iterations=365 runtime: 111172us
+Bounce: iterations=366 runtime: 112189us
+Bounce: iterations=367 runtime: 113843us
+Bounce: iterations=368 runtime: 112656us
+Bounce: iterations=369 runtime: 111979us
+Bounce: iterations=370 runtime: 111625us
+Bounce: iterations=371 runtime: 114100us
+Bounce: iterations=372 runtime: 119166us
+Bounce: iterations=373 runtime: 112131us
+Bounce: iterations=374 runtime: 111476us
+Bounce: iterations=375 runtime: 111990us
+Bounce: iterations=376 runtime: 126328us
+Bounce: iterations=377 runtime: 113779us
+Bounce: iterations=378 runtime: 113525us
+Bounce: iterations=379 runtime: 115538us
+Bounce: iterations=380 runtime: 113993us
+Bounce: iterations=381 runtime: 111854us
+Bounce: iterations=382 runtime: 111561us
+Bounce: iterations=383 runtime: 113263us
+Bounce: iterations=384 runtime: 113216us
+Bounce: iterations=385 runtime: 111428us
+Bounce: iterations=386 runtime: 111157us
+Bounce: iterations=387 runtime: 111969us
+Bounce: iterations=388 runtime: 123411us
+Bounce: iterations=389 runtime: 113452us
+Bounce: iterations=390 runtime: 112646us
+Bounce: iterations=391 runtime: 112411us
+Bounce: iterations=392 runtime: 115439us
+Bounce: iterations=393 runtime: 112428us
+Bounce: iterations=394 runtime: 112059us
+Bounce: iterations=395 runtime: 117330us
+Bounce: iterations=396 runtime: 113922us
+Bounce: iterations=397 runtime: 112273us
+Bounce: iterations=398 runtime: 112073us
+Bounce: iterations=399 runtime: 111906us
+Bounce: iterations=400 runtime: 112358us
+Bounce: iterations=401 runtime: 111571us
 Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
@@ -9745,105 +9799,105 @@ Block 31
 
 === End HumphreysDebugDataPhase ===
 java.lang.StringLatin1.inflate(byte[], int, char[], int, int)void -1 graphSignature differs 17e6f3ed6596e5d6840a8a77065c9470c41838c2630b4535538ec163efd33e69 != e838eb1809aadd841c1ff5fe2e7a1043b73670d291c51dcf64d0aae8eaa2b7e0
-Bounce: iterations=402 runtime: 115430us
-Bounce: iterations=403 runtime: 133340us
-Bounce: iterations=404 runtime: 117019us
-Bounce: iterations=405 runtime: 229916us
-Bounce: iterations=406 runtime: 117471us
-Bounce: iterations=407 runtime: 116649us
-Bounce: iterations=408 runtime: 116580us
-Bounce: iterations=409 runtime: 116470us
-Bounce: iterations=410 runtime: 116228us
-Bounce: iterations=411 runtime: 116138us
-Bounce: iterations=412 runtime: 116207us
-Bounce: iterations=413 runtime: 115868us
-Bounce: iterations=414 runtime: 115971us
-Bounce: iterations=415 runtime: 116025us
-Bounce: iterations=416 runtime: 115789us
-Bounce: iterations=417 runtime: 116049us
-Bounce: iterations=418 runtime: 116145us
-Bounce: iterations=419 runtime: 116086us
-Bounce: iterations=420 runtime: 115861us
-Bounce: iterations=421 runtime: 115910us
-Bounce: iterations=422 runtime: 115849us
-Bounce: iterations=423 runtime: 115934us
-Bounce: iterations=424 runtime: 115966us
-Bounce: iterations=425 runtime: 115777us
-Bounce: iterations=426 runtime: 230167us
-Bounce: iterations=427 runtime: 117838us
-Bounce: iterations=428 runtime: 117045us
-Bounce: iterations=429 runtime: 116879us
-Bounce: iterations=430 runtime: 116397us
-Bounce: iterations=431 runtime: 116285us
-Bounce: iterations=432 runtime: 116299us
-Bounce: iterations=433 runtime: 116444us
-Bounce: iterations=434 runtime: 118172us
-Bounce: iterations=435 runtime: 119559us
-Bounce: iterations=436 runtime: 117996us
-Bounce: iterations=437 runtime: 117570us
-Bounce: iterations=438 runtime: 117077us
-Bounce: iterations=439 runtime: 116682us
-Bounce: iterations=440 runtime: 116322us
-Bounce: iterations=441 runtime: 116301us
-Bounce: iterations=442 runtime: 116127us
-Bounce: iterations=443 runtime: 116066us
-Bounce: iterations=444 runtime: 116148us
-Bounce: iterations=445 runtime: 116064us
-Bounce: iterations=446 runtime: 228040us
-Bounce: iterations=447 runtime: 118685us
-Bounce: iterations=448 runtime: 118659us
-Bounce: iterations=449 runtime: 117239us
-Bounce: iterations=450 runtime: 116518us
-Bounce: iterations=451 runtime: 115966us
-Bounce: iterations=452 runtime: 116041us
-Bounce: iterations=453 runtime: 116012us
-Bounce: iterations=454 runtime: 115726us
-Bounce: iterations=455 runtime: 115791us
-Bounce: iterations=456 runtime: 115738us
-Bounce: iterations=457 runtime: 115691us
-Bounce: iterations=458 runtime: 115956us
-Bounce: iterations=459 runtime: 116149us
-Bounce: iterations=460 runtime: 115975us
-Bounce: iterations=461 runtime: 115961us
-Bounce: iterations=462 runtime: 115747us
-Bounce: iterations=463 runtime: 115615us
-Bounce: iterations=464 runtime: 115663us
-Bounce: iterations=465 runtime: 115342us
-Bounce: iterations=466 runtime: 115100us
-Bounce: iterations=467 runtime: 228439us
-Bounce: iterations=468 runtime: 118312us
-Bounce: iterations=469 runtime: 117502us
-Bounce: iterations=470 runtime: 117358us
-Bounce: iterations=471 runtime: 116872us
-Bounce: iterations=472 runtime: 116654us
-Bounce: iterations=473 runtime: 116690us
-Bounce: iterations=474 runtime: 116601us
-Bounce: iterations=475 runtime: 116535us
-Bounce: iterations=476 runtime: 116413us
-Bounce: iterations=477 runtime: 116395us
-Bounce: iterations=478 runtime: 116455us
-Bounce: iterations=479 runtime: 116603us
-Bounce: iterations=480 runtime: 116452us
-Bounce: iterations=481 runtime: 116445us
-Bounce: iterations=482 runtime: 116442us
-Bounce: iterations=483 runtime: 116168us
-Bounce: iterations=484 runtime: 116159us
-Bounce: iterations=485 runtime: 116421us
-Bounce: iterations=486 runtime: 116360us
-Bounce: iterations=487 runtime: 116249us
-Bounce: iterations=488 runtime: 229476us
-Bounce: iterations=489 runtime: 117475us
-Bounce: iterations=490 runtime: 116842us
-Bounce: iterations=491 runtime: 116423us
-Bounce: iterations=492 runtime: 115820us
-Bounce: iterations=493 runtime: 115400us
-Bounce: iterations=494 runtime: 115287us
-Bounce: iterations=495 runtime: 115275us
-Bounce: iterations=496 runtime: 114919us
-Bounce: iterations=497 runtime: 115157us
-Bounce: iterations=498 runtime: 115031us
-Bounce: iterations=499 runtime: 115113us
-Bounce: iterations=500 runtime: 114962us
+Bounce: iterations=402 runtime: 110819us
+Bounce: iterations=403 runtime: 113901us
+Bounce: iterations=404 runtime: 114340us
+Bounce: iterations=405 runtime: 112756us
+Bounce: iterations=406 runtime: 111701us
+Bounce: iterations=407 runtime: 111244us
+Bounce: iterations=408 runtime: 119045us
+Bounce: iterations=409 runtime: 113906us
+Bounce: iterations=410 runtime: 111555us
+Bounce: iterations=411 runtime: 111401us
+Bounce: iterations=412 runtime: 111365us
+Bounce: iterations=413 runtime: 114592us
+Bounce: iterations=414 runtime: 112521us
+Bounce: iterations=415 runtime: 114420us
+Bounce: iterations=416 runtime: 112870us
+Bounce: iterations=417 runtime: 114109us
+Bounce: iterations=418 runtime: 112984us
+Bounce: iterations=419 runtime: 112575us
+Bounce: iterations=420 runtime: 112019us
+Bounce: iterations=421 runtime: 113714us
+Bounce: iterations=422 runtime: 113275us
+Bounce: iterations=423 runtime: 112396us
+Bounce: iterations=424 runtime: 111745us
+Bounce: iterations=425 runtime: 113078us
+Bounce: iterations=426 runtime: 113514us
+Bounce: iterations=427 runtime: 112083us
+Bounce: iterations=428 runtime: 112916us
+Bounce: iterations=429 runtime: 113578us
+Bounce: iterations=430 runtime: 112399us
+Bounce: iterations=431 runtime: 111466us
+Bounce: iterations=432 runtime: 111581us
+Bounce: iterations=433 runtime: 111479us
+Bounce: iterations=434 runtime: 113928us
+Bounce: iterations=435 runtime: 112134us
+Bounce: iterations=436 runtime: 111739us
+Bounce: iterations=437 runtime: 111211us
+Bounce: iterations=438 runtime: 114071us
+Bounce: iterations=439 runtime: 113659us
+Bounce: iterations=440 runtime: 113028us
+Bounce: iterations=441 runtime: 112193us
+Bounce: iterations=442 runtime: 114103us
+Bounce: iterations=443 runtime: 116525us
+Bounce: iterations=444 runtime: 113048us
+Bounce: iterations=445 runtime: 112520us
+Bounce: iterations=446 runtime: 113361us
+Bounce: iterations=447 runtime: 113913us
+Bounce: iterations=448 runtime: 112912us
+Bounce: iterations=449 runtime: 112742us
+Bounce: iterations=450 runtime: 112453us
+Bounce: iterations=451 runtime: 112877us
+Bounce: iterations=452 runtime: 111905us
+Bounce: iterations=453 runtime: 111786us
+Bounce: iterations=454 runtime: 111668us
+Bounce: iterations=455 runtime: 114276us
+Bounce: iterations=456 runtime: 113123us
+Bounce: iterations=457 runtime: 112243us
+Bounce: iterations=458 runtime: 111827us
+Bounce: iterations=459 runtime: 114011us
+Bounce: iterations=460 runtime: 112849us
+Bounce: iterations=461 runtime: 112246us
+Bounce: iterations=462 runtime: 111785us
+Bounce: iterations=463 runtime: 113484us
+Bounce: iterations=464 runtime: 113784us
+Bounce: iterations=465 runtime: 111975us
+Bounce: iterations=466 runtime: 111638us
+Bounce: iterations=467 runtime: 111728us
+Bounce: iterations=468 runtime: 113780us
+Bounce: iterations=469 runtime: 112554us
+Bounce: iterations=470 runtime: 112071us
+Bounce: iterations=471 runtime: 112214us
+Bounce: iterations=472 runtime: 115964us
+Bounce: iterations=473 runtime: 113076us
+Bounce: iterations=474 runtime: 112448us
+Bounce: iterations=475 runtime: 112176us
+Bounce: iterations=476 runtime: 114648us
+Bounce: iterations=477 runtime: 112808us
+Bounce: iterations=478 runtime: 112119us
+Bounce: iterations=479 runtime: 111960us
+Bounce: iterations=480 runtime: 114080us
+Bounce: iterations=481 runtime: 113248us
+Bounce: iterations=482 runtime: 112351us
+Bounce: iterations=483 runtime: 111838us
+Bounce: iterations=484 runtime: 112826us
+Bounce: iterations=485 runtime: 113178us
+Bounce: iterations=486 runtime: 111990us
+Bounce: iterations=487 runtime: 111743us
+Bounce: iterations=488 runtime: 111517us
+Bounce: iterations=489 runtime: 114999us
+Bounce: iterations=490 runtime: 112568us
+Bounce: iterations=491 runtime: 112260us
+Bounce: iterations=492 runtime: 112147us
+Bounce: iterations=493 runtime: 113117us
+Bounce: iterations=494 runtime: 111591us
+Bounce: iterations=495 runtime: 111354us
+Bounce: iterations=496 runtime: 111067us
+Bounce: iterations=497 runtime: 114048us
+Bounce: iterations=498 runtime: 113121us
+Bounce: iterations=499 runtime: 112322us
+Bounce: iterations=500 runtime: 111891us
 Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
@@ -10813,7 +10867,7 @@ Block 29
 
 === End HumphreysDebugDataPhase ===
 java.lang.StringCoding.implEncodeAsciiArray(char[], int, byte[], int, int)int -1 graphSignature differs bc8f20c8c772d3cc0eaba9b68bcd84047d761ba16a7aeb64fe90c36d37dcccb7 != 3bdd078c3a9d60d7eff24b6603d8a355db817965321aded167eb2387bae94eb4
-Bounce: iterations=500 average: 123478us total: 61739025us
+Bounce: iterations=500 average: 112958us total: 56479295us
 
 
 === HumphreysDebugDataPhase ===
@@ -10829,5 +10883,5 @@ Block 0
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-Total Runtime: 61739025us
-Bubo.RDTSC.Harness.main Total RDTSC cycles: 205152484340
+Total Runtime: 56479295us
+Bubo.RDTSC.Harness.main Total RDTSC cycles: 187419999706

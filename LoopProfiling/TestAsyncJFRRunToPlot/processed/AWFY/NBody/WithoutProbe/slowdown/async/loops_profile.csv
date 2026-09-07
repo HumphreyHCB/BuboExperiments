@@ -1,6 +1,71 @@
 benchmark,suite,mode,tag,profiler,method,comp_id,loop_id,samples,total_samples,runtime_share_pct,notes
-NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,Run.measure,136,0,10761,10822,99.436333,
-NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,nbody.Body.setZ,,,28,10822,0.258732,no_marker
-NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,NBody.innerBenchmarkLoop,,,16,10822,0.147847,no_marker
-NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,Run.measure,135,5,11,10822,0.101645,
-NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,nbody.Body.setVZ,,,6,10822,0.055443,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,Run.measure,136,0,14348114,14440727,99.358668,
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,nbody.Body.setZ,,,43487,14440727,0.301141,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,NBody.innerBenchmarkLoop,,,20718,14440727,0.143469,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,Run.measure,135,5,13161,14440727,0.091138,
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,nbody.Body.setVZ,,,8748,14440727,0.060579,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,Run.measure,135,6,814,14440727,0.005637,
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,Run.measure,135,4,740,14440727,0.005124,
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,nbody.NBodySystem.advance,,,710,14440727,0.004917,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,void com.oracle.svm.core.genscavenge.GreyToBlackObjRefVisitor::visitObjectReferences,,,374,14440727,0.002590,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,Run.measure,135,0,336,14440727,0.002327,
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,void com.oracle.svm.core.genscavenge.GreyToBlackObjectVisitor::visitObject,,,305,14440727,0.002112,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,NBody.innerBenchmarkLoop,134,1,233,14440727,0.001613,
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,do_user_addr_fault_[k],,,204,14440727,0.001413,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.AbstractStringBuilder* java.lang.AbstractStringBuilder::append,,,174,14440727,0.001205,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,void com.oracle.svm.core.graal.jdk.SubstrateArraycopySnippets::doArraycopy,,,145,14440727,0.001004,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.String* com.oracle.svm.core.util.Utf8::utf8ToString,,,142,14440727,0.000983,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,void sun.security.provider.SHA2::implCompress0,,,124,14440727,0.000859,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,__futex_abstimed_wait_common,,,115,14440727,0.000796,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,memchr_[k],,,107,14440727,0.000741,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,filldir64_[k],,,89,14440727,0.000616,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,readConfiguration0,,,80,14440727,0.000554,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,boolean LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.common.CanonicalizerPhase::tryCanonicalize,,,76,14440727,0.000526,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,Run.measure,,,69,14440727,0.000478,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,boolean LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.common.CanonicalizerPhase::processNode,,,66,14440727,0.000457,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,jdk.internal.util.DecimalDigits.stringSize,,,63,14440727,0.000436,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,__audit_syscall_exit_[k],,,62,14440727,0.000429,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,__memcpy_avx_unaligned_erms,,,58,14440727,0.000402,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,exit_to_user_mode_loop_[k],,,57,14440727,0.000395,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.StringCoding.implEncodeAsciiArray,,,57,14440727,0.000395,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,void LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.NodeWorkList$QueueConsumingIterator::dropDeleted,,,55,14440727,0.000381,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,void LibGraalClassLoader_30c8681::jdk.graal.compiler.nodes.loop.LoopFragment::markFloating,,,49,14440727,0.000339,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,void com.oracle.svm.core.genscavenge.remset.AlignedChunkRememberedSet::walkObjects,,,45,14440727,0.000312,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,LibGraalClassLoader_30c8681::jdk.graal.compiler.nodes.extended.AnchoringNode* LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.common.LoweringPhase::process,,,41,14440727,0.000284,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,sun.nio.cs.UTF_8$Encoder.encodeArrayLoop,,,41,14440727,0.000284,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.StringLatin1.inflate,,,40,14440727,0.000277,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,mem_cgroup_handle_over_high_[k],,,40,14440727,0.000277,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,void LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.common.util.EconomicSetNodeEventListener::changed,,,40,14440727,0.000277,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,void com.oracle.svm.core.UnmanagedMemoryUtil::copyLongsForward,,,40,14440727,0.000277,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,int com.oracle.svm.graal.stubs.SVMIntrinsicStubsGen::stringCodingCountPositives,,,39,14440727,0.000270,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.NodeSourcePosition* LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.NodeSourcePosition::trim,,,36,14440727,0.000249,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,syscall_enter_from_user_mode_[k],,,36,14440727,0.000249,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,DebugInformationRecorder::describe_scope,,,35,14440727,0.000242,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,xfs_dir2_leaf_getdents?[xfs]_[k],,,34,14440727,0.000235,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,void LibGraalClassLoader_30c8681::jdk.graal.compiler.lir.LIRIntrospection::visitEach,,,33,14440727,0.000229,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,__get_user_8_[k],,,32,14440727,0.000222,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,void LibGraalClassLoader_30c8681::jdk.graal.compiler.lir.alloc.lsra.IntervalWalker::walkTo,,,32,14440727,0.000222,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,void LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.BasePhase::apply,,,32,14440727,0.000222,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,void LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.schedule.SchedulePhase$Instance::scheduleEarliestIterative,,,32,14440727,0.000222,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,LibGraalClassLoader_30c8681::jdk.graal.compiler.core.common.cfg.BlockMap* LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.schedule.SchedulePhase$Instance::calcLatestBlocks,,,31,14440727,0.000215,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.io.BufferedWriter.write,,,30,14440727,0.000208,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,void LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.schedule.SchedulePhase$Instance::processStack,,,30,14440727,0.000208,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,void com.oracle.svm.core.genscavenge.GreyObjectsWalker::walkGreyObjects,,,30,14440727,0.000208,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,I2C/C2I adapters(0xb),,,29,14440727,0.000201,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,LibGraalClassLoader_30c8681::jdk.vm.ci.code.site.Site[]* LibGraalClassLoader_30c8681::jdk.graal.compiler.hotspot.HotSpotCompiledCodeBuilder::getSortedSites,,,29,14440727,0.000201,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,ObjectSynchronizer::is_async_deflation_needed,,,29,14440727,0.000201,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,void LibGraalClassLoader_30c8681::jdk.graal.compiler.lir.alloc.lsra.LinearScanWalker::freeCollectInactiveFixed,,,29,14440727,0.000201,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.Node* LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.Graph::findDuplicate,,,28,14440727,0.000194,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,java.lang.Math.round,,,28,14440727,0.000194,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,int java.util.ArrayList::indexOfRange,,,27,14440727,0.000187,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,zap_pte_range_[k],,,27,14440727,0.000187,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,void LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.schedule.SchedulePhase$Instance::sortNodesLatestWithinBlock,,,26,14440727,0.000180,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,LibGraalClassLoader_30c8681::jdk.vm.ci.meta.TriState* LibGraalClassLoader_30c8681::jdk.graal.compiler.nodes.loop.LoopFragment::isLoopNode,,,25,14440727,0.000173,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,boolean LibGraalClassLoader_30c8681::jdk.graal.compiler.lir.RedundantMoveElimination$Optimization::solveDataFlow,,,25,14440727,0.000173,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,jdk.internal.util.DecimalDigits.uncheckedGetCharsLatin1,,,25,14440727,0.000173,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,clear_page_erms_[k],,,23,14440727,0.000159,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,load_balance_[k],136,0,22,14440727,0.000152,
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,_raw_spin_unlock_irqrestore_[k],,,21,14440727,0.000145,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,update_sd_lb_stats.constprop.0_[k],136,0,20,14440727,0.000138,
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,__clock_gettime_2,,,18,14440727,0.000125,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,async,__GI___pthread_cond_timedwait,,,15,14440727,0.000104,no_marker

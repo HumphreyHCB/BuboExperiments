@@ -224,9 +224,9 @@ Requesting uncached profile for bci 246 in java.util.LinkedHashMap.afterNodeAcce
 Requesting uncached profile for bci 246 in java.util.LinkedHashMap.afterNodeAccess(java.util.HashMap$Node)void method getExceptionSeen
 java.util.HashMap.putVal(int, java.lang.Object, java.lang.Object, boolean, boolean)java.lang.Object -1 graphSignature differs 25cdcbaa530828e04c00358528980f466b9c06bf3b677691d64c48250d1323d2 != 27ba10a12906ca5a4eaa0ddbdb8cdbd97a0a183d21916ae0dce244a079058c87
 java.util.Properties$LineReader.readLine()int -1 graphSignature differs 2b486d112efd309f21b56eed8c0bb9d78dd9081f799ef08ff7c803bfde611f4a != 878ec244077db65df33a3f7d09ba7cba637998f872be81e8c5729e664e547e01
-[2.309s][info][jfr,startup] Started recording 1. No limit specified, using maxsize=250MB as default.
-[2.309s][info][jfr,startup] 
-[2.309s][info][jfr,startup] Use jcmd 115595 JFR.dump name=1 to copy recording data to file.
+[1.625s][info][jfr,startup] Started recording 1. No limit specified, using maxsize=250MB as default.
+[1.625s][info][jfr,startup] 
+[1.625s][info][jfr,startup] Use jcmd 95805 JFR.dump name=1 to copy recording data to file.
 Requesting not cached profile for java.lang.StringBuilder.length()int
 Requesting not cached profile for java.lang.StringBuilder.length()int
 Starting loop benchmarks with scale factor: 12000
@@ -326,41 +326,41 @@ Requesting uncached profile for bci 240 in java.util.LinkedHashMap.afterNodeAcce
 Requesting uncached profile for bci 246 in java.util.LinkedHashMap.afterNodeAccess(java.util.HashMap$Node)void method getBytecodeProfile
 Requesting uncached profile for bci 246 in java.util.LinkedHashMap.afterNodeAccess(java.util.HashMap$Node)void method getExceptionSeen
 java.util.HashMap.putVal(int, java.lang.Object, java.lang.Object, boolean, boolean)java.lang.Object -1 graphSignature differs 9e77ec0abe798bf33cb1a4958109ea09301c7114f7af75ccd16070e47a899345 != 27ba10a12906ca5a4eaa0ddbdb8cdbd97a0a183d21916ae0dce244a079058c87
-1440000, result: -2872092127636481573) [time: 4.569 s]
+1440000, result: -2872092127636481573) [time: 4.546 s]
 Running Mandelbrot loop... LoopBenchmarks.mandelbrotLoop(double, double, int)int -1 graphSignature differs e4e5f8ad43be964aa9b72ea3fe8eaf10c6604e9aa1fe893c7612bdb02bb77c5d != b21428ef355f618cc3b331fab320d73f375800c18a7274bc988ebfe43a21c8f6
-DONE (reps: 77, grid: 1500x1500, result: 643920970) [time: 2.326 s]
+DONE (reps: 77, grid: 1500x1500, result: 643920970) [time: 2.283 s]
 Running JSON parsing loop... LoopBenchmarks.parseJsonLoop(char[])int -1 graphSignature differs 26d13963b4618f3693eaf91803f3de21b48fc0da6787a0276269844342d134d8 != 605b4034d50088dd9c0d5da9a6446548fada5d712248aa52f3f762c60d6411f7
-DONE (iterations: 4000, json size: 650000, result: 34213) [time: 7.146 s]
+DONE (iterations: 4000, json size: 650000, result: 34213) [time: 7.222 s]
 Running matrix multiply loop... LoopBenchmarks.matrixMultiplyLoop(double[][], double[][], double[][], int)void -1 graphSignature differs 51199f32a2a34ee1ca83b0d773b398a4514885aba34e8931103d1909baf36882 != c6534fde04b3237f1ba6c678e34721fa885179ed52d0316bcc796cee36870d01
-DONE (iterations: 1333, matrix: 124x124, result: 627874.0) [time: 6.012 s]
+DONE (iterations: 1333, matrix: 124x124, result: 627874.0) [time: 5.988 s]
 Running prime sieve loop... LoopBenchmarks.sieveLoop(boolean[], int)int -1 graphSignature differs 5310134c94725db8232a1bfd446b4427bb0a66a02122915a3cdaf5f896e221c7 != 030c26d5dc9410f37c92004b4bae271f54e91ae9f9a41b2896184569ecc83c5b
-DONE (iterations: 521, sieve size: 1700000, primes: 128141) [time: 6.653 s]
+DONE (iterations: 521, sieve size: 1700000, primes: 128141) [time: 6.593 s]
 Running histogram loop... LoopBenchmarks.histogramLoop(int[], int[], int)void -1 graphSignature differs 838da163bfa661333bb89af8c906280bc5cb2add36c82f08122249cec6f91ff5 != 3fe48ed9b45e4c4c49d57b2c2cbb74d5116b1778b21e8e4bfa505dd0003b1876
-DONE (iterations: 307, data size: 2900000, histogram[0]: 11329) [time: 4.809 s]
+DONE (iterations: 307, data size: 2900000, histogram[0]: 11329) [time: 4.808 s]
 Running CRC32 loop... LoopBenchmarks.crc32Loop(byte[])long -1 graphSignature differs a4c6c0d0a7c567f8a327eda5cca03f9a4be5960f7fdebab4873d39b5aab4196e != 34aab2177522a4ed163a31ef080f89d80f60e54663be54dec421a91193fb3282
-DONE (iterations: 1333, data size: 245000, crc: 3395824974) [time: 18.500 s]
+DONE (iterations: 1333, data size: 245000, crc: 3395824974) [time: 18.493 s]
 Running polynomial loop... LoopBenchmarks.polynomialLoop(double[], double)double -1 graphSignature differs 3b21935b1e7a879bc13a5ca25dfdc8bf7c833cfba2730f1d3332db5c1e32bfd6 != aa2c5c872448baa5178d535d83a062b10e849ab3550e791fedceaaa22c99e92a
-DONE (iterations: 720000, coefficients: 1700, result: 5.535855291816147E305) [time: 2.983 s]
+DONE (iterations: 720000, coefficients: 1700, result: 5.535855291816147E305) [time: 2.973 s]
 Running edit distance loop... LoopBenchmarks.editDistanceLoop(char[], char[])int -1 graphSignature differs 1e822eb6b7380b249af90a93435513fc3efdc0b2aade2c16def3ecb91b1c2164 != 20b4f9d3a8e8cf1ce2fad3c09d954ac975bd962c8510bee56d8700a96ac5a21a
-DONE (iterations: 2700000, distance: 5) [time: 12.971 s]
+DONE (iterations: 2700000, distance: 5) [time: 12.429 s]
 Running Monte Carlo pi loop... LoopBenchmarks.monteCarloPiLoop(long, int)double -1 graphSignature differs 491c962be499807cb537cc64848bdce64409e1a6d2244aff6270788c7f1ce437 != 64dda7bf78394e7b6fb402f6d1747b51859ad9304aec84fd9f662c118dc5a61c
-DONE (iterations: 109, samples per iter: 6500000, pi: 3.141140) [time: 9.448 s]
+DONE (iterations: 109, samples per iter: 6500000, pi: 3.141140) [time: 9.456 s]
 Running bubble sort loop... LoopBenchmarks.bubbleSortLoop(int[])void -1 graphSignature differs ec01242afffb768283a312caf6137d40966157a21df12d3c620c5d38c6b31d0b != 3ca92b357bd3e2c94d2166efebd7d2583eb4dd95fe4dda4c128c9d031a4fb0df
-DONE (iterations: 387, array size: 4400, sorted[0]: 1) [time: 10.893 s]
+DONE (iterations: 387, array size: 4400, sorted[0]: 1) [time: 10.878 s]
 Running image blur loop... LoopBenchmarks.blurLoop(int[][], int[][], int, int)void -1 graphSignature differs fe73b8eb47721150b8a54a5880c7a8d41a721b82cf1234c0f8d88a305baf68ea != 25747baea8f9c3d6d14addca47d85df2664c22d0b993c827e45e09cc8e86e094
-DONE (iterations: 1000, image: 856x856, result[10][10]: 20) [time: 3.015 s]
+DONE (iterations: 1000, image: 856x856, result[10][10]: 20) [time: 3.010 s]
 Running Base64 encoding loop... LoopBenchmarks.base64EncodeLoop(byte[], char[])int -1 graphSignature differs a9b9213e773c4c6bbd2b354dc79b632d1d2dffb63d6acfa4a366c956477d2894 != ab6e45d13348ab2b86bb0e8c7d51f9a26f0cf8911851a77d843b33059b7282a4
-DONE (iterations: 6000, input size: 420000, encoded length: 560000) [time: 4.719 s]
-Running ray-sphere loop... Requesting not cached profile for java.lang.invoke.LambdaForm$MH/0x0000000069046000.invoke(java.lang.Object, int)java.lang.Object
-Requesting uncached profile for bci 16 in java.lang.invoke.LambdaForm$MH/0x0000000069046000.invoke(java.lang.Object, int)java.lang.Object method getBytecodeProfile
-Requesting uncached profile for bci 16 in java.lang.invoke.LambdaForm$MH/0x0000000069046000.invoke(java.lang.Object, int)java.lang.Object method getTypeProfile
+DONE (iterations: 6000, input size: 420000, encoded length: 560000) [time: 4.707 s]
+Running ray-sphere loop... Requesting not cached profile for java.lang.invoke.LambdaForm$MH/0x0000000059046000.invoke(java.lang.Object, int)java.lang.Object
+Requesting uncached profile for bci 16 in java.lang.invoke.LambdaForm$MH/0x0000000059046000.invoke(java.lang.Object, int)java.lang.Object method getBytecodeProfile
+Requesting uncached profile for bci 16 in java.lang.invoke.LambdaForm$MH/0x0000000059046000.invoke(java.lang.Object, int)java.lang.Object method getTypeProfile
 Requesting uncached profile for bci 16 in java.lang.Error.<init>(java.lang.String)void method getBytecodeProfile
 Requesting uncached profile for bci 16 in java.lang.Error.<init>(java.lang.String)void method getExceptionSeen
-Requesting uncached profile for bci 21 in java.lang.invoke.LambdaForm$MH/0x0000000069046000.invoke(java.lang.Object, int)java.lang.Object method getBytecodeProfile
-Requesting uncached profile for bci 21 in java.lang.invoke.LambdaForm$MH/0x0000000069046000.invoke(java.lang.Object, int)java.lang.Object method getExceptionSeen
+Requesting uncached profile for bci 21 in java.lang.invoke.LambdaForm$MH/0x0000000059046000.invoke(java.lang.Object, int)java.lang.Object method getBytecodeProfile
+Requesting uncached profile for bci 21 in java.lang.invoke.LambdaForm$MH/0x0000000059046000.invoke(java.lang.Object, int)java.lang.Object method getExceptionSeen
 LoopBenchmarks.main(java.lang.String[])void 2101 graphSignature differs d1e4fcf00dc6e6106b2da8f766bb2bee93bf9b4200208b3e8b491007146eeb6d != bd7eb5075859744abee2fb281b6a427c5732eae27c4bba255fcce3e303faea12
 LoopBenchmarks.raySphereLoop(double[], double[], double[], double[], int)int -1 graphSignature differs ef7937828f3c1f6275b33db1cfdb1b2ba779eee837a14f077a1b100fc35134e3 != d51c377ae237f1f188a7a1734b9d18f06a0db6bf6aa1956fa26f5f3c7132626f
-DONE (iterations: 6000, ray count: 65000, hits: 65000) [time: 4.810 s]
+DONE (iterations: 6000, ray count: 65000, hits: 65000) [time: 4.679 s]
 
 ✓ All benchmarks complete!
-Bubo.RDTSC.Harness.main Total RDTSC cycles: 328594827556
+Bubo.RDTSC.Harness.main Total RDTSC cycles: 325572794918

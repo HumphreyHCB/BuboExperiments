@@ -1,21 +1,8 @@
 benchmark,suite,mode,tag,profiler,method,comp_id,loop_id,samples,total_samples,runtime_share_pct,notes
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,559,2,5749,6407,89.729983,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,559,1,378,6407,5.899797,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,Mandelbrot.mandelbrot(int),,,246,6407,3.839550,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,558,2,13,6407,0.202903,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,559,0,4,6407,0.062432,
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"java.io.FileOutputStream.writeBytes(byte[], int, int, boolean)",,,3,6407,0.046824,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.io.PrintStream.println(String) line: 1011,,,1,6407,0.015608,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.Math.round(float) line: 780,,,1,6407,0.015608,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"java.lang.String.getBytes(byte[], int, byte) line: 4796",,,1,6407,0.015608,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"java.lang.StringLatin1.toUpperCase(String, byte[], Locale) line: 494",,,1,6407,0.015608,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.invoke.StringConcatFactory$InlineHiddenClassStrategy$7.accept(CodeBuilder) line: 1740,,,1,6407,0.015608,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.nio.Buffer.position(int) line: 325,,,1,6407,0.015608,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"java.nio.CharBuffer.wrap(char[], int, int) line: 443",,,1,6407,0.015608,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.util.Properties$LineReader.readLine() line: 542,,,1,6407,0.015608,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,jdk.internal.classfile.impl.DirectCodeBuilder$4.writeBody(BufWriterImpl) line: 394,,,1,6407,0.015608,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,jdk.internal.classfile.impl.DirectMethodBuilder.with(MethodElement) line: 108,,,1,6407,0.015608,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,jdk.internal.event.FileWriteEvent.enabled(),,,1,6407,0.015608,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"jdk.jfr.internal.JVM.emitEvent(long, long, long)",,,1,6407,0.015608,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"sun.nio.cs.StreamEncoder.implWrite(char[], int, int) line: 267",,,1,6407,0.015608,no_marker
-Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"sun.nio.cs.UTF_8$Encoder.encodeLoop(CharBuffer, ByteBuffer) line: 563",,,1,6407,0.015608,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,559,2,5690,6350,89.606299,
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,559,1,388,6350,6.110236,
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,Mandelbrot.mandelbrot(int),,,257,6350,4.047244,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,558,2,12,6350,0.188976,
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"java.io.FileOutputStream.writeBytes(byte[], int, int, boolean)",,,1,6350,0.015748,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,jdk.internal.classfile.impl.BufWriterImpl.writeUtfEntry(String) line: 279,,,1,6350,0.015748,no_marker
+Mandelbrot,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,jdk.internal.classfile.impl.StackMapGenerator.detectFrames() line: 861,,,1,6350,0.015748,no_marker

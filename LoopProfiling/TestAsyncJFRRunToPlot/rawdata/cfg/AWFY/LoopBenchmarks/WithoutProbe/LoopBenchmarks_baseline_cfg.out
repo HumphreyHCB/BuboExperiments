@@ -1449,20 +1449,7 @@ Block 62
 === End HumphreysDebugDataPhase ===
 java.util.HashMap.putVal(int, java.lang.Object, java.lang.Object, boolean, boolean)java.lang.Object -1 graphSignature differs ee09f2c8e8aef299f145f669ac6d290ab921c200bee62674b2ab14a5f207c19a != 27ba10a12906ca5a4eaa0ddbdb8cdbd97a0a183d21916ae0dce244a079058c87
 === HumphreysDebugDataPhase ===
-Compilation: 58-java.util.HashMap$Node.<init>(int, Object, Object, HashMap$Node)
-Number of loops: 0
-
-Block 0
-  Successors:
-  Predecessors:
-  In loop: <none>
-  Source positions in block:
-    HotSpotMethod<HashMap$Node.<init>(int, Object, Object, HashMap$Node)>
- BuboLoopMakers: 
-
-=== End HumphreysDebugDataPhase ===
-=== HumphreysDebugDataPhase ===
-Compilation: 59-java.lang.String.equals(Object)
+Compilation: 58-java.lang.String.equals(Object)
 Number of loops: 1
 
 Block 0
@@ -1714,7 +1701,7 @@ Block 22
 === End HumphreysDebugDataPhase ===
 java.lang.String.equals(java.lang.Object)boolean -1 graphSignature differs 240f841b413bb8bd2af4877cb3753eac11d3bdc482d702e067df992e72784ebb != 2d841e5f6ff33687ba2a8e89c73735b82c892266d476f740b43f9fc2b4d21873
 === HumphreysDebugDataPhase ===
-Compilation: 60-java.util.KeyValueHolder.getKey()
+Compilation: 59-java.util.KeyValueHolder.getKey()
 Number of loops: 0
 
 Block 0
@@ -1727,7 +1714,7 @@ Block 0
 
 === End HumphreysDebugDataPhase ===
 === HumphreysDebugDataPhase ===
-Compilation: 61-java.util.KeyValueHolder.getValue()
+Compilation: 60-java.util.KeyValueHolder.getValue()
 Number of loops: 0
 
 Block 0
@@ -1740,7 +1727,7 @@ Block 0
 
 === End HumphreysDebugDataPhase ===
 === HumphreysDebugDataPhase ===
-Compilation: 62-java.lang.module.ModuleDescriptor.packages()
+Compilation: 61-java.lang.module.ModuleDescriptor.packages()
 Number of loops: 0
 
 Block 0
@@ -1753,7 +1740,7 @@ Block 0
 
 === End HumphreysDebugDataPhase ===
 === HumphreysDebugDataPhase ===
-Compilation: 63-java.lang.module.ResolvedModule.reference()
+Compilation: 62-java.lang.module.ResolvedModule.reference()
 Number of loops: 0
 
 Block 0
@@ -1762,6 +1749,19 @@ Block 0
   In loop: <none>
   Source positions in block:
     HotSpotMethod<ResolvedModule.reference()>
+ BuboLoopMakers: 
+
+=== End HumphreysDebugDataPhase ===
+=== HumphreysDebugDataPhase ===
+Compilation: 63-java.util.HashMap$Node.<init>(int, Object, Object, HashMap$Node)
+Number of loops: 0
+
+Block 0
+  Successors:
+  Predecessors:
+  In loop: <none>
+  Source positions in block:
+    HotSpotMethod<HashMap$Node.<init>(int, Object, Object, HashMap$Node)>
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
@@ -2842,7 +2842,7 @@ Block 0
 Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
-Compilation: 80-java.util.zip.ZipCoder$UTF8ZipCoder.isUTF8()
+Compilation: 81-java.util.zip.ZipCoder$UTF8ZipCoder.isUTF8()
 Number of loops: 0
 
 Block 0
@@ -5781,7 +5781,20 @@ Block 0
 
 === End HumphreysDebugDataPhase ===
 === HumphreysDebugDataPhase ===
-Compilation: 110-java.lang.StringLatin1.equals(byte[], byte[])
+Compilation: 111-jdk.internal.util.WeakReferenceKey.hashCode()
+Number of loops: 0
+
+Block 0
+  Successors:
+  Predecessors:
+  In loop: <none>
+  Source positions in block:
+    HotSpotMethod<WeakReferenceKey.hashCode()>
+ BuboLoopMakers: 
+
+=== End HumphreysDebugDataPhase ===
+=== HumphreysDebugDataPhase ===
+Compilation: 113-java.lang.StringLatin1.equals(byte[], byte[])
 Number of loops: 1
 
 Block 0
@@ -5950,19 +5963,6 @@ Block 15
 
 === End HumphreysDebugDataPhase ===
 java.lang.StringLatin1.equals(byte[], byte[])boolean -1 graphSignature differs f47d0b1647dabd6f0108a1c873e12c6a64939992dcc9e97f79a9e6e1f1af8649 != cda1bda6b067c21da86f5c9b00220a168b94ff95811df6ee0a57435eb4ec0473
-=== HumphreysDebugDataPhase ===
-Compilation: 112-jdk.internal.util.WeakReferenceKey.hashCode()
-Number of loops: 0
-
-Block 0
-  Successors:
-  Predecessors:
-  In loop: <none>
-  Source positions in block:
-    HotSpotMethod<WeakReferenceKey.hashCode()>
- BuboLoopMakers: 
-
-=== End HumphreysDebugDataPhase ===
 === HumphreysDebugDataPhase ===
 Compilation: 121-java.lang.String.value()
 Number of loops: 0
@@ -8660,7 +8660,7 @@ Block 5
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-1440000, result: -2872092127636481573) [time: 4.452 s]
+1440000, result: -2872092127636481573) [time: 4.442 s]
 Running Mandelbrot loop... === HumphreysDebugDataPhase ===
 Compilation: 142-LoopBenchmarks.mandelbrotLoop(double, double, int)
 Number of loops: 1
@@ -11520,7 +11520,7 @@ Block 0
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-643920970) [time: 2.279 s]
+643920970) [time: 2.261 s]
 Running JSON parsing loop... === HumphreysDebugDataPhase ===
 Compilation: 148-LoopBenchmarks.main(String[])
 Number of loops: 1
@@ -12771,7 +12771,7 @@ Block 30
 
 === End HumphreysDebugDataPhase ===
 LoopBenchmarks.parseJsonLoop(char[])int -1 graphSignature differs 26d13963b4618f3693eaf91803f3de21b48fc0da6787a0276269844342d134d8 != 605b4034d50088dd9c0d5da9a6446548fada5d712248aa52f3f762c60d6411f7
-DONE (iterations: 4000, json size: 650000, result: 34213) [time: 4.146 s]
+DONE (iterations: 4000, json size: 650000, result: 34213) [time: 4.148 s]
 Running matrix multiply loop... Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
@@ -15462,7 +15462,7 @@ Block 38
 
 === End HumphreysDebugDataPhase ===
 LoopBenchmarks.matrixMultiplyLoop(double[][], double[][], double[][], int)void -1 graphSignature differs 51199f32a2a34ee1ca83b0d773b398a4514885aba34e8931103d1909baf36882 != c6534fde04b3237f1ba6c678e34721fa885179ed52d0316bcc796cee36870d01
-DONE (iterations: 1333, matrix: 124x124, result: 627874.0) [time: 3.035 s]
+DONE (iterations: 1333, matrix: 124x124, result: 627874.0) [time: 56.460 s]
 Running prime sieve loop... Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
@@ -17930,7 +17930,7 @@ Block 37
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-DONE (iterations: 521, sieve size: 1700000, primes: 128141) [time: 3.383 s]
+DONE (iterations: 521, sieve size: 1700000, primes: 128141) [time: 3.421 s]
 Running histogram loop... Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
@@ -19436,7 +19436,7 @@ Block 46
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-DONE (iterations: 307, data size: 2900000, histogram[0]: 11329) [time: 2.430 s]
+DONE (iterations: 307, data size: 2900000, histogram[0]: 11329) [time: 55.947 s]
 Running CRC32 loop... Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
@@ -21077,7 +21077,7 @@ Block 58
 
 === End HumphreysDebugDataPhase ===
 LoopBenchmarks.crc32Loop(byte[])long -1 graphSignature differs a4c6c0d0a7c567f8a327eda5cca03f9a4be5960f7fdebab4873d39b5aab4196e != 34aab2177522a4ed163a31ef080f89d80f60e54663be54dec421a91193fb3282
-DONE (iterations: 1333, data size: 245000, crc: 3395824974) [time: 9.508 s]
+DONE (iterations: 1333, data size: 245000, crc: 3395824974) [time: 9.497 s]
 Running polynomial loop... Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
@@ -21880,7 +21880,7 @@ Block 25
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-DONE (iterations: 720000, coefficients: 1700, result: 5.535855291816147E305) [time: 3.012 s]
+DONE (iterations: 720000, coefficients: 1700, result: 5.535855291816147E305) [time: 2.986 s]
 Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
@@ -24785,7 +24785,7 @@ Block 24
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-DONE (iterations: 2700000, distance: 5) [time: 6.480 s]
+DONE (iterations: 2700000, distance: 5) [time: 51.306 s]
 Running Monte Carlo pi loop... Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
@@ -25059,7 +25059,7 @@ Block 8
 
 === End HumphreysDebugDataPhase ===
 LoopBenchmarks.monteCarloPiLoop(long, int)double -1 graphSignature differs 491c962be499807cb537cc64848bdce64409e1a6d2244aff6270788c7f1ce437 != 64dda7bf78394e7b6fb402f6d1747b51859ad9304aec84fd9f662c118dc5a61c
-DONE (iterations: 109, samples per iter: 6500000, pi: 3.141140) [time: 4.779 s]
+DONE (iterations: 109, samples per iter: 6500000, pi: 3.141140) [time: 4.781 s]
 Running bubble sort loop... Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
@@ -26594,7 +26594,7 @@ Block 60
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-DONE (iterations: 387, array size: 4400, sorted[0]: 1) [time: 5.368 s]
+DONE (iterations: 387, array size: 4400, sorted[0]: 1) [time: 5.346 s]
 Running image blur loop... Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
 === HumphreysDebugDataPhase ===
@@ -30278,7 +30278,7 @@ Block 0
  BuboLoopMakers: 
 
 === End HumphreysDebugDataPhase ===
-x856, result[10][10]: 20) [time: 1.566 s]
+x856, result[10][10]: 20) [time: 45.184 s]
 Running Base64 encoding loop... === HumphreysDebugDataPhase ===
 Compilation: 186-LoopBenchmarks.main(String[])
 Number of loops: 3
@@ -32699,14 +32699,14 @@ Block 64
 
 === End HumphreysDebugDataPhase ===
 LoopBenchmarks.base64EncodeLoop(byte[], char[])int -1 graphSignature differs a9b9213e773c4c6bbd2b354dc79b632d1d2dffb63d6acfa4a366c956477d2894 != ab6e45d13348ab2b86bb0e8c7d51f9a26f0cf8911851a77d843b33059b7282a4
-DONE (iterations: 6000, input size: 420000, encoded length: 560000) [time: 2.360 s]
+DONE (iterations: 6000, input size: 420000, encoded length: 560000) [time: 2.340 s]
 Running ray-sphere loop... Could not locate BlockSlowdown.json
 Skipping Loading (this might cause a fatal crash if GTSlowdown is on)
-Requesting not cached profile for java.lang.invoke.LambdaForm$MH/0x0000000089041800.invoke(java.lang.Object, int)java.lang.Object
-Requesting uncached profile for bci 16 in java.lang.invoke.LambdaForm$MH/0x0000000089041800.invoke(java.lang.Object, int)java.lang.Object method getBytecodeProfile
-Requesting uncached profile for bci 16 in java.lang.invoke.LambdaForm$MH/0x0000000089041800.invoke(java.lang.Object, int)java.lang.Object method getTypeProfile
-Requesting uncached profile for bci 21 in java.lang.invoke.LambdaForm$MH/0x0000000089041800.invoke(java.lang.Object, int)java.lang.Object method getBytecodeProfile
-Requesting uncached profile for bci 21 in java.lang.invoke.LambdaForm$MH/0x0000000089041800.invoke(java.lang.Object, int)java.lang.Object method getExceptionSeen
+Requesting not cached profile for java.lang.invoke.LambdaForm$MH/0x0000000099041800.invoke(java.lang.Object, int)java.lang.Object
+Requesting uncached profile for bci 16 in java.lang.invoke.LambdaForm$MH/0x0000000099041800.invoke(java.lang.Object, int)java.lang.Object method getBytecodeProfile
+Requesting uncached profile for bci 16 in java.lang.invoke.LambdaForm$MH/0x0000000099041800.invoke(java.lang.Object, int)java.lang.Object method getTypeProfile
+Requesting uncached profile for bci 21 in java.lang.invoke.LambdaForm$MH/0x0000000099041800.invoke(java.lang.Object, int)java.lang.Object method getBytecodeProfile
+Requesting uncached profile for bci 21 in java.lang.invoke.LambdaForm$MH/0x0000000099041800.invoke(java.lang.Object, int)java.lang.Object method getExceptionSeen
 === HumphreysDebugDataPhase ===
 Compilation: 189-LoopBenchmarks.main(String[])
 Number of loops: 1
@@ -36048,7 +36048,7 @@ Block 67
 
 === End HumphreysDebugDataPhase ===
 LoopBenchmarks.raySphereLoop(double[], double[], double[], double[], int)int -1 graphSignature differs ef7937828f3c1f6275b33db1cfdb1b2ba779eee837a14f077a1b100fc35134e3 != d51c377ae237f1f188a7a1734b9d18f06a0db6bf6aa1956fa26f5f3c7132626f
-DONE (iterations: 6000, ray count: 65000, hits: 65000) [time: 2.353 s]
+DONE (iterations: 6000, ray count: 65000, hits: 65000) [time: 58.408 s]
 
 ✓ All benchmarks complete!
-Bubo.RDTSC.Harness.main Total RDTSC cycles: 183804766914
+Bubo.RDTSC.Harness.main Total RDTSC cycles: 1173721730222

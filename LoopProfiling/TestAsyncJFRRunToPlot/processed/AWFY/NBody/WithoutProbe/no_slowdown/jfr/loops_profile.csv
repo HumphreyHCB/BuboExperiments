@@ -1,10 +1,10 @@
 benchmark,suite,mode,tag,profiler,method,comp_id,loop_id,samples,total_samples,runtime_share_pct,notes
-NBody,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,574,0,5295,5373,98.548297,
-NBody,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,nbody.Body.setZ(double),,,35,5373,0.651405,no_marker
-NBody,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,NBody.innerBenchmarkLoop(int),,,15,5373,0.279174,no_marker
-NBody,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,nbody.Body.setVZ(double),,,13,5373,0.241950,no_marker
-NBody,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,573,5,9,5373,0.167504,
-NBody,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,573,6,3,5373,0.055835,
-NBody,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.io.PrintStream.writeln(String) line: 685,,,1,5373,0.018612,no_marker
-NBody,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"jdk.internal.classfile.impl.SplitConstantPool.tryFindClassOrInterface(int, ClassDesc) line: 404",,,1,5373,0.018612,no_marker
-NBody,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"jdk.internal.misc.Unsafe.makeInt(byte, byte, byte, byte) line: 3772",,,1,5373,0.018612,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,574,0,5307,5386,98.533234,
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,nbody.Body.setZ(double),,,35,5386,0.649833,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,NBody.innerBenchmarkLoop(int),,,16,5386,0.297066,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,nbody.Body.setVZ(double),,,12,5386,0.222800,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,573,5,10,5386,0.185667,
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,573,6,2,5386,0.037133,
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"jdk.jfr.internal.JVM.emitEvent(long, long, long)",,,2,5386,0.037133,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"java.util.Objects.checkIndex(int, int) line: 365",,,1,5386,0.018567,no_marker
+NBody,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,jdk.internal.loader.URLClassPath.getLoader(int) line: 431,,,1,5386,0.018567,no_marker

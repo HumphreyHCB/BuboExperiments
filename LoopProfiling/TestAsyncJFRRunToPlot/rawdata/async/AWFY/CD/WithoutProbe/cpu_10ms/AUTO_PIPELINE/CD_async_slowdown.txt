@@ -1,20 +1,7 @@
 --- Execution profile ---
-Total samples       : 24328
+Total samples       : 16393246
 
---- 114019927368 ns (46.87%), 11401 samples
-  [ 0] SpaceMangler::mangle_region
-  [ 1] G1CollectedHeap::free_region
-  [ 2] FreeCSetClosure::do_heap_region
-  [ 3] G1CollectedHeap::par_iterate_regions_array
-  [ 4] G1PostEvacuateCollectionSetCleanupTask2::FreeCollectionSetTask::do_work
-  [ 5] G1BatchedTask::work
-  [ 6] WorkerThread::run
-  [ 7] Thread::call_run
-  [ 8] thread_native_entry
-  [ 9] start_thread
-  [10] clone3
-
---- 8540056222 ns (3.51%), 854 samples
+--- 11271426966 ns (6.84%), 1122406 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
@@ -29,7 +16,7 @@ Total samples       : 24328
   [11] Run.runBenchmark
   [12] Harness.main
 
---- 6300101385 ns (2.59%), 630 samples
+--- 9345677726 ns (5.67%), 930827 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
@@ -44,7 +31,7 @@ Total samples       : 24328
   [11] Run.runBenchmark
   [12] Harness.main
 
---- 5970174430 ns (2.45%), 597 samples
+--- 7964939127 ns (4.83%), 792692 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker3
@@ -59,35 +46,7 @@ Total samples       : 24328
   [11] Run.runBenchmark
   [12] Harness.main
 
---- 3290011829 ns (1.35%), 329 samples
-  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
-  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker0
-  [ 3] my.custom.BuboAgentCompilerMarkers.Marker6
-  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.CollisionDetector.handleNewFrame
-  [ 6] CD.benchmark
-  [ 7] CD.innerBenchmarkLoop
-  [ 8] Run.measure
-  [ 9] Run.doRuns
-  [10] Run.runBenchmark
-  [11] Harness.main
-
---- 2960036347 ns (1.22%), 296 samples
-  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
-  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
-  [ 3] my.custom.BuboAgentCompilerMarkers.Marker5
-  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.CollisionDetector.handleNewFrame
-  [ 6] CD.benchmark
-  [ 7] CD.innerBenchmarkLoop
-  [ 8] Run.measure
-  [ 9] Run.doRuns
-  [10] Run.runBenchmark
-  [11] Harness.main
-
---- 2750123462 ns (1.13%), 275 samples
+--- 4137519213 ns (2.51%), 412015 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker1
@@ -101,20 +60,35 @@ Total samples       : 24328
   [10] Run.runBenchmark
   [11] Harness.main
 
---- 2519976704 ns (1.04%), 252 samples
+--- 4093260360 ns (2.48%), 406718 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker6
+  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 5] cd.CollisionDetector.handleNewFrame
+  [ 6] CD.benchmark
+  [ 7] CD.innerBenchmarkLoop
+  [ 8] Run.measure
+  [ 9] Run.doRuns
+  [10] Run.runBenchmark
+  [11] Harness.main
+
+--- 4001809403 ns (2.43%), 398216 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
   [ 3] my.custom.BuboAgentCompilerMarkers.Marker5
   [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] CD.benchmark
-  [ 6] CD.innerBenchmarkLoop
-  [ 7] Run.measure
-  [ 8] Run.doRuns
-  [ 9] Run.runBenchmark
-  [10] Harness.main
+  [ 5] cd.CollisionDetector.handleNewFrame
+  [ 6] CD.benchmark
+  [ 7] CD.innerBenchmarkLoop
+  [ 8] Run.measure
+  [ 9] Run.doRuns
+  [10] Run.runBenchmark
+  [11] Harness.main
 
---- 2389963162 ns (0.98%), 239 samples
+--- 3522633244 ns (2.14%), 350694 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker7
@@ -133,7 +107,20 @@ Total samples       : 24328
   [15] Run.runBenchmark
   [16] Harness.main
 
---- 2090060435 ns (0.86%), 209 samples
+--- 3031347535 ns (1.84%), 301709 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker5
+  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 5] CD.benchmark
+  [ 6] CD.innerBenchmarkLoop
+  [ 7] Run.measure
+  [ 8] Run.doRuns
+  [ 9] Run.runBenchmark
+  [10] Harness.main
+
+--- 2905633995 ns (1.76%), 289333 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
@@ -148,56 +135,7 @@ Total samples       : 24328
   [11] Run.runBenchmark
   [12] Harness.main
 
---- 1820100781 ns (0.75%), 182 samples
-  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
-  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
-  [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
-  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.RedBlackTree.put
-  [ 6] cd.CollisionDetector.putIntoMap
-  [ 7] cd.CollisionDetector.recurse
-  [ 8] cd.CollisionDetector.drawMotionOnVoxelMap
-  [ 9] cd.CollisionDetector.reduceCollisionSet
-  [10] cd.CollisionDetector.handleNewFrame
-  [11] CD.benchmark
-  [12] CD.innerBenchmarkLoop
-  [13] Run.measure
-  [14] Run.doRuns
-  [15] Run.runBenchmark
-  [16] Harness.main
-
---- 1700007588 ns (0.70%), 170 samples
-  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
-  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
-  [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
-  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.RedBlackTree.put
-  [ 6] cd.CollisionDetector.handleNewFrame
-  [ 7] CD.benchmark
-  [ 8] CD.innerBenchmarkLoop
-  [ 9] Run.measure
-  [10] Run.doRuns
-  [11] Run.runBenchmark
-  [12] Harness.main
-
---- 1609971953 ns (0.66%), 161 samples
-  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
-  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker3
-  [ 3] my.custom.BuboAgentCompilerMarkers.Marker4
-  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.RedBlackTree.forEach
-  [ 6] cd.CollisionDetector.handleNewFrame
-  [ 7] CD.benchmark
-  [ 8] CD.innerBenchmarkLoop
-  [ 9] Run.measure
-  [10] Run.doRuns
-  [11] Run.runBenchmark
-  [12] Harness.main
-
---- 1450077626 ns (0.60%), 145 samples
+--- 2716375731 ns (1.65%), 269837 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker1
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker0
@@ -211,61 +149,56 @@ Total samples       : 24328
   [10] Run.runBenchmark
   [11] Harness.main
 
---- 849939843 ns (0.35%), 85 samples
+--- 2610273898 ns (1.58%), 259668 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker7
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
   [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
   [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.RedBlackTree.get
+  [ 5] cd.RedBlackTree.put
   [ 6] cd.CollisionDetector.putIntoMap
   [ 7] cd.CollisionDetector.recurse
-  [ 8] cd.CollisionDetector.recurse
-  [ 9] cd.CollisionDetector.drawMotionOnVoxelMap
-  [10] cd.CollisionDetector.reduceCollisionSet
-  [11] cd.CollisionDetector.handleNewFrame
-  [12] CD.benchmark
-  [13] CD.innerBenchmarkLoop
-  [14] Run.measure
-  [15] Run.doRuns
-  [16] Run.runBenchmark
-  [17] Harness.main
+  [ 8] cd.CollisionDetector.drawMotionOnVoxelMap
+  [ 9] cd.CollisionDetector.reduceCollisionSet
+  [10] cd.CollisionDetector.handleNewFrame
+  [11] CD.benchmark
+  [12] CD.innerBenchmarkLoop
+  [13] Run.measure
+  [14] Run.doRuns
+  [15] Run.runBenchmark
+  [16] Harness.main
 
---- 760000853 ns (0.31%), 76 samples
+--- 2411133225 ns (1.46%), 240131 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker7
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
   [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
   [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.RedBlackTree.get
-  [ 6] cd.CollisionDetector.putIntoMap
-  [ 7] cd.CollisionDetector.recurse
-  [ 8] cd.CollisionDetector.recurse
-  [ 9] cd.CollisionDetector.drawMotionOnVoxelMap
-  [10] cd.CollisionDetector.reduceCollisionSet
-  [11] cd.CollisionDetector.handleNewFrame
-  [12] CD.benchmark
-  [13] CD.innerBenchmarkLoop
-  [14] Run.measure
-  [15] Run.doRuns
-  [16] Run.runBenchmark
-  [17] Harness.main
+  [ 5] cd.RedBlackTree.put
+  [ 6] cd.CollisionDetector.handleNewFrame
+  [ 7] CD.benchmark
+  [ 8] CD.innerBenchmarkLoop
+  [ 9] Run.measure
+  [10] Run.doRuns
+  [11] Run.runBenchmark
+  [12] Harness.main
 
---- 750009787 ns (0.31%), 75 samples
+--- 2051480153 ns (1.24%), 204146 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker0
-  [ 3] my.custom.BuboAgentCompilerMarkers.Marker6
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker3
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker4
   [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.CollisionDetector.handleNewFrame
-  [ 6] CD.benchmark
-  [ 7] CD.innerBenchmarkLoop
-  [ 8] Run.measure
-  [ 9] Run.doRuns
-  [10] Run.runBenchmark
-  [11] Harness.main
+  [ 5] cd.RedBlackTree.forEach
+  [ 6] cd.CollisionDetector.handleNewFrame
+  [ 7] CD.benchmark
+  [ 8] CD.innerBenchmarkLoop
+  [ 9] Run.measure
+  [10] Run.doRuns
+  [11] Run.runBenchmark
+  [12] Harness.main
 
---- 730124849 ns (0.30%), 73 samples
+--- 1086475220 ns (0.66%), 108147 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker3
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
@@ -279,7 +212,35 @@ Total samples       : 24328
   [10] Run.runBenchmark
   [11] Harness.main
 
---- 719977488 ns (0.30%), 72 samples
+--- 1072878615 ns (0.65%), 106844 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker3
+  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 5] cd.CollisionDetector.handleNewFrame
+  [ 6] CD.benchmark
+  [ 7] CD.innerBenchmarkLoop
+  [ 8] Run.measure
+  [ 9] Run.doRuns
+  [10] Run.runBenchmark
+  [11] Harness.main
+
+--- 1055952028 ns (0.64%), 104900 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker6
+  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 5] cd.CollisionDetector.handleNewFrame
+  [ 6] CD.benchmark
+  [ 7] CD.innerBenchmarkLoop
+  [ 8] Run.measure
+  [ 9] Run.doRuns
+  [10] Run.runBenchmark
+  [11] Harness.main
+
+--- 1038096245 ns (0.63%), 103284 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
@@ -293,13 +254,13 @@ Total samples       : 24328
   [10] Run.runBenchmark
   [11] Harness.main
 
---- 690037178 ns (0.28%), 69 samples
+--- 1037982185 ns (0.63%), 103378 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker7
   [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
   [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.RedBlackTree.put
+  [ 5] cd.RedBlackTree.get
   [ 6] cd.CollisionDetector.putIntoMap
   [ 7] cd.CollisionDetector.recurse
   [ 8] cd.CollisionDetector.recurse
@@ -313,7 +274,27 @@ Total samples       : 24328
   [16] Run.runBenchmark
   [17] Harness.main
 
---- 680033508 ns (0.28%), 68 samples
+--- 995948167 ns (0.60%), 99195 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker7
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
+  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 5] cd.RedBlackTree.get
+  [ 6] cd.CollisionDetector.putIntoMap
+  [ 7] cd.CollisionDetector.recurse
+  [ 8] cd.CollisionDetector.recurse
+  [ 9] cd.CollisionDetector.drawMotionOnVoxelMap
+  [10] cd.CollisionDetector.reduceCollisionSet
+  [11] cd.CollisionDetector.handleNewFrame
+  [12] CD.benchmark
+  [13] CD.innerBenchmarkLoop
+  [14] Run.measure
+  [15] Run.doRuns
+  [16] Run.runBenchmark
+  [17] Harness.main
+
+--- 908006999 ns (0.55%), 90389 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker7
@@ -332,25 +313,54 @@ Total samples       : 24328
   [15] Run.runBenchmark
   [16] Harness.main
 
---- 679959970 ns (0.28%), 68 samples
+--- 900232512 ns (0.55%), 89500 samples
   [ 0] cd.CollisionDetector.recurse
   [ 1] [break_compiled]
 
---- 620002910 ns (0.25%), 62 samples
+--- 829820001 ns (0.50%), 82601 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 3] my.custom.BuboAgentCompilerMarkers.Marker3
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
   [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.CollisionDetector.handleNewFrame
-  [ 6] CD.benchmark
-  [ 7] CD.innerBenchmarkLoop
-  [ 8] Run.measure
-  [ 9] Run.doRuns
-  [10] Run.runBenchmark
-  [11] Harness.main
+  [ 5] cd.RedBlackTree.put
+  [ 6] cd.CollisionDetector.putIntoMap
+  [ 7] cd.CollisionDetector.recurse
+  [ 8] cd.CollisionDetector.recurse
+  [ 9] cd.CollisionDetector.drawMotionOnVoxelMap
+  [10] cd.CollisionDetector.reduceCollisionSet
+  [11] cd.CollisionDetector.handleNewFrame
+  [12] CD.benchmark
+  [13] CD.innerBenchmarkLoop
+  [14] Run.measure
+  [15] Run.doRuns
+  [16] Run.runBenchmark
+  [17] Harness.main
 
---- 589986879 ns (0.24%), 59 samples
+--- 814732707 ns (0.49%), 80726 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker2
+  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker9
+  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 5] CD.innerBenchmarkLoop
+  [ 6] Run.measure
+  [ 7] Run.doRuns
+  [ 8] Run.runBenchmark
+  [ 9] Harness.main
+
+--- 812250211 ns (0.49%), 80838 samples
+  [ 0] cd.RedBlackTree.treeInsert
+  [ 1] cd.RedBlackTree.put
+  [ 2] cd.CollisionDetector.handleNewFrame
+  [ 3] CD.benchmark
+  [ 4] CD.innerBenchmarkLoop
+  [ 5] Run.measure
+  [ 6] Run.doRuns
+  [ 7] Run.runBenchmark
+  [ 8] Harness.main
+
+--- 782643225 ns (0.47%), 77898 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker0
@@ -363,18 +373,7 @@ Total samples       : 24328
   [ 9] Run.runBenchmark
   [10] Harness.main
 
---- 589961917 ns (0.24%), 59 samples
-  [ 0] cd.RedBlackTree.treeInsert
-  [ 1] cd.RedBlackTree.put
-  [ 2] cd.CollisionDetector.handleNewFrame
-  [ 3] CD.benchmark
-  [ 4] CD.innerBenchmarkLoop
-  [ 5] Run.measure
-  [ 6] Run.doRuns
-  [ 7] Run.runBenchmark
-  [ 8] Harness.main
-
---- 530001313 ns (0.22%), 53 samples
+--- 776726831 ns (0.47%), 77293 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
@@ -394,88 +393,7 @@ Total samples       : 24328
   [16] Run.runBenchmark
   [17] Harness.main
 
---- 519952900 ns (0.21%), 52 samples
-  [ 0] my.custom.BuboAgentCompilerMarkers.Marker2
-  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker0
-  [ 3] my.custom.BuboAgentCompilerMarkers.Marker9
-  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] CD.innerBenchmarkLoop
-  [ 6] Run.measure
-  [ 7] Run.doRuns
-  [ 8] Run.runBenchmark
-  [ 9] Harness.main
-
---- 510049657 ns (0.21%), 51 samples
-  [ 0] MemAllocator::mem_allocate_inside_tlab_slow
-  [ 1] MemAllocator::mem_allocate
-  [ 2] MemAllocator::allocate
-  [ 3] InstanceKlass::allocate_objArray
-  [ 4] oopFactory::new_objArray
-  [ 5] JVMCIRuntime::new_array_or_null
-  [ 6] Stub<new_array_or_null(KlassPointer,int)Object>
-  [ 7] cd.CollisionDetector.putIntoMap
-  [ 8] cd.CollisionDetector.recurse
-  [ 9] cd.CollisionDetector.drawMotionOnVoxelMap
-  [10] cd.CollisionDetector.reduceCollisionSet
-  [11] cd.CollisionDetector.handleNewFrame
-  [12] CD.benchmark
-  [13] CD.innerBenchmarkLoop
-  [14] Run.measure
-  [15] Run.doRuns
-  [16] Run.runBenchmark
-  [17] Harness.main
-
---- 490038797 ns (0.20%), 49 samples
-  [ 0] MemAllocator::mem_allocate_inside_tlab_slow
-  [ 1] MemAllocator::mem_allocate
-  [ 2] MemAllocator::allocate
-  [ 3] InstanceKlass::allocate_instance
-  [ 4] JVMCIRuntime::new_instance_or_null
-  [ 5] Stub<new_instance_or_null(KlassPointer)Object>
-  [ 6] cd.CollisionDetector.voxelHash
-  [ 7] cd.CollisionDetector.drawMotionOnVoxelMap
-  [ 8] cd.CollisionDetector.reduceCollisionSet
-  [ 9] cd.CollisionDetector.handleNewFrame
-  [10] CD.benchmark
-  [11] CD.innerBenchmarkLoop
-  [12] Run.measure
-  [13] Run.doRuns
-  [14] Run.runBenchmark
-  [15] Harness.main
-
---- 470006049 ns (0.19%), 47 samples
-  [ 0] cd.RedBlackTree.treeInsert
-  [ 1] cd.RedBlackTree.put
-  [ 2] cd.CollisionDetector.handleNewFrame
-  [ 3] CD.benchmark
-  [ 4] CD.innerBenchmarkLoop
-  [ 5] Run.measure
-  [ 6] Run.doRuns
-  [ 7] Run.runBenchmark
-  [ 8] Harness.main
-
---- 470002825 ns (0.19%), 47 samples
-  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
-  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
-  [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
-  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.RedBlackTree.put
-  [ 6] cd.CollisionDetector.putIntoMap
-  [ 7] cd.CollisionDetector.recurse
-  [ 8] cd.CollisionDetector.recurse
-  [ 9] cd.CollisionDetector.drawMotionOnVoxelMap
-  [10] cd.CollisionDetector.reduceCollisionSet
-  [11] cd.CollisionDetector.handleNewFrame
-  [12] CD.benchmark
-  [13] CD.innerBenchmarkLoop
-  [14] Run.measure
-  [15] Run.doRuns
-  [16] Run.runBenchmark
-  [17] Harness.main
-
---- 460036001 ns (0.19%), 46 samples
+--- 738533324 ns (0.45%), 73391 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker4
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker0
@@ -489,7 +407,21 @@ Total samples       : 24328
   [10] Run.runBenchmark
   [11] Harness.main
 
---- 430027980 ns (0.18%), 43 samples
+--- 718047717 ns (0.44%), 71315 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker6
+  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 5] cd.CollisionDetector.handleNewFrame
+  [ 6] CD.benchmark
+  [ 7] CD.innerBenchmarkLoop
+  [ 8] Run.measure
+  [ 9] Run.doRuns
+  [10] Run.runBenchmark
+  [11] Harness.main
+
+--- 671862370 ns (0.41%), 66832 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
@@ -508,40 +440,7 @@ Total samples       : 24328
   [15] Run.runBenchmark
   [16] Harness.main
 
---- 420017928 ns (0.17%), 42 samples
-  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
-  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 3] my.custom.BuboAgentCompilerMarkers.Marker3
-  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.CollisionDetector.putIntoMap
-  [ 6] cd.CollisionDetector.recurse
-  [ 7] cd.CollisionDetector.drawMotionOnVoxelMap
-  [ 8] cd.CollisionDetector.reduceCollisionSet
-  [ 9] cd.CollisionDetector.handleNewFrame
-  [10] CD.benchmark
-  [11] CD.innerBenchmarkLoop
-  [12] Run.measure
-  [13] Run.doRuns
-  [14] Run.runBenchmark
-  [15] Harness.main
-
---- 410017664 ns (0.17%), 41 samples
-  [ 0] itable stub
-  [ 1] cd.RedBlackTree.forEach
-  [ 2] cd.CollisionDetector.handleNewFrame
-  [ 3] CD.benchmark
-  [ 4] CD.innerBenchmarkLoop
-  [ 5] Run.measure
-  [ 6] Run.doRuns
-  [ 7] Run.runBenchmark
-  [ 8] Harness.main
-
---- 410006858 ns (0.17%), 41 samples
-  [ 0] cd.RedBlackTree.put
-  [ 1] [break_compiled]
-
---- 400036179 ns (0.16%), 40 samples
+--- 634596144 ns (0.38%), 62892 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker1
@@ -558,42 +457,31 @@ Total samples       : 24328
   [13] Run.runBenchmark
   [14] Harness.main
 
---- 399986175 ns (0.16%), 40 samples
-  [ 0] cd.RedBlackTree.treeInsert
-  [ 1] cd.RedBlackTree.put
-  [ 2] cd.CollisionDetector.handleNewFrame
-  [ 3] CD.benchmark
-  [ 4] CD.innerBenchmarkLoop
-  [ 5] Run.measure
-  [ 6] Run.doRuns
-  [ 7] Run.runBenchmark
-  [ 8] Harness.main
-
---- 389951069 ns (0.16%), 39 samples
-  [ 0] my.custom.BuboAgentCompilerMarkers.Marker1
+--- 613443090 ns (0.37%), 61061 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker0
-  [ 3] my.custom.BuboAgentCompilerMarkers.Marker6
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
   [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.CollisionDetector.handleNewFrame
-  [ 6] CD.benchmark
-  [ 7] CD.innerBenchmarkLoop
-  [ 8] Run.measure
-  [ 9] Run.doRuns
-  [10] Run.runBenchmark
-  [11] Harness.main
+  [ 5] cd.RedBlackTree.put
+  [ 6] cd.CollisionDetector.putIntoMap
+  [ 7] cd.CollisionDetector.recurse
+  [ 8] cd.CollisionDetector.recurse
+  [ 9] cd.CollisionDetector.drawMotionOnVoxelMap
+  [10] cd.CollisionDetector.reduceCollisionSet
+  [11] cd.CollisionDetector.handleNewFrame
+  [12] CD.benchmark
+  [13] CD.innerBenchmarkLoop
+  [14] Run.measure
+  [15] Run.doRuns
+  [16] Run.runBenchmark
+  [17] Harness.main
 
---- 380014018 ns (0.16%), 38 samples
+--- 608261335 ns (0.37%), 60498 samples
   [ 0] cd.RedBlackTree.put
-  [ 1] cd.CollisionDetector.handleNewFrame
-  [ 2] CD.benchmark
-  [ 3] CD.innerBenchmarkLoop
-  [ 4] Run.measure
-  [ 5] Run.doRuns
-  [ 6] Run.runBenchmark
-  [ 7] Harness.main
+  [ 1] [break_compiled]
 
---- 370123101 ns (0.15%), 37 samples
+--- 563017284 ns (0.34%), 56065 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker7
@@ -613,7 +501,7 @@ Total samples       : 24328
   [16] Run.runBenchmark
   [17] Harness.main
 
---- 369982620 ns (0.15%), 37 samples
+--- 553281570 ns (0.34%), 55111 samples
   [ 0] cd.RedBlackTree.treeInsert
   [ 1] cd.RedBlackTree.put
   [ 2] cd.CollisionDetector.handleNewFrame
@@ -624,21 +512,72 @@ Total samples       : 24328
   [ 7] Run.runBenchmark
   [ 8] Harness.main
 
---- 359978759 ns (0.15%), 36 samples
-  [ 0] som.Vector.append
-  [ 1] cd.CollisionDetector.putIntoMap
-  [ 2] cd.CollisionDetector.recurse
-  [ 3] cd.CollisionDetector.drawMotionOnVoxelMap
-  [ 4] cd.CollisionDetector.reduceCollisionSet
-  [ 5] cd.CollisionDetector.handleNewFrame
-  [ 6] CD.benchmark
-  [ 7] CD.innerBenchmarkLoop
-  [ 8] Run.measure
-  [ 9] Run.doRuns
-  [10] Run.runBenchmark
-  [11] Harness.main
+--- 551514001 ns (0.33%), 54903 samples
+  [ 0] cd.RedBlackTree.treeInsert
+  [ 1] cd.RedBlackTree.put
+  [ 2] cd.CollisionDetector.handleNewFrame
+  [ 3] CD.benchmark
+  [ 4] CD.innerBenchmarkLoop
+  [ 5] Run.measure
+  [ 6] Run.doRuns
+  [ 7] Run.runBenchmark
+  [ 8] Harness.main
 
---- 350030860 ns (0.14%), 35 samples
+--- 536178199 ns (0.33%), 53359 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker3
+  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 5] cd.CollisionDetector.putIntoMap
+  [ 6] cd.CollisionDetector.recurse
+  [ 7] cd.CollisionDetector.drawMotionOnVoxelMap
+  [ 8] cd.CollisionDetector.reduceCollisionSet
+  [ 9] cd.CollisionDetector.handleNewFrame
+  [10] CD.benchmark
+  [11] CD.innerBenchmarkLoop
+  [12] Run.measure
+  [13] Run.doRuns
+  [14] Run.runBenchmark
+  [15] Harness.main
+
+--- 519485927 ns (0.32%), 51679 samples
+  [ 0] cd.RedBlackTree.put
+  [ 1] cd.CollisionDetector.handleNewFrame
+  [ 2] CD.benchmark
+  [ 3] CD.innerBenchmarkLoop
+  [ 4] Run.measure
+  [ 5] Run.doRuns
+  [ 6] Run.runBenchmark
+  [ 7] Harness.main
+
+--- 488813059 ns (0.30%), 48621 samples
+  [ 0] cd.RedBlackTree.treeInsert
+  [ 1] [break_compiled]
+
+--- 474721084 ns (0.29%), 47259 samples
+  [ 0] cd.RedBlackTree.treeInsert
+  [ 1] cd.RedBlackTree.put
+  [ 2] cd.CollisionDetector.handleNewFrame
+  [ 3] CD.benchmark
+  [ 4] CD.innerBenchmarkLoop
+  [ 5] Run.measure
+  [ 6] Run.doRuns
+  [ 7] Run.runBenchmark
+  [ 8] Harness.main
+
+--- 470526122 ns (0.29%), 46846 samples
+  [ 0] cd.RedBlackTree.treeInsert
+  [ 1] cd.RedBlackTree.put
+  [ 2] cd.CollisionDetector.handleNewFrame
+  [ 3] CD.benchmark
+  [ 4] CD.innerBenchmarkLoop
+  [ 5] Run.measure
+  [ 6] Run.doRuns
+  [ 7] Run.runBenchmark
+  [ 8] Harness.main
+
+--- 446620908 ns (0.27%), 44498 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker7
@@ -659,13 +598,13 @@ Total samples       : 24328
   [17] Run.runBenchmark
   [18] Harness.main
 
---- 350010145 ns (0.14%), 35 samples
+--- 444954324 ns (0.27%), 44293 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker7
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
   [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
   [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.RedBlackTree.get
+  [ 5] cd.RedBlackTree.put
   [ 6] cd.CollisionDetector.putIntoMap
   [ 7] cd.CollisionDetector.recurse
   [ 8] cd.CollisionDetector.recurse
@@ -679,7 +618,18 @@ Total samples       : 24328
   [16] Run.runBenchmark
   [17] Harness.main
 
---- 339989144 ns (0.14%), 34 samples
+--- 432186714 ns (0.26%), 42983 samples
+  [ 0] itable stub
+  [ 1] cd.RedBlackTree.forEach
+  [ 2] cd.CollisionDetector.handleNewFrame
+  [ 3] CD.benchmark
+  [ 4] CD.innerBenchmarkLoop
+  [ 5] Run.measure
+  [ 6] Run.doRuns
+  [ 7] Run.runBenchmark
+  [ 8] Harness.main
+
+--- 426753387 ns (0.26%), 42453 samples
   [ 0] cd.RedBlackTree.findNode
   [ 1] cd.RedBlackTree.get
   [ 2] cd.CollisionDetector$RemoveAbsentAircraft.apply
@@ -693,13 +643,48 @@ Total samples       : 24328
   [10] Run.runBenchmark
   [11] Harness.main
 
---- 309997690 ns (0.13%), 31 samples
+--- 424122693 ns (0.26%), 42213 samples
+  [ 0] som.Vector.append
+  [ 1] cd.CollisionDetector.putIntoMap
+  [ 2] cd.CollisionDetector.recurse
+  [ 3] cd.CollisionDetector.drawMotionOnVoxelMap
+  [ 4] cd.CollisionDetector.reduceCollisionSet
+  [ 5] cd.CollisionDetector.handleNewFrame
+  [ 6] CD.benchmark
+  [ 7] CD.innerBenchmarkLoop
+  [ 8] Run.measure
+  [ 9] Run.doRuns
+  [10] Run.runBenchmark
+  [11] Harness.main
+
+--- 411067601 ns (0.25%), 40941 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
   [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
   [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
   [ 5] cd.RedBlackTree.put
+  [ 6] cd.CollisionDetector.putIntoMap
+  [ 7] cd.CollisionDetector.recurse
+  [ 8] cd.CollisionDetector.recurse
+  [ 9] cd.CollisionDetector.recurse
+  [10] cd.CollisionDetector.drawMotionOnVoxelMap
+  [11] cd.CollisionDetector.reduceCollisionSet
+  [12] cd.CollisionDetector.handleNewFrame
+  [13] CD.benchmark
+  [14] CD.innerBenchmarkLoop
+  [15] Run.measure
+  [16] Run.doRuns
+  [17] Run.runBenchmark
+  [18] Harness.main
+
+--- 407346839 ns (0.25%), 40559 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker7
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
+  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 5] cd.RedBlackTree.get
   [ 6] cd.CollisionDetector.putIntoMap
   [ 7] cd.CollisionDetector.recurse
   [ 8] cd.CollisionDetector.recurse
@@ -713,7 +698,29 @@ Total samples       : 24328
   [16] Run.runBenchmark
   [17] Harness.main
 
---- 309985853 ns (0.13%), 31 samples
+--- 406841158 ns (0.25%), 40524 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker7
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
+  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 5] cd.RedBlackTree.get
+  [ 6] cd.CollisionDetector.putIntoMap
+  [ 7] cd.CollisionDetector.recurse
+  [ 8] cd.CollisionDetector.recurse
+  [ 9] cd.CollisionDetector.recurse
+  [10] cd.CollisionDetector.recurse
+  [11] cd.CollisionDetector.drawMotionOnVoxelMap
+  [12] cd.CollisionDetector.reduceCollisionSet
+  [13] cd.CollisionDetector.handleNewFrame
+  [14] CD.benchmark
+  [15] CD.innerBenchmarkLoop
+  [16] Run.measure
+  [17] Run.doRuns
+  [18] Run.runBenchmark
+  [19] Harness.main
+
+--- 384211934 ns (0.23%), 38259 samples
   [ 0] cd.RedBlackTree.treeInsert
   [ 1] cd.RedBlackTree.put
   [ 2] cd.CollisionDetector.handleNewFrame
@@ -724,29 +731,7 @@ Total samples       : 24328
   [ 7] Run.runBenchmark
   [ 8] Harness.main
 
---- 309912918 ns (0.13%), 31 samples
-  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
-  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker7
-  [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
-  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.RedBlackTree.get
-  [ 6] cd.CollisionDetector.putIntoMap
-  [ 7] cd.CollisionDetector.recurse
-  [ 8] cd.CollisionDetector.recurse
-  [ 9] cd.CollisionDetector.recurse
-  [10] cd.CollisionDetector.recurse
-  [11] cd.CollisionDetector.drawMotionOnVoxelMap
-  [12] cd.CollisionDetector.reduceCollisionSet
-  [13] cd.CollisionDetector.handleNewFrame
-  [14] CD.benchmark
-  [15] CD.innerBenchmarkLoop
-  [16] Run.measure
-  [17] Run.doRuns
-  [18] Run.runBenchmark
-  [19] Harness.main
-
---- 300009374 ns (0.12%), 30 samples
+--- 383525881 ns (0.23%), 38149 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
@@ -768,33 +753,7 @@ Total samples       : 24328
   [18] Run.runBenchmark
   [19] Harness.main
 
---- 299977598 ns (0.12%), 30 samples
-  [ 0] cd.RedBlackTree.treeInsert
-  [ 1] [break_compiled]
-
---- 289990654 ns (0.12%), 29 samples
-  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
-  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
-  [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
-  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.RedBlackTree.put
-  [ 6] cd.CollisionDetector.putIntoMap
-  [ 7] cd.CollisionDetector.recurse
-  [ 8] cd.CollisionDetector.recurse
-  [ 9] cd.CollisionDetector.recurse
-  [10] cd.CollisionDetector.recurse
-  [11] cd.CollisionDetector.drawMotionOnVoxelMap
-  [12] cd.CollisionDetector.reduceCollisionSet
-  [13] cd.CollisionDetector.handleNewFrame
-  [14] CD.benchmark
-  [15] CD.innerBenchmarkLoop
-  [16] Run.measure
-  [17] Run.doRuns
-  [18] Run.runBenchmark
-  [19] Harness.main
-
---- 280009497 ns (0.12%), 28 samples
+--- 382378095 ns (0.23%), 38059 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
@@ -815,7 +774,7 @@ Total samples       : 24328
   [17] Run.runBenchmark
   [18] Harness.main
 
---- 279990911 ns (0.12%), 28 samples
+--- 378317356 ns (0.23%), 37670 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker7
@@ -837,40 +796,7 @@ Total samples       : 24328
   [18] Run.runBenchmark
   [19] Harness.main
 
---- 270030170 ns (0.11%), 27 samples
-  [ 0] MemAllocator::mem_allocate_inside_tlab_slow
-  [ 1] MemAllocator::mem_allocate
-  [ 2] MemAllocator::allocate
-  [ 3] InstanceKlass::allocate_instance
-  [ 4] JVMCIRuntime::new_instance_or_null
-  [ 5] Stub<new_instance_or_null(KlassPointer)Object>
-  [ 6] som.Vector.append
-  [ 7] cd.Simulator.simulate
-  [ 8] CD.benchmark
-  [ 9] CD.innerBenchmarkLoop
-  [10] Run.measure
-  [11] Run.doRuns
-  [12] Run.runBenchmark
-  [13] Harness.main
-
---- 270022487 ns (0.11%), 27 samples
-  [ 0] MemAllocator::mem_allocate_inside_tlab_slow
-  [ 1] MemAllocator::mem_allocate
-  [ 2] MemAllocator::allocate
-  [ 3] InstanceKlass::allocate_instance
-  [ 4] JVMCIRuntime::new_instance_or_null
-  [ 5] Stub<new_instance_or_null(KlassPointer)Object>
-  [ 6] cd.RedBlackTree.treeInsert
-  [ 7] cd.RedBlackTree.put
-  [ 8] cd.CollisionDetector.handleNewFrame
-  [ 9] CD.benchmark
-  [10] CD.innerBenchmarkLoop
-  [11] Run.measure
-  [12] Run.doRuns
-  [13] Run.runBenchmark
-  [14] Harness.main
-
---- 270007337 ns (0.11%), 27 samples
+--- 371856703 ns (0.23%), 37046 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker7
@@ -891,27 +817,7 @@ Total samples       : 24328
   [17] Run.runBenchmark
   [18] Harness.main
 
---- 269995853 ns (0.11%), 27 samples
-  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
-  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker7
-  [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
-  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.RedBlackTree.get
-  [ 6] cd.CollisionDetector.putIntoMap
-  [ 7] cd.CollisionDetector.recurse
-  [ 8] cd.CollisionDetector.recurse
-  [ 9] cd.CollisionDetector.drawMotionOnVoxelMap
-  [10] cd.CollisionDetector.reduceCollisionSet
-  [11] cd.CollisionDetector.handleNewFrame
-  [12] CD.benchmark
-  [13] CD.innerBenchmarkLoop
-  [14] Run.measure
-  [15] Run.doRuns
-  [16] Run.runBenchmark
-  [17] Harness.main
-
---- 259987036 ns (0.11%), 26 samples
+--- 368759371 ns (0.22%), 36723 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
@@ -932,73 +838,7 @@ Total samples       : 24328
   [17] Run.runBenchmark
   [18] Harness.main
 
---- 250035354 ns (0.10%), 25 samples
-  [ 0] MemAllocator::mem_allocate_inside_tlab_slow
-  [ 1] MemAllocator::mem_allocate
-  [ 2] MemAllocator::allocate
-  [ 3] InstanceKlass::allocate_instance
-  [ 4] JVMCIRuntime::new_instance_or_null
-  [ 5] Stub<new_instance_or_null(KlassPointer)Object>
-  [ 6] som.Vector.append
-  [ 7] cd.Simulator.simulate
-  [ 8] CD.benchmark
-  [ 9] CD.innerBenchmarkLoop
-  [10] Run.measure
-  [11] Run.doRuns
-  [12] Run.runBenchmark
-  [13] Harness.main
-
---- 250033367 ns (0.10%), 25 samples
-  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
-  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker7
-  [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
-  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.RedBlackTree.get
-  [ 6] cd.CollisionDetector.putIntoMap
-  [ 7] cd.CollisionDetector.recurse
-  [ 8] cd.CollisionDetector.recurse
-  [ 9] cd.CollisionDetector.drawMotionOnVoxelMap
-  [10] cd.CollisionDetector.reduceCollisionSet
-  [11] cd.CollisionDetector.handleNewFrame
-  [12] CD.benchmark
-  [13] CD.innerBenchmarkLoop
-  [14] Run.measure
-  [15] Run.doRuns
-  [16] Run.runBenchmark
-  [17] Harness.main
-
---- 250019530 ns (0.10%), 25 samples
-  [ 0] cd.RedBlackTree.treeInsert
-  [ 1] cd.RedBlackTree.put
-  [ 2] cd.CollisionDetector.handleNewFrame
-  [ 3] CD.benchmark
-  [ 4] CD.innerBenchmarkLoop
-  [ 5] Run.measure
-  [ 6] Run.doRuns
-  [ 7] Run.runBenchmark
-  [ 8] Harness.main
-
---- 250010353 ns (0.10%), 25 samples
-  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
-  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 3] my.custom.BuboAgentCompilerMarkers.Marker3
-  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.CollisionDetector.putIntoMap
-  [ 6] cd.CollisionDetector.recurse
-  [ 7] cd.CollisionDetector.recurse
-  [ 8] cd.CollisionDetector.drawMotionOnVoxelMap
-  [ 9] cd.CollisionDetector.reduceCollisionSet
-  [10] cd.CollisionDetector.handleNewFrame
-  [11] CD.benchmark
-  [12] CD.innerBenchmarkLoop
-  [13] Run.measure
-  [14] Run.doRuns
-  [15] Run.runBenchmark
-  [16] Harness.main
-
---- 250004726 ns (0.10%), 25 samples
+--- 363992942 ns (0.22%), 36238 samples
   [ 0] cd.CollisionDetector$RemoveAbsentAircraft.apply
   [ 1] cd.CollisionDetector$RemoveAbsentAircraft.apply
   [ 2] cd.RedBlackTree.forEach
@@ -1010,100 +850,13 @@ Total samples       : 24328
   [ 8] Run.runBenchmark
   [ 9] Harness.main
 
---- 240027201 ns (0.10%), 24 samples
-  [ 0] my.custom.BuboAgentCompilerMarkers.Marker3
+--- 362269982 ns (0.22%), 36045 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
-  [ 3] my.custom.BuboAgentCompilerMarkers.Marker5
-  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.CollisionDetector.handleNewFrame
-  [ 6] CD.benchmark
-  [ 7] CD.innerBenchmarkLoop
-  [ 8] Run.measure
-  [ 9] Run.doRuns
-  [10] Run.runBenchmark
-  [11] Harness.main
-
---- 230073920 ns (0.09%), 23 samples
-  [ 0] cd.RedBlackTree.treeInsert
-  [ 1] cd.RedBlackTree.put
-  [ 2] cd.CollisionDetector.handleNewFrame
-  [ 3] CD.benchmark
-  [ 4] CD.innerBenchmarkLoop
-  [ 5] Run.measure
-  [ 6] Run.doRuns
-  [ 7] Run.runBenchmark
-  [ 8] Harness.main
-
---- 230021709 ns (0.09%), 23 samples
-  [ 0] cd.RedBlackTree.get
-  [ 1] cd.CollisionDetector$RemoveAbsentAircraft.apply
-  [ 2] cd.CollisionDetector$RemoveAbsentAircraft.apply
-  [ 3] cd.RedBlackTree.forEach
-  [ 4] cd.CollisionDetector.handleNewFrame
-  [ 5] CD.benchmark
-  [ 6] CD.innerBenchmarkLoop
-  [ 7] Run.measure
-  [ 8] Run.doRuns
-  [ 9] Run.runBenchmark
-  [10] Harness.main
-
---- 229994418 ns (0.09%), 23 samples
-  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
-  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker7
   [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
   [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.RedBlackTree.get
-  [ 6] cd.CollisionDetector.putIntoMap
-  [ 7] cd.CollisionDetector.recurse
-  [ 8] cd.CollisionDetector.recurse
-  [ 9] cd.CollisionDetector.recurse
-  [10] cd.CollisionDetector.drawMotionOnVoxelMap
-  [11] cd.CollisionDetector.reduceCollisionSet
-  [12] cd.CollisionDetector.handleNewFrame
-  [13] CD.benchmark
-  [14] CD.innerBenchmarkLoop
-  [15] Run.measure
-  [16] Run.doRuns
-  [17] Run.runBenchmark
-  [18] Harness.main
-
---- 220026605 ns (0.09%), 22 samples
-  [ 0] MemAllocator::mem_allocate_inside_tlab_slow
-  [ 1] MemAllocator::mem_allocate
-  [ 2] MemAllocator::allocate
-  [ 3] InstanceKlass::allocate_instance
-  [ 4] JVMCIRuntime::new_instance_or_null
-  [ 5] Stub<new_instance_or_null(KlassPointer)Object>
-  [ 6] cd.RedBlackTree.treeInsert
-  [ 7] cd.RedBlackTree.put
-  [ 8] cd.CollisionDetector.handleNewFrame
-  [ 9] CD.benchmark
-  [10] CD.innerBenchmarkLoop
-  [11] Run.measure
-  [12] Run.doRuns
-  [13] Run.runBenchmark
-  [14] Harness.main
-
---- 220009983 ns (0.09%), 22 samples
-  [ 0] cd.RedBlackTree.treeInsert
-  [ 1] cd.RedBlackTree.put
-  [ 2] cd.CollisionDetector.handleNewFrame
-  [ 3] CD.benchmark
-  [ 4] CD.innerBenchmarkLoop
-  [ 5] Run.measure
-  [ 6] Run.doRuns
-  [ 7] Run.runBenchmark
-  [ 8] Harness.main
-
---- 219998771 ns (0.09%), 22 samples
-  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
-  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker7
-  [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
-  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.RedBlackTree.get
+  [ 5] cd.RedBlackTree.put
   [ 6] cd.CollisionDetector.putIntoMap
   [ 7] cd.CollisionDetector.recurse
   [ 8] cd.CollisionDetector.recurse
@@ -1119,138 +872,29 @@ Total samples       : 24328
   [18] Run.runBenchmark
   [19] Harness.main
 
---- 210002111 ns (0.09%), 21 samples
-  [ 0] my.custom.BuboAgentCompilerMarkers.Marker2
+--- 361843243 ns (0.22%), 36024 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
-  [ 3] my.custom.BuboAgentCompilerMarkers.Marker5
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
   [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.CollisionDetector.handleNewFrame
-  [ 6] CD.benchmark
-  [ 7] CD.innerBenchmarkLoop
-  [ 8] Run.measure
-  [ 9] Run.doRuns
-  [10] Run.runBenchmark
-  [11] Harness.main
+  [ 5] cd.RedBlackTree.put
+  [ 6] cd.CollisionDetector.putIntoMap
+  [ 7] cd.CollisionDetector.recurse
+  [ 8] cd.CollisionDetector.recurse
+  [ 9] cd.CollisionDetector.recurse
+  [10] cd.CollisionDetector.recurse
+  [11] cd.CollisionDetector.drawMotionOnVoxelMap
+  [12] cd.CollisionDetector.reduceCollisionSet
+  [13] cd.CollisionDetector.handleNewFrame
+  [14] CD.benchmark
+  [15] CD.innerBenchmarkLoop
+  [16] Run.measure
+  [17] Run.doRuns
+  [18] Run.runBenchmark
+  [19] Harness.main
 
---- 200051247 ns (0.08%), 20 samples
-  [ 0] MemAllocator::mem_allocate_inside_tlab_slow
-  [ 1] MemAllocator::mem_allocate
-  [ 2] MemAllocator::allocate
-  [ 3] InstanceKlass::allocate_instance
-  [ 4] JVMCIRuntime::new_instance_or_null
-  [ 5] Stub<new_instance_or_null(KlassPointer)Object>
-  [ 6] som.Vector.append
-  [ 7] cd.CollisionDetector.handleNewFrame
-  [ 8] CD.benchmark
-  [ 9] CD.innerBenchmarkLoop
-  [10] Run.measure
-  [11] Run.doRuns
-  [12] Run.runBenchmark
-  [13] Harness.main
-
---- 200016118 ns (0.08%), 20 samples
-  [ 0] MemAllocator::mem_allocate_inside_tlab_slow
-  [ 1] MemAllocator::mem_allocate
-  [ 2] MemAllocator::allocate
-  [ 3] InstanceKlass::allocate_instance
-  [ 4] JVMCIRuntime::new_instance_or_null
-  [ 5] Stub<new_instance_or_null(KlassPointer)Object>
-  [ 6] cd.CollisionDetector.recurse
-  [ 7] cd.CollisionDetector.drawMotionOnVoxelMap
-  [ 8] cd.CollisionDetector.reduceCollisionSet
-  [ 9] cd.CollisionDetector.handleNewFrame
-  [10] CD.benchmark
-  [11] CD.innerBenchmarkLoop
-  [12] Run.measure
-  [13] Run.doRuns
-  [14] Run.runBenchmark
-  [15] Harness.main
-
---- 200004274 ns (0.08%), 20 samples
-  [ 0] MemAllocator::mem_allocate_inside_tlab_slow
-  [ 1] MemAllocator::mem_allocate
-  [ 2] MemAllocator::allocate
-  [ 3] InstanceKlass::allocate_instance
-  [ 4] JVMCIRuntime::new_instance_or_null
-  [ 5] Stub<new_instance_or_null(KlassPointer)Object>
-  [ 6] cd.RedBlackTree.treeInsert
-  [ 7] cd.RedBlackTree.put
-  [ 8] cd.CollisionDetector.handleNewFrame
-  [ 9] CD.benchmark
-  [10] CD.innerBenchmarkLoop
-  [11] Run.measure
-  [12] Run.doRuns
-  [13] Run.runBenchmark
-  [14] Harness.main
-
---- 200002001 ns (0.08%), 20 samples
-  [ 0] cd.RedBlackTree.treeInsert
-  [ 1] cd.RedBlackTree.put
-  [ 2] cd.CollisionDetector.handleNewFrame
-  [ 3] CD.benchmark
-  [ 4] CD.innerBenchmarkLoop
-  [ 5] Run.measure
-  [ 6] Run.doRuns
-  [ 7] Run.runBenchmark
-  [ 8] Harness.main
-
---- 199983685 ns (0.08%), 20 samples
-  [ 0] cd.RedBlackTree.treeInsert
-  [ 1] cd.RedBlackTree.put
-  [ 2] cd.CollisionDetector.putIntoMap
-  [ 3] cd.CollisionDetector.recurse
-  [ 4] cd.CollisionDetector.drawMotionOnVoxelMap
-  [ 5] cd.CollisionDetector.reduceCollisionSet
-  [ 6] cd.CollisionDetector.handleNewFrame
-  [ 7] CD.benchmark
-  [ 8] CD.innerBenchmarkLoop
-  [ 9] Run.measure
-  [10] Run.doRuns
-  [11] Run.runBenchmark
-  [12] Harness.main
-
---- 199976044 ns (0.08%), 20 samples
-  [ 0] MemAllocator::mem_allocate_inside_tlab_slow
-  [ 1] MemAllocator::mem_allocate
-  [ 2] MemAllocator::allocate
-  [ 3] InstanceKlass::allocate_instance
-  [ 4] JVMCIRuntime::new_instance_or_null
-  [ 5] Stub<new_instance_or_null(KlassPointer)Object>
-  [ 6] cd.RedBlackTree.forEach
-  [ 7] cd.CollisionDetector.handleNewFrame
-  [ 8] CD.benchmark
-  [ 9] CD.innerBenchmarkLoop
-  [10] Run.measure
-  [11] Run.doRuns
-  [12] Run.runBenchmark
-  [13] Harness.main
-
---- 190018162 ns (0.08%), 19 samples
-  [ 0] cd.RedBlackTree.get
-  [ 1] cd.CollisionDetector$RemoveAbsentAircraft.apply
-  [ 2] cd.CollisionDetector$RemoveAbsentAircraft.apply
-  [ 3] cd.RedBlackTree.forEach
-  [ 4] cd.CollisionDetector.handleNewFrame
-  [ 5] CD.benchmark
-  [ 6] CD.innerBenchmarkLoop
-  [ 7] Run.measure
-  [ 8] Run.doRuns
-  [ 9] Run.runBenchmark
-  [10] Harness.main
-
---- 190016978 ns (0.08%), 19 samples
-  [ 0] cd.CollisionDetector$RemoveAbsentAircraft.apply
-  [ 1] cd.RedBlackTree.forEach
-  [ 2] cd.CollisionDetector.handleNewFrame
-  [ 3] CD.benchmark
-  [ 4] CD.innerBenchmarkLoop
-  [ 5] Run.measure
-  [ 6] Run.doRuns
-  [ 7] Run.runBenchmark
-  [ 8] Harness.main
-
---- 190007763 ns (0.08%), 19 samples
+--- 335809632 ns (0.20%), 33394 samples
   [ 0] cd.RedBlackTree.findNode
   [ 1] cd.RedBlackTree.get
   [ 2] cd.CollisionDetector.putIntoMap
@@ -1265,22 +909,28 @@ Total samples       : 24328
   [11] Run.runBenchmark
   [12] Harness.main
 
---- 189996444 ns (0.08%), 19 samples
-  [ 0] som.Vector.append
-  [ 1] cd.CollisionDetector.putIntoMap
-  [ 2] cd.CollisionDetector.recurse
-  [ 3] cd.CollisionDetector.recurse
-  [ 4] cd.CollisionDetector.drawMotionOnVoxelMap
-  [ 5] cd.CollisionDetector.reduceCollisionSet
-  [ 6] cd.CollisionDetector.handleNewFrame
-  [ 7] CD.benchmark
-  [ 8] CD.innerBenchmarkLoop
-  [ 9] Run.measure
-  [10] Run.doRuns
-  [11] Run.runBenchmark
-  [12] Harness.main
+--- 330195121 ns (0.20%), 32901 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker7
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
+  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 5] cd.RedBlackTree.get
+  [ 6] cd.CollisionDetector.putIntoMap
+  [ 7] cd.CollisionDetector.recurse
+  [ 8] cd.CollisionDetector.recurse
+  [ 9] cd.CollisionDetector.recurse
+  [10] cd.CollisionDetector.drawMotionOnVoxelMap
+  [11] cd.CollisionDetector.reduceCollisionSet
+  [12] cd.CollisionDetector.handleNewFrame
+  [13] CD.benchmark
+  [14] CD.innerBenchmarkLoop
+  [15] Run.measure
+  [16] Run.doRuns
+  [17] Run.runBenchmark
+  [18] Harness.main
 
---- 180019643 ns (0.07%), 18 samples
+--- 327033682 ns (0.20%), 32555 samples
   [ 0] cd.RedBlackTree.treeInsert
   [ 1] cd.RedBlackTree.put
   [ 2] cd.CollisionDetector.handleNewFrame
@@ -1291,7 +941,290 @@ Total samples       : 24328
   [ 7] Run.runBenchmark
   [ 8] Harness.main
 
---- 180006012 ns (0.07%), 18 samples
+--- 324858292 ns (0.20%), 32376 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker7
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
+  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 5] cd.RedBlackTree.get
+  [ 6] cd.CollisionDetector.putIntoMap
+  [ 7] cd.CollisionDetector.recurse
+  [ 8] cd.CollisionDetector.recurse
+  [ 9] cd.CollisionDetector.recurse
+  [10] cd.CollisionDetector.recurse
+  [11] cd.CollisionDetector.drawMotionOnVoxelMap
+  [12] cd.CollisionDetector.reduceCollisionSet
+  [13] cd.CollisionDetector.handleNewFrame
+  [14] CD.benchmark
+  [15] CD.innerBenchmarkLoop
+  [16] Run.measure
+  [17] Run.doRuns
+  [18] Run.runBenchmark
+  [19] Harness.main
+
+--- 324438127 ns (0.20%), 32299 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker3
+  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 5] cd.CollisionDetector.putIntoMap
+  [ 6] cd.CollisionDetector.recurse
+  [ 7] cd.CollisionDetector.recurse
+  [ 8] cd.CollisionDetector.drawMotionOnVoxelMap
+  [ 9] cd.CollisionDetector.reduceCollisionSet
+  [10] cd.CollisionDetector.handleNewFrame
+  [11] CD.benchmark
+  [12] CD.innerBenchmarkLoop
+  [13] Run.measure
+  [14] Run.doRuns
+  [15] Run.runBenchmark
+  [16] Harness.main
+
+--- 323133997 ns (0.20%), 32142 samples
+  [ 0] G1ParScanThreadState::trim_queue_to_threshold
+  [ 1] G1ParScanThreadState::steal_and_trim_queue
+  [ 2] G1ParEvacuateFollowersClosure::do_void
+  [ 3] G1EvacuateRegionsTask::evacuate_live_objects
+  [ 4] G1EvacuateRegionsBaseTask::work
+  [ 5] WorkerThread::run
+  [ 6] Thread::call_run
+  [ 7] thread_native_entry
+  [ 8] start_thread
+  [ 9] clone3
+
+--- 313020196 ns (0.19%), 31151 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker3
+  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 5] cd.CollisionDetector.putIntoMap
+  [ 6] cd.CollisionDetector.recurse
+  [ 7] cd.CollisionDetector.recurse
+  [ 8] cd.CollisionDetector.drawMotionOnVoxelMap
+  [ 9] cd.CollisionDetector.reduceCollisionSet
+  [10] cd.CollisionDetector.handleNewFrame
+  [11] CD.benchmark
+  [12] CD.innerBenchmarkLoop
+  [13] Run.measure
+  [14] Run.doRuns
+  [15] Run.runBenchmark
+  [16] Harness.main
+
+--- 298046098 ns (0.18%), 29670 samples
+  [ 0] cd.RedBlackTree.get
+  [ 1] cd.CollisionDetector$RemoveAbsentAircraft.apply
+  [ 2] cd.CollisionDetector$RemoveAbsentAircraft.apply
+  [ 3] cd.RedBlackTree.forEach
+  [ 4] cd.CollisionDetector.handleNewFrame
+  [ 5] CD.benchmark
+  [ 6] CD.innerBenchmarkLoop
+  [ 7] Run.measure
+  [ 8] Run.doRuns
+  [ 9] Run.runBenchmark
+  [10] Harness.main
+
+--- 292004163 ns (0.18%), 29071 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker3
+  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 5] cd.CollisionDetector.putIntoMap
+  [ 6] cd.CollisionDetector.recurse
+  [ 7] cd.CollisionDetector.recurse
+  [ 8] cd.CollisionDetector.drawMotionOnVoxelMap
+  [ 9] cd.CollisionDetector.reduceCollisionSet
+  [10] cd.CollisionDetector.handleNewFrame
+  [11] CD.benchmark
+  [12] CD.innerBenchmarkLoop
+  [13] Run.measure
+  [14] Run.doRuns
+  [15] Run.runBenchmark
+  [16] Harness.main
+
+--- 282432923 ns (0.17%), 28098 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker3
+  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker5
+  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 5] cd.CollisionDetector.handleNewFrame
+  [ 6] CD.benchmark
+  [ 7] CD.innerBenchmarkLoop
+  [ 8] Run.measure
+  [ 9] Run.doRuns
+  [10] Run.runBenchmark
+  [11] Harness.main
+
+--- 281194472 ns (0.17%), 27953 samples
+  [ 0] cd.RedBlackTree.treeInsert
+  [ 1] cd.RedBlackTree.put
+  [ 2] cd.CollisionDetector.handleNewFrame
+  [ 3] CD.benchmark
+  [ 4] CD.innerBenchmarkLoop
+  [ 5] Run.measure
+  [ 6] Run.doRuns
+  [ 7] Run.runBenchmark
+  [ 8] Harness.main
+
+--- 275153840 ns (0.17%), 27407 samples
+  [ 0] cd.RedBlackTree.put
+  [ 1] cd.CollisionDetector.handleNewFrame
+  [ 2] CD.benchmark
+  [ 3] CD.innerBenchmarkLoop
+  [ 4] Run.measure
+  [ 5] Run.doRuns
+  [ 6] Run.runBenchmark
+  [ 7] Harness.main
+
+--- 269178916 ns (0.16%), 26771 samples
+  [ 0] cd.CollisionDetector$RemoveAbsentAircraft.apply
+  [ 1] cd.RedBlackTree.forEach
+  [ 2] cd.CollisionDetector.handleNewFrame
+  [ 3] CD.benchmark
+  [ 4] CD.innerBenchmarkLoop
+  [ 5] Run.measure
+  [ 6] Run.doRuns
+  [ 7] Run.runBenchmark
+  [ 8] Harness.main
+
+--- 266322977 ns (0.16%), 26519 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker7
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
+  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 5] cd.RedBlackTree.get
+  [ 6] cd.CollisionDetector.putIntoMap
+  [ 7] cd.CollisionDetector.recurse
+  [ 8] cd.CollisionDetector.recurse
+  [ 9] cd.CollisionDetector.drawMotionOnVoxelMap
+  [10] cd.CollisionDetector.reduceCollisionSet
+  [11] cd.CollisionDetector.handleNewFrame
+  [12] CD.benchmark
+  [13] CD.innerBenchmarkLoop
+  [14] Run.measure
+  [15] Run.doRuns
+  [16] Run.runBenchmark
+  [17] Harness.main
+
+--- 262265540 ns (0.16%), 26103 samples
+  [ 0] cd.RedBlackTree.get
+  [ 1] cd.CollisionDetector$RemoveAbsentAircraft.apply
+  [ 2] cd.CollisionDetector$RemoveAbsentAircraft.apply
+  [ 3] cd.RedBlackTree.forEach
+  [ 4] cd.CollisionDetector.handleNewFrame
+  [ 5] CD.benchmark
+  [ 6] CD.innerBenchmarkLoop
+  [ 7] Run.measure
+  [ 8] Run.doRuns
+  [ 9] Run.runBenchmark
+  [10] Harness.main
+
+--- 259176613 ns (0.16%), 25796 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker2
+  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker5
+  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 5] cd.CollisionDetector.handleNewFrame
+  [ 6] CD.benchmark
+  [ 7] CD.innerBenchmarkLoop
+  [ 8] Run.measure
+  [ 9] Run.doRuns
+  [10] Run.runBenchmark
+  [11] Harness.main
+
+--- 259071395 ns (0.16%), 25764 samples
+  [ 0] cd.RedBlackTree.put
+  [ 1] cd.CollisionDetector.handleNewFrame
+  [ 2] CD.benchmark
+  [ 3] CD.innerBenchmarkLoop
+  [ 4] Run.measure
+  [ 5] Run.doRuns
+  [ 6] Run.runBenchmark
+  [ 7] Harness.main
+
+--- 254448990 ns (0.15%), 25337 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker7
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
+  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 5] cd.RedBlackTree.get
+  [ 6] cd.CollisionDetector.putIntoMap
+  [ 7] cd.CollisionDetector.recurse
+  [ 8] cd.CollisionDetector.recurse
+  [ 9] cd.CollisionDetector.drawMotionOnVoxelMap
+  [10] cd.CollisionDetector.reduceCollisionSet
+  [11] cd.CollisionDetector.handleNewFrame
+  [12] CD.benchmark
+  [13] CD.innerBenchmarkLoop
+  [14] Run.measure
+  [15] Run.doRuns
+  [16] Run.runBenchmark
+  [17] Harness.main
+
+--- 253572368 ns (0.15%), 25191 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker2
+  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker5
+  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 5] CD.benchmark
+  [ 6] CD.innerBenchmarkLoop
+  [ 7] Run.measure
+  [ 8] Run.doRuns
+  [ 9] Run.runBenchmark
+  [10] Harness.main
+
+--- 252953313 ns (0.15%), 25173 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
+  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 5] cd.RedBlackTree.put
+  [ 6] cd.CollisionDetector.putIntoMap
+  [ 7] cd.CollisionDetector.recurse
+  [ 8] cd.CollisionDetector.recurse
+  [ 9] cd.CollisionDetector.recurse
+  [10] cd.CollisionDetector.drawMotionOnVoxelMap
+  [11] cd.CollisionDetector.reduceCollisionSet
+  [12] cd.CollisionDetector.handleNewFrame
+  [13] CD.benchmark
+  [14] CD.innerBenchmarkLoop
+  [15] Run.measure
+  [16] Run.doRuns
+  [17] Run.runBenchmark
+  [18] Harness.main
+
+--- 251626072 ns (0.15%), 25035 samples
+  [ 0] cd.RedBlackTree.treeInsert
+  [ 1] cd.RedBlackTree.put
+  [ 2] cd.CollisionDetector.handleNewFrame
+  [ 3] CD.benchmark
+  [ 4] CD.innerBenchmarkLoop
+  [ 5] Run.measure
+  [ 6] Run.doRuns
+  [ 7] Run.runBenchmark
+  [ 8] Harness.main
+
+--- 239220175 ns (0.15%), 23801 samples
+  [ 0] cd.RedBlackTree.leftRotate
+  [ 1] cd.RedBlackTree.put
+  [ 2] cd.CollisionDetector.handleNewFrame
+  [ 3] CD.benchmark
+  [ 4] CD.innerBenchmarkLoop
+  [ 5] Run.measure
+  [ 6] Run.doRuns
+  [ 7] Run.runBenchmark
+  [ 8] Harness.main
+
+--- 238625753 ns (0.14%), 23758 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
@@ -1313,45 +1246,35 @@ Total samples       : 24328
   [18] Run.runBenchmark
   [19] Harness.main
 
---- 180002097 ns (0.07%), 18 samples
-  [ 0] cd.RedBlackTree.treeInsert
-  [ 1] cd.RedBlackTree.put
-  [ 2] cd.CollisionDetector.handleNewFrame
-  [ 3] CD.benchmark
-  [ 4] CD.innerBenchmarkLoop
-  [ 5] Run.measure
-  [ 6] Run.doRuns
-  [ 7] Run.runBenchmark
-  [ 8] Harness.main
-
---- 180000925 ns (0.07%), 18 samples
-  [ 0] cd.RedBlackTree.treeInsert
-  [ 1] cd.RedBlackTree.put
-  [ 2] cd.CollisionDetector.handleNewFrame
-  [ 3] CD.benchmark
-  [ 4] CD.innerBenchmarkLoop
-  [ 5] Run.measure
-  [ 6] Run.doRuns
-  [ 7] Run.runBenchmark
-  [ 8] Harness.main
-
---- 179991953 ns (0.07%), 18 samples
-  [ 0] cd.RedBlackTree.put
-  [ 1] cd.CollisionDetector.handleNewFrame
-  [ 2] CD.benchmark
-  [ 3] CD.innerBenchmarkLoop
-  [ 4] Run.measure
-  [ 5] Run.doRuns
-  [ 6] Run.runBenchmark
-  [ 7] Harness.main
-
---- 170013563 ns (0.07%), 17 samples
+--- 225623874 ns (0.14%), 22475 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker7
   [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
   [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.RedBlackTree.put
+  [ 5] cd.RedBlackTree.get
+  [ 6] cd.CollisionDetector.putIntoMap
+  [ 7] cd.CollisionDetector.recurse
+  [ 8] cd.CollisionDetector.recurse
+  [ 9] cd.CollisionDetector.recurse
+  [10] cd.CollisionDetector.recurse
+  [11] cd.CollisionDetector.drawMotionOnVoxelMap
+  [12] cd.CollisionDetector.reduceCollisionSet
+  [13] cd.CollisionDetector.handleNewFrame
+  [14] CD.benchmark
+  [15] CD.innerBenchmarkLoop
+  [16] Run.measure
+  [17] Run.doRuns
+  [18] Run.runBenchmark
+  [19] Harness.main
+
+--- 223943077 ns (0.14%), 22296 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker7
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
+  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 5] cd.RedBlackTree.get
   [ 6] cd.CollisionDetector.putIntoMap
   [ 7] cd.CollisionDetector.recurse
   [ 8] cd.CollisionDetector.recurse
@@ -1366,62 +1289,7 @@ Total samples       : 24328
   [17] Run.runBenchmark
   [18] Harness.main
 
---- 170012404 ns (0.07%), 17 samples
-  [ 0] MemAllocator::mem_allocate_inside_tlab_slow
-  [ 1] MemAllocator::mem_allocate
-  [ 2] MemAllocator::allocate
-  [ 3] InstanceKlass::allocate_objArray
-  [ 4] oopFactory::new_objArray
-  [ 5] JVMCIRuntime::new_array_or_null
-  [ 6] Stub<new_array_or_null(KlassPointer,int)Object>
-  [ 7] cd.CollisionDetector.putIntoMap
-  [ 8] cd.CollisionDetector.recurse
-  [ 9] cd.CollisionDetector.recurse
-  [10] cd.CollisionDetector.drawMotionOnVoxelMap
-  [11] cd.CollisionDetector.reduceCollisionSet
-  [12] cd.CollisionDetector.handleNewFrame
-  [13] CD.benchmark
-  [14] CD.innerBenchmarkLoop
-  [15] Run.measure
-  [16] Run.doRuns
-  [17] Run.runBenchmark
-  [18] Harness.main
-
---- 170010888 ns (0.07%), 17 samples
-  [ 0] my.custom.BuboAgentCompilerMarkers.Marker3
-  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker0
-  [ 3] my.custom.BuboAgentCompilerMarkers.Marker5
-  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] CD.benchmark
-  [ 6] CD.innerBenchmarkLoop
-  [ 7] Run.measure
-  [ 8] Run.doRuns
-  [ 9] Run.runBenchmark
-  [10] Harness.main
-
---- 170009758 ns (0.07%), 17 samples
-  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
-  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
-  [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
-  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.RedBlackTree.put
-  [ 6] cd.CollisionDetector.putIntoMap
-  [ 7] cd.CollisionDetector.recurse
-  [ 8] cd.CollisionDetector.recurse
-  [ 9] cd.CollisionDetector.recurse
-  [10] cd.CollisionDetector.drawMotionOnVoxelMap
-  [11] cd.CollisionDetector.reduceCollisionSet
-  [12] cd.CollisionDetector.handleNewFrame
-  [13] CD.benchmark
-  [14] CD.innerBenchmarkLoop
-  [15] Run.measure
-  [16] Run.doRuns
-  [17] Run.runBenchmark
-  [18] Harness.main
-
---- 170007651 ns (0.07%), 17 samples
+--- 213252107 ns (0.13%), 21222 samples
   [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
@@ -1441,7 +1309,7 @@ Total samples       : 24328
   [16] Run.runBenchmark
   [17] Harness.main
 
---- 169998620 ns (0.07%), 17 samples
+--- 209641914 ns (0.13%), 20862 samples
   [ 0] cd.RedBlackTree.treeInsert
   [ 1] cd.RedBlackTree.put
   [ 2] cd.CollisionDetector.handleNewFrame
@@ -1452,8 +1320,183 @@ Total samples       : 24328
   [ 7] Run.runBenchmark
   [ 8] Harness.main
 
---- 169997257 ns (0.07%), 17 samples
-  [ 0] my.custom.BuboAgentCompilerMarkers.Marker2
+--- 209140367 ns (0.13%), 20821 samples
+  [ 0] cd.RedBlackTree.treeInsert
+  [ 1] cd.RedBlackTree.put
+  [ 2] cd.CollisionDetector.handleNewFrame
+  [ 3] CD.benchmark
+  [ 4] CD.innerBenchmarkLoop
+  [ 5] Run.measure
+  [ 6] Run.doRuns
+  [ 7] Run.runBenchmark
+  [ 8] Harness.main
+
+--- 208454848 ns (0.13%), 20636 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker5
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker6
+  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 5] CD.benchmark
+  [ 6] CD.innerBenchmarkLoop
+  [ 7] Run.measure
+  [ 8] Run.doRuns
+  [ 9] Run.runBenchmark
+  [10] Harness.main
+
+--- 206218120 ns (0.13%), 20524 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker3
+  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 5] cd.CollisionDetector.putIntoMap
+  [ 6] cd.CollisionDetector.recurse
+  [ 7] cd.CollisionDetector.recurse
+  [ 8] cd.CollisionDetector.recurse
+  [ 9] cd.CollisionDetector.recurse
+  [10] cd.CollisionDetector.drawMotionOnVoxelMap
+  [11] cd.CollisionDetector.reduceCollisionSet
+  [12] cd.CollisionDetector.handleNewFrame
+  [13] CD.benchmark
+  [14] CD.innerBenchmarkLoop
+  [15] Run.measure
+  [16] Run.doRuns
+  [17] Run.runBenchmark
+  [18] Harness.main
+
+--- 203033061 ns (0.12%), 20189 samples
+  [ 0] cd.RedBlackTree.treeInsert
+  [ 1] cd.RedBlackTree.put
+  [ 2] cd.CollisionDetector.putIntoMap
+  [ 3] cd.CollisionDetector.recurse
+  [ 4] cd.CollisionDetector.drawMotionOnVoxelMap
+  [ 5] cd.CollisionDetector.reduceCollisionSet
+  [ 6] cd.CollisionDetector.handleNewFrame
+  [ 7] CD.benchmark
+  [ 8] CD.innerBenchmarkLoop
+  [ 9] Run.measure
+  [10] Run.doRuns
+  [11] Run.runBenchmark
+  [12] Harness.main
+
+--- 202328120 ns (0.12%), 20129 samples
+  [ 0] cd.RedBlackTree.put
+  [ 1] cd.CollisionDetector.handleNewFrame
+  [ 2] CD.benchmark
+  [ 3] CD.innerBenchmarkLoop
+  [ 4] Run.measure
+  [ 5] Run.doRuns
+  [ 6] Run.runBenchmark
+  [ 7] Harness.main
+
+--- 196613023 ns (0.12%), 19567 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
+  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 5] cd.RedBlackTree.put
+  [ 6] cd.CollisionDetector.putIntoMap
+  [ 7] cd.CollisionDetector.recurse
+  [ 8] cd.CollisionDetector.recurse
+  [ 9] cd.CollisionDetector.drawMotionOnVoxelMap
+  [10] cd.CollisionDetector.reduceCollisionSet
+  [11] cd.CollisionDetector.handleNewFrame
+  [12] CD.benchmark
+  [13] CD.innerBenchmarkLoop
+  [14] Run.measure
+  [15] Run.doRuns
+  [16] Run.runBenchmark
+  [17] Harness.main
+
+--- 196296821 ns (0.12%), 19505 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker4
+  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker6
+  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 5] cd.CollisionDetector.handleNewFrame
+  [ 6] CD.benchmark
+  [ 7] CD.innerBenchmarkLoop
+  [ 8] Run.measure
+  [ 9] Run.doRuns
+  [10] Run.runBenchmark
+  [11] Harness.main
+
+--- 196099058 ns (0.12%), 19500 samples
+  [ 0] cd.CollisionDetector$RemoveAbsentAircraft.apply
+  [ 1] cd.RedBlackTree.forEach
+  [ 2] cd.CollisionDetector.handleNewFrame
+  [ 3] CD.benchmark
+  [ 4] CD.innerBenchmarkLoop
+  [ 5] Run.measure
+  [ 6] Run.doRuns
+  [ 7] Run.runBenchmark
+  [ 8] Harness.main
+
+--- 195429428 ns (0.12%), 19446 samples
+  [ 0] cd.RedBlackTree.put
+  [ 1] cd.CollisionDetector.handleNewFrame
+  [ 2] CD.benchmark
+  [ 3] CD.innerBenchmarkLoop
+  [ 4] Run.measure
+  [ 5] Run.doRuns
+  [ 6] Run.runBenchmark
+  [ 7] Harness.main
+
+--- 191626598 ns (0.12%), 19079 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
+  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
+  [ 2] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 3] my.custom.BuboAgentCompilerMarkers.Marker3
+  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
+  [ 5] cd.CollisionDetector.putIntoMap
+  [ 6] cd.CollisionDetector.recurse
+  [ 7] cd.CollisionDetector.recurse
+  [ 8] cd.CollisionDetector.drawMotionOnVoxelMap
+  [ 9] cd.CollisionDetector.reduceCollisionSet
+  [10] cd.CollisionDetector.handleNewFrame
+  [11] CD.benchmark
+  [12] CD.innerBenchmarkLoop
+  [13] Run.measure
+  [14] Run.doRuns
+  [15] Run.runBenchmark
+  [16] Harness.main
+
+--- 188242227 ns (0.11%), 18748 samples
+  [ 0] cd.RedBlackTree.treeInsert
+  [ 1] cd.RedBlackTree.put
+  [ 2] cd.CollisionDetector.handleNewFrame
+  [ 3] CD.benchmark
+  [ 4] CD.innerBenchmarkLoop
+  [ 5] Run.measure
+  [ 6] Run.doRuns
+  [ 7] Run.runBenchmark
+  [ 8] Harness.main
+
+--- 184777345 ns (0.11%), 18375 samples
+  [ 0] cd.RedBlackTree.put
+  [ 1] cd.CollisionDetector.handleNewFrame
+  [ 2] CD.benchmark
+  [ 3] CD.innerBenchmarkLoop
+  [ 4] Run.measure
+  [ 5] Run.doRuns
+  [ 6] Run.runBenchmark
+  [ 7] Harness.main
+
+--- 184606398 ns (0.11%), 18366 samples
+  [ 0] cd.RedBlackTree.put
+  [ 1] cd.CollisionDetector.handleNewFrame
+  [ 2] CD.benchmark
+  [ 3] CD.innerBenchmarkLoop
+  [ 4] Run.measure
+  [ 5] Run.doRuns
+  [ 6] Run.runBenchmark
+  [ 7] Harness.main
+
+--- 182892630 ns (0.11%), 18178 samples
+  [ 0] my.custom.BuboAgentCompilerMarkers.Marker3
   [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
   [ 2] my.custom.BuboAgentCompilerMarkers.Marker0
   [ 3] my.custom.BuboAgentCompilerMarkers.Marker5
@@ -1465,71 +1508,8 @@ Total samples       : 24328
   [ 9] Run.runBenchmark
   [10] Harness.main
 
---- 169994437 ns (0.07%), 17 samples
-  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
-  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker4
-  [ 3] my.custom.BuboAgentCompilerMarkers.Marker2
-  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.RedBlackTree.put
-  [ 6] cd.CollisionDetector.putIntoMap
-  [ 7] cd.CollisionDetector.recurse
-  [ 8] cd.CollisionDetector.recurse
-  [ 9] cd.CollisionDetector.recurse
-  [10] cd.CollisionDetector.recurse
-  [11] cd.CollisionDetector.drawMotionOnVoxelMap
-  [12] cd.CollisionDetector.reduceCollisionSet
-  [13] cd.CollisionDetector.handleNewFrame
-  [14] CD.benchmark
-  [15] CD.innerBenchmarkLoop
-  [16] Run.measure
-  [17] Run.doRuns
-  [18] Run.runBenchmark
-  [19] Harness.main
-
---- 169985270 ns (0.07%), 17 samples
-  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
-  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 3] my.custom.BuboAgentCompilerMarkers.Marker3
-  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.CollisionDetector.putIntoMap
-  [ 6] cd.CollisionDetector.recurse
-  [ 7] cd.CollisionDetector.recurse
-  [ 8] cd.CollisionDetector.drawMotionOnVoxelMap
-  [ 9] cd.CollisionDetector.reduceCollisionSet
-  [10] cd.CollisionDetector.handleNewFrame
-  [11] CD.benchmark
-  [12] CD.innerBenchmarkLoop
-  [13] Run.measure
-  [14] Run.doRuns
-  [15] Run.runBenchmark
-  [16] Harness.main
-
---- 160011668 ns (0.07%), 16 samples
-  [ 0] MemAllocator::mem_allocate_inside_tlab_slow
-  [ 1] MemAllocator::mem_allocate
-  [ 2] MemAllocator::allocate
-  [ 3] InstanceKlass::allocate_instance
-  [ 4] JVMCIRuntime::new_instance_or_null
-  [ 5] Stub<new_instance_or_null(KlassPointer)Object>
-  [ 6] cd.CollisionDetector.recurse
-  [ 7] cd.CollisionDetector.drawMotionOnVoxelMap
-  [ 8] cd.CollisionDetector.reduceCollisionSet
-  [ 9] cd.CollisionDetector.handleNewFrame
-  [10] CD.benchmark
-  [11] CD.innerBenchmarkLoop
-  [12] Run.measure
-  [13] Run.doRuns
-  [14] Run.runBenchmark
-  [15] Harness.main
-
---- 160007647 ns (0.07%), 16 samples
-  [ 0] cd.CollisionDetector.putIntoMap
-  [ 1] [break_compiled]
-
---- 160002233 ns (0.07%), 16 samples
-  [ 0] cd.RedBlackTree.leftRotate
+--- 178028096 ns (0.11%), 17721 samples
+  [ 0] cd.RedBlackTree.treeInsert
   [ 1] cd.RedBlackTree.put
   [ 2] cd.CollisionDetector.handleNewFrame
   [ 3] CD.benchmark
@@ -1539,224 +1519,216 @@ Total samples       : 24328
   [ 7] Run.runBenchmark
   [ 8] Harness.main
 
---- 160001971 ns (0.07%), 16 samples
-  [ 0] my.custom.BuboAgentCompilerMarkers.Marker0
-  [ 1] my.custom.BuboAgentCompilerMarkers.MarkerDelimiter
-  [ 2] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 3] my.custom.BuboAgentCompilerMarkers.Marker3
-  [ 4] my.custom.BuboAgentCompilerMarkers.Marker1
-  [ 5] cd.CollisionDetector.putIntoMap
-  [ 6] cd.CollisionDetector.recurse
-  [ 7] cd.CollisionDetector.recurse
-  [ 8] cd.CollisionDetector.drawMotionOnVoxelMap
-  [ 9] cd.CollisionDetector.reduceCollisionSet
-  [10] cd.CollisionDetector.handleNewFrame
-  [11] CD.benchmark
-  [12] CD.innerBenchmarkLoop
-  [13] Run.measure
-  [14] Run.doRuns
-  [15] Run.runBenchmark
-  [16] Harness.main
+--- 176295279 ns (0.11%), 17556 samples
+  [ 0] cd.RedBlackTree.treeInsert
+  [ 1] cd.RedBlackTree.put
+  [ 2] cd.CollisionDetector.handleNewFrame
+  [ 3] CD.benchmark
+  [ 4] CD.innerBenchmarkLoop
+  [ 5] Run.measure
+  [ 6] Run.doRuns
+  [ 7] Run.runBenchmark
+  [ 8] Harness.main
 
           ns  percent  samples  top
   ----------  -------  -------  ---
-114019927368   46.87%    11401  SpaceMangler::mangle_region
- 60800812474   24.99%     6080  my.custom.BuboAgentCompilerMarkers.Marker0
- 13120099183    5.39%     1312  cd.CollisionDetector.isInVoxel
- 12979831543    5.34%     1298  cd.RedBlackTree.treeInsert
-  9790703290    4.02%      979  MemAllocator::mem_allocate_inside_tlab_slow
-  6689991425    2.75%      669  cd.RedBlackTree.put
-  3070052232    1.26%      307  cd.CollisionDetector.recurse
-  2080054924    0.85%      208  cd.RedBlackTree.findNode
-  1890028338    0.78%      189  my.custom.BuboAgentCompilerMarkers.Marker1
-  1570032595    0.65%      157  cd.Vector2D.plus
-  1509974950    0.62%      151  som.Vector.append
-  1509946856    0.62%      151  cd.Vector2D.minus
-  1300163822    0.53%      130  my.custom.BuboAgentCompilerMarkers.Marker3
-  1119974870    0.46%      112  cd.RedBlackTree.leftRotate
-  1049988523    0.43%      105  my.custom.BuboAgentCompilerMarkers.Marker2
-   959995410    0.39%       96  cd.Vector2D.compareTo
-   950019216    0.39%       95  cd.CollisionDetector$RemoveAbsentAircraft.apply
-   830019952    0.34%       83  cd.CollisionDetector.putIntoMap
-   729968764    0.30%       73  cd.Vector2D.compareNumbers
-   720042094    0.30%       72  cd.RedBlackTree.get
-   600011802    0.25%       60  my.custom.BuboAgentCompilerMarkers.Marker4
-   580025339    0.24%       58  cd.CallSign.compareTo
-   440017690    0.18%       44  itable stub
-   329984101    0.14%       33  cd.Motion.findIntersection
-   290157052    0.12%       29  clear_page_erms_[k]
-   269989568    0.11%       27  som.Vector.<init>
-   250034456    0.10%       25  cd.RedBlackTree.rightRotate
-   170027286    0.07%       17  G1HeapRegionSetBase::verify_region
-   170021908    0.07%       17  G1FreeRegionList::verify_list
-   149874991    0.06%       15  oop::on_construction
-   140000251    0.06%       14  oop_disjoint_arraycopy
-   129955517    0.05%       13  MarkBitMap::get_next_marked_addr
-   110012395    0.05%       11  cd.CollisionDetector.reduceCollisionSet
-   109891373    0.05%       11  G1ParScanThreadState::do_copy_to_survivor_space
-   100012126    0.04%       10  cd.CollisionDetector.handleNewFrame
-    89995811    0.04%        9  java.util.Arrays.copyOf
-    79990933    0.03%        8  cd.Vector3D.minus
-    79934211    0.03%        8  G1CollectedHeap::is_in
-    60024479    0.02%        6  G1HeapRegionType::is_valid
-    59999067    0.02%        6  cd.Vector3D.dot
-    59998501    0.02%        6  FreeCSetClosure::do_heap_region
-    59993613    0.02%        6  cd.RedBlackTree.forEach
-    49986897    0.02%        5  __tls_get_addr
-    40007493    0.02%        4  G1MasterFreeRegionListChecker::is_correct_type
-    40002127    0.02%        4  java.lang.Boolean.booleanValue
-    39984727    0.02%        4  G1HeapRegionManager::at
-    39984427    0.02%        4  G1HeapRegionClaimer::claim_region
-    39964561    0.02%        4  CompressedOops::decode_not_null
-    39952455    0.02%        4  CompressedOops::encode_not_null
-    30018557    0.01%        3  java.lang.Math.sqrt
-    30002500    0.01%        3  void com.oracle.svm.core.genscavenge.GreyToBlackObjRefVisitor::visitObjectReferences
-    30002337    0.01%        3  G1CollectedHeap* CollectedHeap::named_heap<G1CollectedHeap>
-    29999888    0.01%        3  cd.RedBlackTree.treeMinimum
-    29997707    0.01%        3  cd.RedBlackTree$Node.successor
-    29996154    0.01%        3  G1SurvRateGroup::record_surviving_words
-    29993455    0.01%        3  G1BarrierSet::write_region
-    29985227    0.01%        3  BitMap::verify_limit
-    29966890    0.01%        3  G1CollectedHeap::addr_to_region
-    20003998    0.01%        2  G1CollectedHeap::free_region
-    20002086    0.01%        2  MemAllocator::finish
-    20001919    0.01%        2  ThreadInVMfromJava::~ThreadInVMfromJava
-    20001316    0.01%        2  java.lang.Object* LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.NodeMap::get
-    20001138    0.01%        2  void com.oracle.svm.core.JavaMemoryUtil::copyPrimitiveArrayForward
-    20001024    0.01%        2  void sun.security.provider.SHA2::implCompress0
-    20000653    0.01%        2  void LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.NodeUsageIterator::advance
-    20000486    0.01%        2  G1FromCardCache::clear
-    20000187    0.01%        2  cd.Vector3D.plus
-    20000150    0.01%        2  java.lang.Object* java.util.ArrayList$Itr::next
-    20000023    0.01%        2  unsigned long align_up<unsigned long, int, 0>
-    19999391    0.01%        2  InstanceKlass::check_valid_for_instantiation
-    19997422    0.01%        2  __memcpy_avx_unaligned_erms
-    19995521    0.01%        2  oopDesc::klass
-    19993424    0.01%        2  void LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.schedule.SchedulePhase$Instance::sortIntoList
-    19985874    0.01%        2  void G1ScanEvacuatedObjClosure::do_oop_work<narrowOop>
-    19985673    0.01%        2  G1CodeRootSet::nmethods_do
-    19982399    0.01%        2  CompressedKlassPointers::decode_not_null
-    19975773    0.01%        2  G1HeapRegionType::get
-    19970840    0.01%        2  G1BiasedMappedArrayBase::verify_biased_index
-    19968518    0.01%        2  void G1ParScanThreadState::do_oop_evac<narrowOop>
-    10242529    0.00%        1  __futex_abstimed_wait_common
-    10037675    0.00%        1  G1YoungCollector::process_discovered_references
-    10027111    0.00%        1  G1HeapRegionManager::iterate
-    10026339    0.00%        1  pthread_testcancel@@GLIBC_2.34
-    10024164    0.00%        1  BitMap::verify_index
-    10014262    0.00%        1  release_pages_[k]
-    10011834    0.00%        1  frame::interpreter_frame_method
-    10010970    0.00%        1  _raw_spin_unlock_irqrestore_[k]
-    10010613    0.00%        1  JVMCIEnv::get_jobject
-    10010029    0.00%        1  bool AccessInternal::PostRuntimeDispatch<G1BarrierSet::AccessBarrier<18112614ul, G1BarrierSet>, (AccessInternal::BarrierType)8, 18112614ul>::oop_access_barrier<HeapWordImpl*>
-    10010004    0.00%        1  java.lang.StringConcatHelper.stringOf
-    10009692    0.00%        1  void com.oracle.svm.core.genscavenge.GreyToBlackObjectVisitor::visitObject
-    10008389    0.00%        1  JavaThread::is_Java_thread
-    10007643    0.00%        1  void LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.BasePhase::apply
-    10007525    0.00%        1  CodeHeap::next_used
-    10007448    0.00%        1  sun.nio.fs.UnixPath* sun.nio.fs.UnixPath::resolve
-    10007429    0.00%        1  memchr_[k]
-    10007278    0.00%        1  int LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.common.CanonicalizerPhase::processWorkSet
-    10006538    0.00%        1  void LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.NodeMap::checkAndGrow
-    10004367    0.00%        1  dsin
-    10004267    0.00%        1  frame::oops_interpreted_do
-    10003954    0.00%        1  G1PrepareEvacuationTask::G1PrepareRegionsClosure::do_heap_region
-    10003845    0.00%        1  G1GCPhaseTimes::phase_name
-    10003831    0.00%        1  java.util.Set* LibGraalClassLoader_30c8681::jdk.vm.ci.services.SystemProperties::entrySet
-    10003742    0.00%        1  java.lang.invoke.InvokerBytecodeGenerator.classData
-    10003654    0.00%        1  __rcu_read_lock_[k]
-    10003600    0.00%        1  java.lang.Object* com.oracle.svm.core.genscavenge.ThreadLocalAllocation::slowPathNewInstance
-    10003338    0.00%        1  java.util.ArrayList::ArrayList
-    10003244    0.00%        1  jdk.internal.constant.MethodTypeDescImpl.<init>
-    10003117    0.00%        1  LibGraalClassLoader_30c8681::jdk.graal.compiler.nodes.Invokable* LibGraalClassLoader_30c8681::jdk.graal.compiler.java.BytecodeParser::appendInvoke
-    10002939    0.00%        1  int org.graalvm.collections.EconomicMapImpl::getHashIndex
-    10002815    0.00%        1  JNIHandleBlock::oops_do
-    10002447    0.00%        1  LibGraalClassLoader_30c8681::jdk.graal.compiler.core.match.MatchPattern$Result* LibGraalClassLoader_30c8681::jdk.graal.compiler.core.match.MatchPattern::matchShape
-    10002081    0.00%        1  G1CodeRootSet::reset_table_scanner
-    10002025    0.00%        1  Klass::subklass
-    10001939    0.00%        1  __clock_gettime_2
-    10001809    0.00%        1  int LibGraalClassLoader_30c8681::jdk.vm.ci.hotspot.HotSpotResolvedObjectTypeImpl::layoutHelper
-    10001798    0.00%        1  MacroAssembler::object_move
-    10001736    0.00%        1  __GI___libc_malloc
-    10001713    0.00%        1  boolean LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.common.CanonicalizerPhase::gvn
-    10001573    0.00%        1  Klass::next_sibling
-    10001520    0.00%        1  [vdso]
-    10001475    0.00%        1  double jdk.internal.math.FloatingDecimal$ASCIIToBinaryBuffer::doubleValue
-    10001449    0.00%        1  LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.Node* LibGraalClassLoader_30c8681::jdk.graal.compiler.nodes.spi.Canonicalizable$Binary::canonical
-    10001266    0.00%        1  int LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.NodeIdAccessor::getNodeId
-    10001161    0.00%        1  JNIAccessMark::JNIAccessMark
-    10001151    0.00%        1  CD.benchmark
-    10001150    0.00%        1  java.lang.String::String
-    10001104    0.00%        1  char java.nio.HeapCharBuffer::get
-    10001039    0.00%        1  java.lang.StringCoding.implEncodeAsciiArray
-    10001033    0.00%        1  GCId::current
-    10001032    0.00%        1  CompLevel CompilationPolicy::common<CallPredicate>
-    10000866    0.00%        1  void LibGraalClassLoader_30c8681::jdk.graal.compiler.java.BciBlockMapping::computeBlockOrder
-    10000819    0.00%        1  MemAllocator::mem_allocate
-    10000775    0.00%        1  CodeHeap::next_block
-    10000727    0.00%        1  LibGraalClassLoader_30c8681::jdk.graal.compiler.core.common.type.Stamp* LibGraalClassLoader_30c8681::jdk.graal.compiler.core.common.type.IntegerStamp$3::foldStampImpl
-    10000671    0.00%        1  G1HeapRegionManager::is_free
-    10000628    0.00%        1  MemAllocator::Allocation::notify_allocation_jfr_sampler
-    10000614    0.00%        1  Copy::conjoint_memory_atomic
-    10000562    0.00%        1  java.util.zip.ZipCoder$UTF8ZipCoder.compare
-    10000543    0.00%        1  JfrAllocationTracer::JfrAllocationTracer
-    10000518    0.00%        1  LibGraalClassLoader_30c8681::jdk.graal.compiler.nodes.FixedNode* LibGraalClassLoader_30c8681::jdk.graal.compiler.nodes.AbstractBeginNode$BlockNodeIterator::next
-    10000515    0.00%        1  boolean LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.common.ConditionalEliminationUtil::tryProveGuardCondition
-    10000482    0.00%        1  AccessInternal::PostRuntimeDispatch<G1BarrierSet::AccessBarrier<598116ul, G1BarrierSet>, (AccessInternal::BarrierType)2, 598116ul>::oop_access_barrier
-    10000473    0.00%        1  G1AllocRegion::retire_internal
-    10000439    0.00%        1  ArrayKlass::is_array_klass_slow
-    10000417    0.00%        1  frame::interpreter_frame_bcp
-    10000417    0.00%        1  CollectedHeap::is_oop
-    10000415    0.00%        1  c2v_resolveFieldInPool
-    10000292    0.00%        1  java.lang.StringLatin1.toUpperCase
-    10000289    0.00%        1  Stub<AMD64MathStub.cos>
-    10000258    0.00%        1  methodHandle::methodHandle
-    10000239    0.00%        1  void LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.Edges::verifyUpdateValid
-    10000223    0.00%        1  Mutex::owned_by_self
-    10000192    0.00%        1  int LibGraalClassLoader_30c8681::jdk.graal.compiler.lir.alloc.lsra.Interval::intersectsAt
-    10000171    0.00%        1  HandleMark::initialize
-    10000142    0.00%        1  Handle::Handle
-    10000133    0.00%        1  ThreadStateTransition::ThreadStateTransition
-    10000124    0.00%        1  cd.Simulator.simulate
-    10000094    0.00%        1  G1AllocRegion::trace
-    10000066    0.00%        1  LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.Node* LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.NodeClass$RawEdgesIterator::next
-    10000050    0.00%        1  void LibGraalClassLoader_30c8681::jdk.graal.compiler.lir.RedundantMoveElimination$Optimization::clearValuesOfKindObject
-    10000022    0.00%        1  c2v_getResolvedJavaType0
-    10000019    0.00%        1  java_lang_String::length
-     9999948    0.00%        1  CollectedHeap::fill_with_array
-     9999889    0.00%        1  double[]* LibGraalClassLoader_30c8681::jdk.graal.compiler.nodes.ControlSplitNode::successorProbabilities
-     9999871    0.00%        1  void LibGraalClassLoader_30c8681::jdk.graal.compiler.debug.GraalError::guarantee
-     9999815    0.00%        1  void LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.common.ConditionalEliminationPhase$Instance::registerNewStamp
-     9999738    0.00%        1  HandleArea::allocate_handle
-     9999724    0.00%        1  cd.CollisionDetector$CollectCollisions.apply
-     9999474    0.00%        1  SymbolTable::do_lookup
-     9999401    0.00%        1  Rdtsc::elapsed_counter
-     9999376    0.00%        1  LockStack::verify
-     9999321    0.00%        1  int LibGraalClassLoader_30c8681::jdk.vm.ci.hotspot.HotSpotSignature::getParameterCount
-     9999009    0.00%        1  void UNSIGNED5::write_uint_grow<unsigned char*, int, CompressedWriteStream::write_int(unsigned int)::{lambda(int)#1}, UNSIGNED5::ArrayGetSet<unsigned char*, int> >
-     9998445    0.00%        1  LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.Node* LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.NodeList::set
-     9998424    0.00%        1  oopDesc::forwardee
-     9998309    0.00%        1  Dependencies::DepStream::argument
-     9998157    0.00%        1  void com.oracle.svm.core.c.function.CEntryPointSetup$LeaveEpilogue::leave
-     9998055    0.00%        1  LibGraalClassLoader_30c8681::jdk.vm.ci.code.site.Site[]* LibGraalClassLoader_30c8681::jdk.graal.compiler.hotspot.HotSpotCompiledCodeBuilder::getSortedSites
-     9997940    0.00%        1  G1PLABAllocator::G1PLABAllocator
-     9997771    0.00%        1  nmethod::oops_do
-     9997485    0.00%        1  TruncatedSeq::add
-     9995928    0.00%        1  G1ParScanThreadState::trim_queue_to_threshold
-     9995536    0.00%        1  G1HeapRegionRemSet::clear
-     9995331    0.00%        1  void LibGraalClassLoader_30c8681::jdk.graal.compiler.lir.alloc.lsra.Interval::addUsePos
-     9994124    0.00%        1  G1RootProcessor::process_vm_roots
-     9992885    0.00%        1  Klass::is_instance_klass
-     9992627    0.00%        1  void java.util.PriorityQueue::siftUpUsingComparator
-     9992314    0.00%        1  CodeCache::next_blob
-     9992284    0.00%        1  G1CollectedHeap::set_region_short_lived_locked
-     9991867    0.00%        1  G1HeapRegionType::get_trace_type
-     9991738    0.00%        1  G1PLABAllocator::waste
-     9991368    0.00%        1  LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.Node* LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.NodeClass$RawEdgesIterator::getAndAdvanceInput
-     9991327    0.00%        1  cd.Vector3D.times
-     9990945    0.00%        1  JavaThread::oops_do_no_frames
-     9989417    0.00%        1  java.lang.String* com.oracle.svm.core.util.Utf8::utf8ToString
-     9989389    0.00%        1  oopDesc::size_given_klass
-     9989082    0.00%        1  void objArrayOopDesc::oop_iterate_range<G1ScanEvacuatedObjClosure>
-     9988806    0.00%        1  G1ParScanThreadState::verify_task
-     9987990    0.00%        1  OverflowTaskQueue<ScannerTask, (MemTag)5, 131072u>::push
+ 84287908900   51.12%  8389407  my.custom.BuboAgentCompilerMarkers.Marker0
+ 18385188808   11.15%  1828336  cd.CollisionDetector.isInVoxel
+ 17353910301   10.53%  1726843  cd.RedBlackTree.treeInsert
+  9687117653    5.88%   963708  cd.RedBlackTree.put
+  3993982060    2.42%   397150  cd.CollisionDetector.recurse
+  3629046805    2.20%   360505  my.custom.BuboAgentCompilerMarkers.Marker1
+  3255996381    1.97%   324009  cd.RedBlackTree.findNode
+  2073317580    1.26%   206180  cd.Vector2D.minus
+  2040601277    1.24%   202800  cd.Vector2D.plus
+  1898961054    1.15%   189028  som.Vector.append
+  1753643752    1.06%   174501  my.custom.BuboAgentCompilerMarkers.Marker3
+  1609252788    0.98%   160142  cd.RedBlackTree.leftRotate
+  1496134539    0.91%   148831  cd.CollisionDetector$RemoveAbsentAircraft.apply
+  1479996817    0.90%   146878  my.custom.BuboAgentCompilerMarkers.Marker2
+  1473139038    0.89%   146587  cd.Vector2D.compareTo
+  1293105276    0.78%   128471  cd.CollisionDetector.putIntoMap
+  1018186876    0.62%   101303  cd.Vector2D.compareNumbers
+   990854869    0.60%    98611  cd.RedBlackTree.get
+   937071128    0.57%    93118  my.custom.BuboAgentCompilerMarkers.Marker4
+   860674029    0.52%    85650  cd.CallSign.compareTo
+   541309994    0.33%    53832  itable stub
+   386994747    0.23%    38496  G1ParScanThreadState::trim_queue_to_threshold
+   369384800    0.22%    36716  cd.Motion.findIntersection
+   361860511    0.22%    35998  cd.RedBlackTree.rightRotate
+   353316789    0.21%    35008  som.Vector.<init>
+   178709959    0.11%    17683  oop_disjoint_arraycopy
+   158094150    0.10%    15739  cd.CollisionDetector.handleNewFrame
+   133519142    0.08%    13267  java.lang.Math.sqrt
+   118076108    0.07%    11608  java.util.Arrays.copyOf
+    97349634    0.06%     9678  cd.Vector3D.minus
+    84929998    0.05%     8442  cd.Vector3D.dot
+    77922088    0.05%     7753  cd.RedBlackTree.forEach
+    73428987    0.04%     7301  void G1ScanEvacuatedObjClosure::do_oop_work<narrowOop>
+    73114636    0.04%     7265  cd.CollisionDetector.reduceCollisionSet
+    49790523    0.03%     4936  G1BarrierSetRuntime::write_ref_array_post_entry
+    43160896    0.03%     4297  java.lang.Boolean.booleanValue
+    40560139    0.02%     3652  G1HeapRegionManager::par_iterate
+    33514994    0.02%     3142  __memset_avx2_unaligned_erms
+    32183791    0.02%     3194  cd.RedBlackTree.treeMinimum
+    28505549    0.02%     1981  _raw_spin_unlock_irqrestore_[k]
+    26946950    0.02%     2682  void OopOopIterateBackwardsDispatch<G1ScanEvacuatedObjClosure>::Table::oop_oop_iterate_backwards<InstanceKlass, narrowOop>
+    26534850    0.02%     2639  cd.Vector3D.times
+    25977635    0.02%     2592  void com.oracle.svm.core.genscavenge.GreyToBlackObjRefVisitor::visitObjectReferences
+    23403169    0.01%     2320  G1ParScanThreadState::steal_and_trim_queue
+    23012974    0.01%     1848  __futex_abstimed_wait_common
+    21354629    0.01%     2127  cd.RedBlackTree$Node.successor
+    21143924    0.01%     1318  __audit_syscall_exit_[k]
+    17944180    0.01%     1780  cd.Simulator.simulate
+    17145911    0.01%     1320  G1CodeRootSet::reset_table_scanner
+    16752068    0.01%     1488  [vdso]
+    16664501    0.01%     1665  void com.oracle.svm.core.genscavenge.GreyToBlackObjectVisitor::visitObject
+    16435163    0.01%     1634  CD.benchmark
+    14760961    0.01%     1040  mem_cgroup_handle_over_high_[k]
+    14501585    0.01%     1401  do_user_addr_fault_[k]
+    14409761    0.01%     1104  void WeakProcessor::Task::work<G1STWIsAliveClosure, G1KeepAliveClosure>
+    14402903    0.01%     1365  __tls_get_addr
+    13169778    0.01%     1086  syscall_enter_from_user_mode_[k]
+    12772433    0.01%     1148  G1FromCardCache::clear
+    12093946    0.01%     1202  cd.CollisionDetector$CollectCollisions.apply
+    12015584    0.01%      852  blkcg_maybe_throttle_current_[k]
+    11404173    0.01%      800  exit_to_user_mode_loop_[k]
+    10726034    0.01%     1064  G1BarrierSet::write_region
+    10536399    0.01%     1048  __memcpy_avx_unaligned_erms
+     9775490    0.01%      981  void com.oracle.svm.core.UnmanagedMemoryUtil::copyLongsForward
+     9710514    0.01%      972  void com.oracle.svm.core.graal.jdk.SubstrateArraycopySnippets::doArraycopy
+     9475415    0.01%      619  __get_user_8_[k]
+     9343831    0.01%      937  java.lang.AbstractStringBuilder* java.lang.AbstractStringBuilder::append
+     8833598    0.01%      881  int LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.NodeIdAccessor::getNodeId
+     8827360    0.01%      875  java.lang.System.arraycopy
+     8574030    0.01%      526  syscall_exit_work_[k]
+     8530481    0.01%      757  G1ParCopyClosure<(G1Barrier)0, false>::do_oop
+     8334841    0.01%      608  G1ConcurrentMark::clear_statistics
+     8007071    0.00%      782  SpinPause
+     7740249    0.00%      772  void java.util.ArrayList::add
+     7622352    0.00%      656  G1HeapRegionClaimer::claim_region
+     7502732    0.00%      647  __new_sem_wait_slow64.constprop.0
+     7459255    0.00%      738  Stub<AMD64MathStub.sin>
+     7446144    0.00%      744  int org.graalvm.collections.EconomicMapImpl::getHashIndex
+     7435424    0.00%      741  void LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.iterators.PredicatedProxyNodeIterator::forward
+     7237933    0.00%      721  void LibGraalClassLoader_30c8681::jdk.graal.compiler.lir.LIRIntrospection::visitEach
+     6730131    0.00%      671  void sun.security.provider.SHA2::implCompress0
+     6613491    0.00%      649  __GI___libc_malloc
+     6016915    0.00%      617  ConstantPool::name_and_type_ref_index_at
+     5992191    0.00%      598  int org.graalvm.collections.EconomicMapImpl::findHash
+     5955065    0.00%      582  MemAllocator::mem_allocate_inside_tlab_slow
+     5864409    0.00%      526  WorkerThread::run
+     5662582    0.00%      498  frame::oops_interpreted_do
+     5652152    0.00%      570  void com.oracle.svm.core.UnmanagedMemoryUtil::copyForward
+     5634734    0.00%      494  __clock_gettime_2
+     5609607    0.00%      559  LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.Node* LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.NodeClass$RawEdgesIterator::getAndAdvanceInput
+     5414103    0.00%      539  my.custom.BuboAgentCompilerMarkers.Marker5
+     5317617    0.00%      529  cd.Vector3D.plus
+     5243726    0.00%      518  Stub<AMD64MathStub.cos>
+     4966884    0.00%      485  ObjAllocator::initialize
+     4961473    0.00%      496  void LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.NodeMap::set
+     4959732    0.00%      495  void LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.NodeUsageIterator::advance
+     4891082    0.00%      488  __vfprintf_internal
+     4866716    0.00%      296  void QuickSort::sort<unsigned int, int (*)(unsigned int, unsigned int)>
+     4834375    0.00%      480  cd.CollisionDetector.voxelHash
+     4810712    0.00%      479  boolean LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.common.CanonicalizerPhase::tryCanonicalize
+     4764219    0.00%      475  java.lang.Object* java.util.ArrayList$Itr::next
+     4763808    0.00%      478  void com.oracle.svm.core.c.function.CEntryPointSetup$LeaveEpilogue::leave
+     4657953    0.00%      466  G1CodeRootSet::nmethods_do
+     4592729    0.00%      449  pthread_mutex_lock@@GLIBC_2.2.5
+     4590479    0.00%      395  futex_wake_[k]
+     4576398    0.00%      455  LibGraalClassLoader_30c8681::jdk.graal.compiler.nodes.FixedNode* LibGraalClassLoader_30c8681::jdk.graal.compiler.nodes.AbstractBeginNode$BlockNodeIterator::next
+     4495519    0.00%      448  java.lang.Object* LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.NodeMap::get
+     4461847    0.00%      450  java.lang.Object* com.oracle.svm.core.graal.jdk.SubstrateObjectCloneSnippets::doClone
+     4460285    0.00%      459  _int_malloc
+     4429960    0.00%      441  LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.iterators.NodeIterable* LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.Node::inputs
+     4426598    0.00%      442  java.lang.Object* org.graalvm.collections.EconomicMapImpl::put
+     4420067    0.00%      443  void com.oracle.svm.core.JavaMemoryUtil::copyPrimitiveArrayForward
+     4382762    0.00%      429  G1RegionsOnNodes::add
+     4250555    0.00%      424  LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.Node* LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.NodeClass$RawEdgesIterator::forward
+     4231418    0.00%      390  G1RebuildFreeListTask::work
+     4229476    0.00%      389  TruncatedSeq::add
+     4187299    0.00%      413  SharedRuntime::on_slowpath_allocation_exit
+     4185003    0.00%      418  void LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.NodeWorkList$QueueConsumingIterator::dropDeleted
+     4023008    0.00%      396  G1CollectedHeap::fill_with_dummy_object
+     4008605    0.00%      320  futex_q_lock_[k]
+     3970429    0.00%      397  int org.graalvm.collections.EconomicMapImpl::findLinear
+     3942110    0.00%      389  ___pthread_mutex_trylock
+     3931147    0.00%      385  G1HeapRegionManager::allocate_free_region
+     3924761    0.00%      382  ThreadLocalAllocBuffer::fill
+     3921621    0.00%      391  boolean LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.common.CanonicalizerPhase::processNode
+     3915408    0.00%      361  clear_page_erms_[k]
+     3909859    0.00%      391  cd.CollisionDetector.drawMotionOnVoxelMap
+     3899327    0.00%      385  JVMCIRuntime::new_instance_or_null
+     3899060    0.00%      280  CodeCache::find_blob
+     3877474    0.00%      310  __pthread_disable_asynccancel
+     3829137    0.00%      300  JNIHandleBlock::oops_do
+     3771958    0.00%      302  G1RemSet::prepare_region_for_scan
+     3755412    0.00%      254  G1MergeHeapRootsTask::G1ClearBitmapClosure::do_heap_region
+     3729365    0.00%      368  G1Allocator::unsafe_max_tlab_alloc
+     3726887    0.00%      350  Rdtsc::elapsed_counter
+     3686500    0.00%      367  LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.Node* LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.Graph::findDuplicate
+     3669712    0.00%      364  G1CollectedHeap::allocate_new_tlab
+     3662415    0.00%      365  boolean java.util.RegularEnumSet::contains
+     3593263    0.00%      351  ObjArrayAllocator::initialize
+     3584135    0.00%      357  boolean LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.NodeBitMap::isMarked
+     3555484    0.00%      309  __list_del_entry_valid_[k]
+     3541072    0.00%      353  boolean org.graalvm.collections.EconomicMapImpl::compareKeys
+     3448781    0.00%      344  java.lang.Object* java.util.ArrayList::get
+     3439239    0.00%      346  java.lang.String* com.oracle.svm.core.util.Utf8::utf8ToString
+     3403255    0.00%      333  MemAllocator::allocate
+     3392059    0.00%      338  void LibGraalClassLoader_30c8681::jdk.graal.compiler.core.common.util.CompilationAlarm::checkProgress
+     3272967    0.00%      265  G1DirtyCardQueueSet::concatenate_log_and_stats
+     3248855    0.00%      271  FreeCSetClosure::do_heap_region
+     3243513    0.00%      324  void LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.common.util.EconomicSetNodeEventListener::changed
+     3242430    0.00%      321  InstanceKlass::allocate_objArray
+     3222612    0.00%      321  java.lang.Object* LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.Node::getNodeInfo
+     3217211    0.00%      261  plist_add_[k]
+     3137153    0.00%      249  futex_wake_mark_[k]
+     3133330    0.00%      317  ClassLoaderDataGraph::roots_cld_do
+     3123898    0.00%      311  HandleMark::initialize
+     3111970    0.00%      311  LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.schedule.SchedulePhase$Instance$MicroBlock* LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.schedule.SchedulePhase$Instance::processInputs
+     3108335    0.00%      277  native_queued_spin_lock_slowpath_[k]
+     3084721    0.00%      221  JavaThread::oops_do_no_frames
+     3070948    0.00%      307  int org.graalvm.collections.EconomicMapImpl::getHashArray
+     2988960    0.00%      235  __x64_sys_futex_[k]
+     2981925    0.00%      274  os::elapsed_counter
+     2981256    0.00%      297  LibGraalClassLoader_30c8681::jdk.vm.ci.hotspot.HotSpotJVMCIRuntime* LibGraalClassLoader_30c8681::jdk.vm.ci.hotspot.HotSpotJVMCIRuntime::runtime
+     2978094    0.00%      269  Method::bcp_from
+     2959971    0.00%      293  ClassLoaderData::holder
+     2950990    0.00%      276  memchr_[k]
+     2913215    0.00%      291  int org.graalvm.collections.EconomicMapImpl::getHashTableSize
+     2912767    0.00%      290  void LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.schedule.SchedulePhase$Instance::scheduleEarliestIterative
+     2907285    0.00%      245  G1HeapRegion::hr_clear
+     2886120    0.00%      283  G1CollectionSet::add_eden_region
+     2871658    0.00%      284  AccessInternal::PostRuntimeDispatch<G1BarrierSet::AccessBarrier<598116ul, G1BarrierSet>, (AccessInternal::BarrierType)2, 598116ul>::oop_access_barrier
+     2864520    0.00%      286  java.lang.Object* org.graalvm.collections.EconomicMapImpl::get
+     2854069    0.00%      285  void java.util.ArrayDeque::addLast
+     2846778    0.00%      278  __GI___pthread_mutex_unlock_usercnt
+     2845935    0.00%      222  schedule_debug.constprop.0_[k]
+     2820868    0.00%      279  G1HeapRegion::fill_with_dummy_object
+     2816731    0.00%      282  org.graalvm.nativeimage.ObjectHandle com.oracle.svm.core.handles.ThreadLocalHandles::tryCreateNonNull
+     2811411    0.00%      281  boolean com.oracle.svm.core.code.IsolateEnterStub::JNIFunctions_ExceptionCheck_wwAepBoMjPEWDN8NR0UL5D
+     2749718    0.00%      253  G1GCPhaseTimes::record_or_add_thread_work_item
+     2704577    0.00%      268  java.lang.Math.min
+     2700303    0.00%      271  nmethod::oops_do
+     2688862    0.00%      258  _int_free
+     2651725    0.00%      260  ObjectSampler::is_created
+     2631304    0.00%      263  void org.graalvm.collections.EconomicMapImpl::putHashEntry
+     2611114    0.00%      260  _IO_default_xsputn
+     2602472    0.00%      198  __futex_wait_[k]
+     2600104    0.00%      258  my.custom.BuboAgentCompilerMarkers.Marker6
+     2587876    0.00%      259  void LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.TypedGraphNodeIterator::forward
+     2584014    0.00%      258  void LibGraalClassLoader_30c8681::jdk.graal.compiler.phases.schedule.SchedulePhase$Instance::sortNodesLatestWithinBlock
+     2581713    0.00%      211  do_futex_[k]
+     2573026    0.00%      257  int org.graalvm.collections.EconomicMapImpl::find
+     2567960    0.00%      254  oop_arraycopy
+     2541635    0.00%      221  G1BatchedTask::work
+     2536450    0.00%      271  __strlen_avx2
+     2531210    0.00%      250  G1CardTable::g1_mark_as_young
+     2470379    0.00%      202  CodeHeap::find_blob
+     2454603    0.00%      231  ThreadLocalAllocBuffer::retire
+     2418160    0.00%      240  my.custom.BuboAgentCompilerMarkers.Marker7
+     2402742    0.00%      215  G1CollectedHeap::par_iterate_regions_array
+     2392840    0.00%      239  void com.oracle.svm.core.genscavenge.remset.AlignedChunkRememberedSet::walkObjects
+     2387003    0.00%      238  void LibGraalClassLoader_30c8681::jdk.graal.compiler.graph.Graph$NodeEventListener::event

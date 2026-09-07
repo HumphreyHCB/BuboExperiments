@@ -1,6 +1,9 @@
 benchmark,suite,mode,comp_id,loop_id,method,slow_run_share_pct,vtune_pct,async_pct,jfr_pct
-Json,AWFY,WithoutProbe,574,0,...,22.119732,,,117.61565836298932
-Json,AWFY,WithoutProbe,598,0,...,5.480195,,,146.34146341463415
-Json,AWFY,WithoutProbe,584,0,...,4.847169,,,145.87155963302752
-Json,AWFY,WithoutProbe,143,0,json.JsonPureStringParser.readString,4.766252,110.48766710600644,104.76190476190477,
-Json,AWFY,WithoutProbe,167,0,json.JsonPureStringParser.readValue,2.17774,87.68011527377521,154.96183206106872,
+Json,AWFY,WithoutProbe,143,0,json.JsonPureStringParser.readString,28.082919,98.58676207513416,90.80733386496996,
+Json,AWFY,WithoutProbe,574,0,...,21.568627,,,94.54545454545455
+Json,AWFY,WithoutProbe,167,0,json.JsonPureStringParser.readValue,10.827251,86.15274803711621,132.77826798088924,
+Json,AWFY,WithoutProbe,154,0,json.JsonPureStringParser.readValue,8.975449,106.36451301832206,132.31744839066982,
+Json,AWFY,WithoutProbe,598,0,...,5.314275,,,108.63309352517985
+Json,AWFY,WithoutProbe,584,0,...,4.434671,,,128.30188679245282
+Json,AWFY,WithoutProbe,143,1,json.JsonPureStringParser.readString,2.208063,122.9129662522203,128.92688495667065,
+Json,AWFY,WithoutProbe,157,0,json.JsonPureStringParser.readValue,2.18957,111.64658634538154,208.7406048202124,

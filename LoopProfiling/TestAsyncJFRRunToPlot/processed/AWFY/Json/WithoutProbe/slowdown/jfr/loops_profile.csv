@@ -1,68 +1,66 @@
 benchmark,suite,mode,tag,profiler,method,comp_id,loop_id,samples,total_samples,runtime_share_pct,notes
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.String.equals(Object),,,1396,5529,25.248689,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,574,0,1223,5529,22.119732,
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.StringLatin1.toBytes(char) line: 753,,,349,5529,6.312172,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.read(),,,313,5529,5.661060,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,598,0,303,5529,5.480195,
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,584,0,268,5529,4.847169,
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.String.valueOf(char) line: 4627,,,201,5529,3.635377,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.readValue(),,,128,5529,2.315066,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,584,2,82,5529,1.483089,
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.endCapture(),,,80,5529,1.446916,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,573,0,77,5529,1.392657,
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.isWhiteSpace(),,,72,5529,1.302225,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.isDigit(),,,66,5529,1.193706,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.readDigit(),,,62,5529,1.121360,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,587,0,61,5529,1.103274,
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"jdk.internal.util.Preconditions.checkIndex(int, int, BiFunction)",,,53,5529,0.958582,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.readStringInternal(),,,53,5529,0.958582,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.AbstractStringBuilder.<init>(int) line: 101,,,52,5529,0.940496,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.readArray(),,,49,5529,0.886236,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.StringLatin1.hashCode(byte[]) line: 195,,,45,5529,0.813890,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.readChar(String),,,40,5529,0.723458,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.StringBuilder.toString() line: 478,,,39,5529,0.705372,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"java.lang.StringLatin1.charAt(byte[], int) line: 46",,,32,5529,0.578767,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.readString(),,,32,5529,0.578767,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.String.coder() line: 4885,,,31,5529,0.560680,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"json.JsonPureStringParser.subStringFromTo(int, int)",,,31,5529,0.560680,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.Object.clone(),,,30,5529,0.542594,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.String.hashCode() line: 2432,,,27,5529,0.488334,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.String.isLatin1() line: 4893,,,24,5529,0.434075,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"jdk.internal.util.ArraysSupport.hashCodeOfUnsigned(byte[], int, int, int) line: 273",,,23,5529,0.415988,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.String.hashCode() line: 2440,,,22,5529,0.397902,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,som.Vector.<init>(int),,,22,5529,0.397902,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.String.hashCode() line: 2437,,,20,5529,0.361729,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.startCapture(),,,20,5529,0.361729,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.readObject(),,,19,5529,0.343643,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonArray.<init>(),,,16,5529,0.289383,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,598,5,15,5529,0.271297,
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.AbstractStringBuilder.append(char) line: 901,,,15,5529,0.271297,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.String.hashCode() line: 2431,,,14,5529,0.253210,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.skipWhiteSpace(),,,14,5529,0.253210,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,598,4,13,5529,0.235124,
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.readNumber(),,,13,5529,0.235124,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,598,1,12,5529,0.217037,
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"jdk.internal.util.ArraysSupport.hashCodeOfUnsigned(byte[], int, int, int) line: 275",,,9,5529,0.162778,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.String.length() line: 1583,,,8,5529,0.144692,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonObject.<init>(),,,8,5529,0.144692,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.readName(),,,8,5529,0.144692,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,573,1,6,5529,0.108519,
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"java.util.Arrays.copyOf(Object[], int) line: 3478",,,4,5529,0.072346,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,598,3,3,5529,0.054259,
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonObject$HashIndexTable.<init>(),,,3,5529,0.054259,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.readNull(),,,3,5529,0.054259,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.readRequiredChar(String),,,3,5529,0.054259,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.String.hashCode() line: 2434,,,2,5529,0.036173,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"json.JsonObject$HashIndexTable.add(String, int)",,,2,5529,0.036173,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,som.Vector.append(Object),,,2,5529,0.036173,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,598,2,1,5529,0.018086,
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"java.io.FileOutputStream.writeBytes(byte[], int, int, boolean)",,,1,5529,0.018086,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.Math.round(float) line: 787,,,1,5529,0.018086,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.invoke.DirectMethodHandle.internalMemberName(Object) line: 326,,,1,5529,0.018086,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"java.nio.CharBuffer.<init>(int, int, int, int, char[], int, MemorySegment) line: 323",,,1,5529,0.018086,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,jdk.internal.util.ReferencedKeyMap.getNoCheckStale(Object) line: 209,,,1,5529,0.018086,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,jdk.jfr.internal.JDKEvents.emitInitialSecurityProperties() line: 233,,,1,5529,0.018086,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"jdk.jfr.internal.JVM.emitEvent(long, long, long)",,,1,5529,0.018086,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,jdk.jfr.internal.periodic.PeriodicEvents.doPeriodic() line: 117,,,1,5529,0.018086,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonObject$HashIndexTable.stringHash(String),,,1,5529,0.018086,no_marker
-Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.<init>(String),,,1,5529,0.018086,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.String.equals(Object),,,1497,5457,27.432655,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,574,0,1177,5457,21.568627,
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.StringLatin1.toBytes(char) line: 753,,,341,5457,6.248855,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.read(),,,323,5457,5.919003,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,598,0,290,5457,5.314275,
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,584,0,242,5457,4.434671,
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.String.valueOf(char) line: 4627,,,204,5457,3.738318,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.readValue(),,,99,5457,1.814184,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.endCapture(),,,77,5457,1.411032,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.isWhiteSpace(),,,74,5457,1.356056,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,584,2,72,5457,1.319406,
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,573,0,69,5457,1.264431,
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.isDigit(),,,67,5457,1.227781,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.readStringInternal(),,,63,5457,1.154480,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.StringLatin1.hashCode(byte[]) line: 195,,,53,5457,0.971230,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,587,0,48,5457,0.879604,
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.StringBuilder.toString() line: 478,,,46,5457,0.842954,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.AbstractStringBuilder.<init>(int) line: 101,,,45,5457,0.824629,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.String.hashCode() line: 2432,,,39,5457,0.714678,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.readDigit(),,,39,5457,0.714678,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.Object.clone(),,,36,5457,0.659703,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"jdk.internal.util.Preconditions.checkIndex(int, int, BiFunction)",,,36,5457,0.659703,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.readChar(String),,,34,5457,0.623053,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.String.coder() line: 4885,,,33,5457,0.604728,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.readArray(),,,33,5457,0.604728,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.String.isLatin1() line: 4893,,,27,5457,0.494777,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,som.Vector.<init>(int),,,27,5457,0.494777,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.startCapture(),,,26,5457,0.476452,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.readString(),,,25,5457,0.458127,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.String.hashCode() line: 2440,,,23,5457,0.421477,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"java.lang.StringLatin1.charAt(byte[], int) line: 46",,,22,5457,0.403152,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonArray.<init>(),,,22,5457,0.403152,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.String.hashCode() line: 2431,,,21,5457,0.384827,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"jdk.internal.util.ArraysSupport.hashCodeOfUnsigned(byte[], int, int, int) line: 273",,,21,5457,0.384827,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"json.JsonPureStringParser.subStringFromTo(int, int)",,,19,5457,0.348177,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.AbstractStringBuilder.append(char) line: 901,,,17,5457,0.311526,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.String.hashCode() line: 2437,,,16,5457,0.293201,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,598,5,14,5457,0.256551,
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.readName(),,,13,5457,0.238226,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.readObject(),,,13,5457,0.238226,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.skipWhiteSpace(),,,12,5457,0.219901,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,598,4,11,5457,0.201576,
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.readNumber(),,,11,5457,0.201576,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonObject$HashIndexTable.<init>(),,,10,5457,0.183251,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,573,1,8,5457,0.146601,
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,598,1,8,5457,0.146601,
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"jdk.internal.util.ArraysSupport.hashCodeOfUnsigned(byte[], int, int, int) line: 275",,,8,5457,0.146601,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.readRequiredChar(String),,,8,5457,0.146601,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.String.length() line: 1583,,,7,5457,0.128276,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.StringBuilder.toString() line: 474,,,6,5457,0.109951,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonObject.<init>(),,,6,5457,0.109951,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.readNull(),,,4,5457,0.073300,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,som.Vector.append(Object),,,3,5457,0.054975,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,598,2,1,5457,0.018325,
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,...,598,3,1,5457,0.018325,
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,Benchmark.innerBenchmarkLoop(int),,,1,5457,0.018325,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"java.io.BufferedWriter.write(String, int, int) line: 273",,,1,5457,0.018325,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.String.valueOf(Object) line: 4530,,,1,5457,0.018325,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"java.lang.StringLatin1.replace(byte[], char, char) line: 308",,,1,5457,0.018325,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,java.lang.invoke.VarHandle.accessModeType(int) line: 2118,,,1,5457,0.018325,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"java.nio.charset.CharsetEncoder.encode(CharBuffer, ByteBuffer, boolean) line: 592",,,1,5457,0.018325,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,jdk.internal.util.DecimalDigits.stringSize(long) line: 128,,,1,5457,0.018325,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,"jdk.jfr.internal.JVM.emitEvent(long, long, long)",,,1,5457,0.018325,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,jdk.jfr.internal.event.EventWriter.putUncheckedLong(long) line: 318,,,1,5457,0.018325,no_marker
+Json,AWFY,WithoutProbe,AUTO_PIPELINE,jfr,json.JsonPureStringParser.readTrue(),,,1,5457,0.018325,no_marker
