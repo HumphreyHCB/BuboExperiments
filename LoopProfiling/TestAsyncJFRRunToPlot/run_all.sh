@@ -71,29 +71,29 @@ run_one() {
   esac
 }
 
-# if run_one "cfg"; then
-#   echo "[STEP 0] CFG stage into rawdata/cfg/"
-#   BENCHMARK="${BENCHMARK}" SUITE="${SUITE}" MODE="${MODE}" ITER="${ITER}" TAG="${TAG}" \
-#     "${ROOT_DIR}/scripts/run_cfg.sh"
-# fi
+if run_one "cfg"; then
+  echo "[STEP 0] CFG stage into rawdata/cfg/"
+  BENCHMARK="${BENCHMARK}" SUITE="${SUITE}" MODE="${MODE}" ITER="${ITER}" TAG="${TAG}" \
+    "${ROOT_DIR}/scripts/run_cfg.sh"
+fi
 
-# if run_one "vtune"; then
-#   echo "[STEP 0.5] VTune slowdown-blocks diff into rawdata/vtune/"
-#   BENCHMARK="${BENCHMARK}" SUITE="${SUITE}" MODE="${MODE}" ITER="${ITER}" TAG="${TAG}" \
-#     "${ROOT_DIR}/scripts/run_vtune_slowdown_blocks.sh"
-# fi
+if run_one "vtune"; then
+  echo "[STEP 0.5] VTune slowdown-blocks diff into rawdata/vtune/"
+  BENCHMARK="${BENCHMARK}" SUITE="${SUITE}" MODE="${MODE}" ITER="${ITER}" TAG="${TAG}" \
+    "${ROOT_DIR}/scripts/run_vtune_slowdown_blocks.sh"
+fi
 
-# if run_one "async"; then
-#   echo "[STEP 1] async-profiler stage into rawdata/async/"
-#   BENCHMARK="${BENCHMARK}" SUITE="${SUITE}" MODE="${MODE}" ITER="${ITER}" TAG="${TAG}" \
-#     "${ROOT_DIR}/scripts/run_async.sh"
-# fi
+if run_one "async"; then
+  echo "[STEP 1] async-profiler stage into rawdata/async/"
+  BENCHMARK="${BENCHMARK}" SUITE="${SUITE}" MODE="${MODE}" ITER="${ITER}" TAG="${TAG}" \
+    "${ROOT_DIR}/scripts/run_async.sh"
+fi
 
-# if run_one "jfr"; then
-#   echo "[STEP 2] JFR stage into rawdata/jfr/"
-#   BENCHMARK="${BENCHMARK}" SUITE="${SUITE}" MODE="${MODE}" ITER="${ITER}" TAG="${TAG}" \
-#     "${ROOT_DIR}/scripts/run_jfr.sh"
-# fi
+if run_one "jfr"; then
+  echo "[STEP 2] JFR stage into rawdata/jfr/"
+  BENCHMARK="${BENCHMARK}" SUITE="${SUITE}" MODE="${MODE}" ITER="${ITER}" TAG="${TAG}" \
+    "${ROOT_DIR}/scripts/run_jfr.sh"
+fi
 
 
 BUILD_VTUNE="${ROOT_DIR}/scripts/build_total_pct_slowdown_per_loop.py"
@@ -103,20 +103,20 @@ SLOWDOWN_TXT="${ROOT_DIR}/rawdata/vtune/${SUITE}/${BENCHMARK}/${MODE}/${TAG}/slo
 
 MARKERPHASE_JSON="/home/hb478/repos/GTSlowdownSchedular/FinalBuboTests/${MODE}/${SUITE}/${BENCHMARK}/MarkerPhaseInfo.json"
 
-# if run_one "vtune"; then
-#   echo "[STEP 3] Building per loop totals into: ${PROCESSED_DIR}"
-#   args=( "${PY}" "${BUILD_VTUNE}"
-#     --debug-out "${DEBUG_OUT}"
-#     --slowdown-txt "${SLOWDOWN_TXT}"
-#     --block-id-is-vtune
-#     --markerphase-json "${MARKERPHASE_JSON}"
-#     --processed-dir "${PROCESSED_DIR}"
-#     --min-normal 1e-9
-#   )
+if run_one "vtune"; then
+  echo "[STEP 3] Building per loop totals into: ${PROCESSED_DIR}"
+  args=( "${PY}" "${BUILD_VTUNE}"
+    --debug-out "${DEBUG_OUT}"
+    --slowdown-txt "${SLOWDOWN_TXT}"
+    --block-id-is-vtune
+    --markerphase-json "${MARKERPHASE_JSON}"
+    --processed-dir "${PROCESSED_DIR}"
+    --min-normal 1e-9
+  )
 
 
-#   "${args[@]}"
-# fi
+  "${args[@]}"
+fi
 
 echo "[STEP 3] Converting async and jfr dumps into CSVs under processed/"
 
