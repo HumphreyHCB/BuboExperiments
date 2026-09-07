@@ -74,10 +74,10 @@ def main():
 
     rows = []
     common_benchmarks_copy = common_benchmarks.copy()
-    for b in common_benchmarks:
-        if b == "Permute":
-            common_benchmarks_copy.remove(b)
-        # if b not in HIGHLIGHT:
+    #for b in common_benchmarks:
+        #if b == "Permute":
+        #    common_benchmarks_copy.remove(b)
+        #if b not in HIGHLIGHT:
         #     common_benchmarks_copy.remove(b)
     common_benchmarks = common_benchmarks_copy
     for b in common_benchmarks:
@@ -114,6 +114,17 @@ def main():
     fig, ax = plt.subplots(figsize=(6, 4), )
 
     ax.bar(range(len(benchmarks)), overhead_percent, color=colors)
+
+    bars = ax.bar(range(len(benchmarks)), overhead_percent, color=colors)
+
+    labels = [f"{pct:.0f}" for pct in overhead_percent]
+    ax.bar_label(
+        bars,
+        labels=labels,
+        padding=2,
+    )
+    ax.set_ylim(0, max(overhead_percent) * 1.1)
+
     ax.set_xticks(range(len(benchmarks)))
     ax.set_xticklabels(benchmarks, rotation=45, ha="right")
 
