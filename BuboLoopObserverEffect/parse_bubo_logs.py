@@ -539,6 +539,10 @@ def plot_boxplot_weighted_abs_change(compare_rows: List[dict], out_dir: Path) ->
         labels=benchmarks,
         showfliers=False,
         patch_artist=True,  # enables fill colours
+        medianprops={
+        "color": "orange",
+        "linewidth": 2.5,
+        },
     )
 
     # Give each box a distinct colour (Matplotlib default colour cycle)
