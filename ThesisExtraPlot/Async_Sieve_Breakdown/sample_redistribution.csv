@@ -1,0 +1,161 @@
+method,comp_id,loop_id,notes,no_samples,slow_samples,expected_samples_from_total_scaling,sample_excess_deficit,pct_excess_deficit_of_slowdown_total,observed_pct_change,median_pct_slowdown,expected_samples_from_vtune,sample_excess_deficit_vs_vtune,label
+Run.measure,141,3,,4943951.0,13539556.0,11369444.34187686,2170111.6581231393,7.970393890640655,173.8610475710621,111.08400586940574,10435889.819020543,3103666.1809794568,"Run.measure
+comp 141, loop 3"
+Run.measure,141,2,,4275380.0,10377826.0,9831953.219272096,545872.7807279043,2.004883509240073,142.73458733492694,103.45671937273696,8698547.88871812,1679278.1112818792,"Run.measure
+comp 141, loop 2"
+Benchmark.innerBenchmarkLoop,,,no_marker,453.0,5393.0,1041.7494604760884,4351.250539523911,0.015981288606533216,1090.5077262693158,,,,"Benchmark.innerBenchmarkLoop
+no marker"
+ObjectSynchronizer::is_async_deflation_needed,,,no_marker,0.0,183.0,0.0,183.0,0.0006721230571374014,,,,,"ObjectSynchronizer::is_async_deflation_needed
+no marker"
+G1CollectedHeap::fill_with_dummy_object,,,no_marker,0.0,110.0,0.0,110.0,0.00040400839500062387,,,,,"G1CollectedHeap::fill_with_dummy_object
+no marker"
+G1HeapRegionRemSet::clear_fcc,,,no_marker,0.0,94.0,0.0,94.0,0.00034524353754598766,,,,,"G1HeapRegionRemSet::clear_fcc
+no marker"
+plist_add_[k],,,no_marker,0.0,76.0,0.0,76.0,0.0002791330729095219,,,,,"plist_add_[k]
+no marker"
+FreeCSetClosure::do_heap_region,,,no_marker,0.0,73.0,0.0,73.0,0.0002681146621367776,,,,,"FreeCSetClosure::do_heap_region
+no marker"
+__pthread_disable_asynccancel,,,no_marker,0.0,57.0,0.0,57.0,0.00020934980468214143,,,,,"__pthread_disable_asynccancel
+no marker"
+ThreadLocalAllocBuffer::fill,,,no_marker,92.0,117.0,211.56942685165595,-94.56942685165595,-0.0003473349305315129,27.173913043478258,,,,"ThreadLocalAllocBuffer::fill
+no marker"
+Method::bcp_from,,,no_marker,80.0,86.0,183.97341465361387,-97.97341465361387,-0.000359837109153974,7.5,,,,"Method::bcp_from
+no marker"
+syscall_enter_from_user_mode_[k],,,no_marker,89.0,102.0,204.67042380214542,-102.67042380214542,-0.00037708830122126015,14.606741573033707,,,,"syscall_enter_from_user_mode_[k]
+no marker"
+frame::oops_interpreted_do,,,no_marker,118.0,159.0,271.36078661408044,-112.36078661408044,-0.0004126791005542019,34.74576271186441,,,,"frame::oops_interpreted_do
+no marker"
+G1CollectedHeap::prepare_for_mutator_after_young_collection,,,no_marker,49.0,0.0,112.68371647533849,-112.68371647533849,-0.00041386515850824415,-100.0,,,,"G1CollectedHeap::prepare_for_mutator_after_young_collection
+no marker"
+G1MergeHeapRootsTask::G1ClearBitmapClosure::do_heap_region,,,no_marker,77.0,63.0,177.07441160410335,-114.07441160410335,-0.0004189729085710394,-18.181818181818183,,,,"G1MergeHeapRootsTask::G1ClearBitmapClosure::do_heap_region
+no marker"
+syscall_exit_work_[k],,,no_marker,86.0,79.0,197.7714207526349,-118.7714207526349,-0.00043622410063832556,-8.13953488372093,,,,"syscall_exit_work_[k]
+no marker"
+void sun.security.provider.SHA2::implCompress0,,,no_marker,103.0,116.0,236.86577136652784,-120.86577136652784,-0.00044391623909366607,12.62135922330097,,,,"void sun.security.provider.SHA2::implCompress0
+no marker"
+__get_user_8_[k],,,no_marker,160.0,245.0,367.94682930722774,-122.94682930722774,-0.0004515595561711704,53.125,,,,"__get_user_8_[k]
+no marker"
+java.lang.String* com.oracle.svm.core.util.Utf8::utf8ToString,,,no_marker,94.0,89.0,216.1687622179963,-127.16876221799629,-0.0004670658865264423,-5.319148936170213,,,,"java.lang.String* com.oracle.svm.core.util.Utf8::utf8ToString
+no marker"
+java.lang.AbstractStringBuilder* java.lang.AbstractStringBuilder::append,,,no_marker,102.0,107.0,234.56610368335768,-127.56610368335768,-0.000468525243687241,4.901960784313726,,,,"java.lang.AbstractStringBuilder* java.lang.AbstractStringBuilder::append
+no marker"
+_raw_spin_unlock_irqrestore_[k],,,no_marker,105.0,107.0,241.46510673286818,-134.46510673286818,-0.000493863926861215,1.9047619047619049,,,,"_raw_spin_unlock_irqrestore_[k]
+no marker"
+TruncatedSeq::add,,,no_marker,104.0,97.0,239.16543904969802,-142.16543904969802,-0.0005221457350457047,-6.730769230769231,,,,"TruncatedSeq::add
+no marker"
+G1RebuildFreeListTask::work,,,no_marker,103.0,90.0,236.86577136652784,-146.86577136652784,-0.0005394091324574499,-12.62135922330097,,,,"G1RebuildFreeListTask::work
+no marker"
+__new_sem_wait_slow64.constprop.0,,,no_marker,134.0,159.0,308.1554695448032,-149.15546954480322,-0.0005478187441487307,18.65671641791045,,,,"__new_sem_wait_slow64.constprop.0
+no marker"
+ObjArrayAllocator::initialize,,,no_marker,130.0,139.0,298.95679881212254,-159.95679881212254,-0.0005874899050683939,6.923076923076923,,,,"ObjArrayAllocator::initialize
+no marker"
+__audit_syscall_exit_[k],,,no_marker,251.0,411.0,577.2165884757135,-166.21658847571348,-0.0006104808830232017,63.745019920318725,,,,"__audit_syscall_exit_[k]
+no marker"
+__tls_get_addr,,,no_marker,125.0,116.0,287.4584603962717,-171.45846039627168,-0.0006297332490361431,-7.199999999999999,,,,"__tls_get_addr
+no marker"
+SharedRuntime::on_slowpath_allocation_exit,,,no_marker,140.0,149.0,321.9534756438243,-172.95347564382428,-0.0006352241464058266,6.428571428571428,,,,"SharedRuntime::on_slowpath_allocation_exit
+no marker"
+[vdso],,,no_marker,78.0,0.0,179.3740792872735,-179.3740792872735,-0.0006588057625233273,-100.0,,,,"[vdso]
+no marker"
+Sieve.benchmark,,,no_marker,203.0,286.0,466.8325396835452,-180.83253968354518,-0.0006641624011039609,40.88669950738916,,,,"Sieve.benchmark
+no marker"
+blkcg_maybe_throttle_current_[k],,,no_marker,156.0,175.0,358.748158574547,-183.748158574547,-0.0006748708966365714,12.179487179487179,,,,"blkcg_maybe_throttle_current_[k]
+no marker"
+void com.oracle.svm.core.genscavenge.GreyToBlackObjectVisitor::visitObject,,,no_marker,140.0,138.0,321.9534756438243,-183.95347564382428,-0.000675624985905889,-1.4285714285714286,,,,"void com.oracle.svm.core.genscavenge.GreyToBlackObjectVisitor::visitObject
+no marker"
+TypeArrayKlass::allocate_common,,,no_marker,191.0,249.0,439.2365274855031,-190.23652748550307,-0.0006987014012719106,30.36649214659686,,,,"TypeArrayKlass::allocate_common
+no marker"
+G1CodeRootSet::nmethods_do,,,no_marker,145.0,140.0,333.45181405967514,-193.45181405967514,-0.0007105105173473498,-3.4482758620689653,,,,"G1CodeRootSet::nmethods_do
+no marker"
+ClassLoaderDataGraph::roots_cld_do,,,no_marker,86.0,0.0,197.7714207526349,-197.7714207526349,-0.0007263755843205918,-100.0,,,,"ClassLoaderDataGraph::roots_cld_do
+no marker"
+void com.oracle.svm.core.genscavenge.GreyToBlackObjRefVisitor::visitObjectReferences,,,no_marker,154.0,153.0,354.1488232082067,-201.1488232082067,-0.0007387801201873802,-0.6493506493506493,,,,"void com.oracle.svm.core.genscavenge.GreyToBlackObjRefVisitor::visitObjectReferences
+no marker"
+JfrObjectAllocationSample::send_event,,,no_marker,89.0,0.0,204.67042380214542,-204.67042380214542,-0.0007517142674945659,-100.0,,,,"JfrObjectAllocationSample::send_event
+no marker"
+JVMCIRuntime::new_array_or_null,,,no_marker,146.0,127.0,335.7514817428453,-208.75148174284527,-0.0007667031917538995,-13.013698630136986,,,,"JVMCIRuntime::new_array_or_null
+no marker"
+"void OopOopIterateBackwardsDispatch<G1ScanEvacuatedObjClosure>::Table::oop_oop_iterate_backwards<InstanceKlass, narrowOop>",,,no_marker,144.0,120.0,331.15214637650496,-211.15214637650496,-0.000775520361440987,-16.666666666666664,,,,"void OopOopIterateBackwardsDispatch<G1ScanEvacuatedObjClosure>::Table::oop_oop_iterate_backwards<InstanceKlass, narrowOop>
+no marker"
+WorkerThread::run,,,no_marker,152.0,136.0,349.5494878418663,-213.54948784186632,-0.0007843253257836149,-10.526315789473683,,,,"WorkerThread::run
+no marker"
+"void OopOopIterateDispatch<G1ScanCardClosure>::Table::oop_oop_iterate<InstanceMirrorKlass, narrowOop>",,,no_marker,98.0,0.0,225.36743295067697,-225.36743295067697,-0.0008277303170164883,-100.0,,,,"void OopOopIterateDispatch<G1ScanCardClosure>::Table::oop_oop_iterate<InstanceMirrorKlass, narrowOop>
+no marker"
+G1Allocator::unsafe_max_tlab_alloc,,,no_marker,163.0,148.0,374.84583235673824,-226.84583235673824,-0.0008331601876638764,-9.202453987730062,,,,"G1Allocator::unsafe_max_tlab_alloc
+no marker"
+exit_to_user_mode_loop_[k],,,no_marker,156.0,131.0,358.748158574547,-227.748158574547,-0.0008364742546368209,-16.025641025641026,,,,"exit_to_user_mode_loop_[k]
+no marker"
+mem_cgroup_handle_over_high_[k],,,no_marker,185.0,185.0,425.438521386482,-240.43852138648202,-0.000883083464742507,0.0,,,,"mem_cgroup_handle_over_high_[k]
+no marker"
+void G1ScanCardClosure::do_oop_work<narrowOop>,,,no_marker,167.0,143.0,384.0445030894189,-241.04450308941892,-0.0008853091165170821,-14.37125748502994,,,,"void G1ScanCardClosure::do_oop_work<narrowOop>
+no marker"
+G1ConcurrentMark::clear_statistics,,,no_marker,173.0,156.0,397.84250918844,-241.84250918843998,-0.0008882400361831387,-9.826589595375722,,,,"G1ConcurrentMark::clear_statistics
+no marker"
+G1HeapRegionManager::allocate_free_region,,,no_marker,162.0,129.0,372.54616467356806,-243.54616467356806,-0.0008944972281665986,-20.37037037037037,,,,"G1HeapRegionManager::allocate_free_region
+no marker"
+"Stub<new_array_or_null(KlassPointer,int)Object>",,,no_marker,196.0,206.0,450.73486590135394,-244.73486590135394,-0.0008988630943045354,5.1020408163265305,,,,"Stub<new_array_or_null(KlassPointer,int)Object>
+no marker"
+MemAllocator::mem_allocate_inside_tlab_slow,,,no_marker,204.0,224.0,469.13220736671536,-245.13220736671536,-0.0009003224514653343,9.803921568627452,,,,"MemAllocator::mem_allocate_inside_tlab_slow
+no marker"
+G1CollectedHeap::allocate_new_tlab,,,no_marker,111.0,0.0,255.26311283188923,-255.26311283188923,-0.0009375312774370429,-100.0,,,,"G1CollectedHeap::allocate_new_tlab
+no marker"
+G1HeapRegionClaimer::claim_region,,,no_marker,191.0,182.0,439.2365274855031,-257.2365274855031,-0.0009447792418631997,-4.712041884816754,,,,"G1HeapRegionClaimer::claim_region
+no marker"
+Run.measure,,,no_marker,203.0,206.0,466.8325396835452,-260.8325396835452,-0.0009579866883771419,1.477832512315271,,,,"Run.measure
+no marker"
+readConfiguration0,,,no_marker,114.0,0.0,262.16211588139976,-262.16211588139976,-0.000962869960611017,-100.0,,,,"readConfiguration0
+no marker"
+ConstantPool::name_and_type_ref_index_at,,,no_marker,174.0,137.0,400.14217687161016,-263.14217687161016,-0.0009664695321351773,-21.26436781609195,,,,"ConstantPool::name_and_type_ref_index_at
+no marker"
+do_user_addr_fault_[k],,,no_marker,208.0,167.0,478.33087809939605,-311.33087809939605,-0.001143457167046108,-19.71153846153846,,,,"do_user_addr_fault_[k]
+no marker"
+G1FromCardCache::clear,,,no_marker,290.0,329.0,666.9036281193503,-337.9036281193503,-0.001241053658739876,13.448275862068964,,,,"G1FromCardCache::clear
+no marker"
+Run.measure,141,1,,329.0,405.0,756.590667762987,-351.590667762987,-0.0012913234670920177,23.10030395136778,0.0,329.0,76.0,"Run.measure
+comp 141, loop 1"
+"void WeakProcessor::Task::work<G1STWIsAliveClosure, G1KeepAliveClosure>",,,no_marker,329.0,320.0,756.590667762987,-436.590667762987,-0.0016035117723197725,-2.735562310030395,,,,"void WeakProcessor::Task::work<G1STWIsAliveClosure, G1KeepAliveClosure>
+no marker"
+G1ParScanThreadState::steal_and_trim_queue,,,no_marker,379.0,416.0,871.5740519214957,-455.57405192149565,-0.0016732340138248575,9.762532981530343,,,,"G1ParScanThreadState::steal_and_trim_queue
+no marker"
+G1CodeRootSet::reset_table_scanner,,,no_marker,323.0,286.0,742.792661663966,-456.792661663966,-0.0016777097280629262,-11.455108359133128,,,,"G1CodeRootSet::reset_table_scanner
+no marker"
+SpinPause,,,no_marker,313.0,240.0,719.7959848322643,-479.79598483226425,-0.0017621964159984249,-23.322683706070286,,,,"SpinPause
+no marker"
+__futex_abstimed_wait_common,,,no_marker,472.0,594.0,1085.4431464563218,-491.44314645632176,-0.001804974153035228,25.847457627118644,,,,"__futex_abstimed_wait_common
+no marker"
+Run.measure,140,0,,445.0,416.0,1023.352119010727,-607.352119010727,-0.0022306850436522884,-6.51685393258427,,,,"Run.measure
+comp 140, loop 0"
+void G1ScanEvacuatedObjClosure::do_oop_work<narrowOop>,,,no_marker,476.0,273.0,1094.6418171890025,-821.6418171890025,-0.003017729016617499,-42.64705882352941,,,,"void G1ScanEvacuatedObjClosure::do_oop_work<narrowOop>
+no marker"
+G1HeapRegionManager::par_iterate,,,no_marker,1014.0,1009.0,2331.8630307345557,-1322.8630307345557,-0.0048586160895702606,-0.4930966469428008,,,,"G1HeapRegionManager::par_iterate
+no marker"
+Sieve.benchmark,123,1,,1304.0,1330.0,2998.766658853906,-1668.766658853906,-0.006129052177037455,1.9938650306748467,,,,"Sieve.benchmark
+comp 123, loop 1"
+__memset_avx2_unaligned_erms,,,no_marker,1554.0,1625.0,3573.6835796464493,-1948.6835796464493,-0.007157132048882112,4.568854568854569,,,,"__memset_avx2_unaligned_erms
+no marker"
+Run.measure,140,9,,2036.0,2003.0,4682.123402934472,-2679.1234029344723,-0.009839894054801507,-1.6208251473477406,,,,"Run.measure
+comp 140, loop 9"
+Benchmark.innerBenchmarkLoop,126,3,,2724.0,2367.0,6264.294768955552,-3897.294768955552,-0.01431399822227327,-13.105726872246695,,,,"Benchmark.innerBenchmarkLoop
+comp 126, loop 3"
+G1ParScanThreadState::trim_queue_to_threshold,,,no_marker,2770.0,2411.0,6370.079482381379,-3959.0794823813794,-0.014540921339607289,-12.960288808664261,,,,"G1ParScanThreadState::trim_queue_to_threshold
+no marker"
+Run.measure,141,5,,6201.0,8245.0,14260.239303338245,-6015.239303338245,-0.02209279251351232,32.9624254152556,61.70212765957447,10027.148936170213,-1782.1489361702133,"Run.measure
+comp 141, loop 5"
+Sieve.benchmark,121,1,,5490.0,5499.0,12625.175580604251,-7126.175580604251,-0.026173043261932382,0.16393442622950818,,,,"Sieve.benchmark
+comp 121, loop 1"
+Sieve.benchmark,121,0,,6252.0,6197.0,14377.522355179923,-8180.522355179923,-0.030045451881663306,-0.8797184900831734,,,,"Sieve.benchmark
+comp 121, loop 0"
+Run.measure,140,5,,8851.0,8803.0,20354.358663739204,-11551.358663739204,-0.042425871580125694,-0.542311603208677,,,,"Run.measure
+comp 140, loop 5"
+Run.measure,140,6,,9584.0,9608.0,22040.01507550294,-12432.015075502939,-0.04566034961161365,0.25041736227045075,,,,"Run.measure
+comp 140, loop 6"
+Benchmark.innerBenchmarkLoop,126,1,,12586.0,12560.0,28943.6174603798,-16383.617460379799,-0.06017380904065672,-0.20657873828062925,,,,"Benchmark.innerBenchmarkLoop
+comp 126, loop 1"
+Benchmark.innerBenchmarkLoop,126,2,,15284.0,15300.0,35148.12086957293,-19848.12086957293,-0.07289824960267768,0.10468463752944254,,,,"Benchmark.innerBenchmarkLoop
+comp 126, loop 2"
+Run.measure,141,4,,1082541.0,2158899.0,2489484.5534067224,-330585.5534067224,-1.2141758076567537,99.42884380360651,102.17204564977298,2188595.284697509,-29696.284697508905,"Run.measure
+comp 141, loop 4"
+Run.measure,141,0,,442851.0,315280.0,1018410.1331595944,-703130.1331595944,-2.582458877948933,-28.806754416270934,85.45918367346937,821307.8494897959,-506027.84948979586,"Run.measure
+comp 141, loop 0"
+Sieve.sieve,,,no_marker,1009092.0,743405.0,2320576.2617455563,-1577171.2617455563,-5.792640273626645,-26.329313878219228,,,,"Sieve.sieve
+no marker"
